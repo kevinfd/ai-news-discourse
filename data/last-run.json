@@ -1,24 +1,28 @@
 {
-  "run_at": "2026-11-28T13:03:39Z",
-  "since": "2026-11-27T01:03:39Z",
+  "run_at": "2026-11-29T13:03:47Z",
+  "since": "2026-11-28T01:03:47Z",
   "stats": {
-    "candidates": 540,
-    "already_known": 54,
-    "not_ai": 328,
-    "title_duplicate": 1,
-    "merged_duplicates": 1,
-    "new_unique": 156,
-    "written": 156,
-    "seconds": 348
+    "candidates": 449,
+    "already_known": 37,
+    "not_ai": 299,
+    "merged_duplicates": 3,
+    "new_unique": 110,
+    "written": 110,
+    "seconds": 353
   },
   "by_content_source": {
-    "summary": 86,
-    "fulltext": 70
+    "summary": 55,
+    "fulltext": 54,
+    "post": 1
   },
   "top_sources": [
     [
-      "Financial Times",
-      9
+      "Business Insider",
+      10
+    ],
+    [
+      "Mashable",
+      10
     ],
     [
       "Techmeme",
@@ -26,86 +30,46 @@
     ],
     [
       "Forbes",
-      9
-    ],
-    [
-      "The Guardian",
-      7
-    ],
-    [
-      "note",
-      7
-    ],
-    [
-      "Fast Company",
       6
     ],
     [
-      "Business Insider",
-      5
-    ],
-    [
-      "Mashable",
-      5
-    ],
-    [
-      "Bloomberg",
-      5
-    ],
-    [
-      "Twitter",
-      5
-    ],
-    [
-      "Engadget",
+      "The Guardian",
       4
     ],
     [
-      "The New Stack",
+      "Financial Times",
       4
     ],
     [
-      "The Motley Fool",
+      "note",
       4
     ],
     [
-      "Scientific American",
-      3
-    ],
-    [
-      "Fox News",
-      3
-    ],
-    [
-      "Channel NewsAsia",
-      3
-    ],
-    [
-      "Tom's Guide",
-      3
-    ],
-    [
-      "BBC News",
-      3
-    ],
-    [
-      "South China Morning Post",
-      3
-    ],
-    [
-      "Crypto Briefing",
+      "TechCrunch",
       3
     ],
     [
       "The Information",
+      3
+    ],
+    [
+      "The New Stack",
+      3
+    ],
+    [
+      "The Hill",
       2
     ],
     [
-      "ABC News Australia",
+      "South China Morning Post",
       2
     ],
     [
-      "Towards Data Science",
+      "Tom's Guide",
+      2
+    ],
+    [
+      "Twitter",
       2
     ],
     [
@@ -113,9 +77,45 @@
       2
     ],
     [
-      "NPR",
+      "GitHub",
       2
+    ],
+    [
+      "XDA Developers",
+      2
+    ],
+    [
+      "Crypto Briefing",
+      2
+    ],
+    [
+      "MarkTechPost",
+      1
+    ],
+    [
+      "Simon Willison",
+      1
+    ],
+    [
+      "The Verge",
+      1
+    ],
+    [
+      "IEEE Spectrum",
+      1
+    ],
+    [
+      "Scientific American",
+      1
+    ],
+    [
+      "Axios",
+      1
+    ],
+    [
+      "Fast Company",
+      1
     ]
   ],
-  "total_articles": 17032
+  "total_articles": 17142
 }

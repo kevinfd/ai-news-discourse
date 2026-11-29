@@ -1,0 +1,33 @@
+---
+id: "2dc62fca7e108dfd"
+title: "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding"
+url: "https://businessinsider.com/openai-hiring-leaders-how-to-land-a-job-in-ai-2026-11"
+link: "https://businessinsider.com/openai-hiring-leaders-how-to-land-a-job-in-ai-2026-11"
+source: "Business Insider"
+domain: "businessinsider.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-11-29T10:00:01Z"
+published_date: "2026-11-29"
+collected_at: "2026-11-29T13:03:47Z"
+authors: ["Stephen Council", "Stephen Council (scouncil@businessinsider.com)"]
+language: "en"
+summary: "Thibault Sottiaux, head of core product and platform at OpenAI. Mustafa Yalcin/Anadolu via Getty Images OpenAI engineers and product leaders gave their advice for getting hired at the AI company. Applicants should show ownership, human effort, and a drive to do good, for starters. Domain expertise can also get you hired — even if it's not in software. It's too late to get into Anthropic before…"
+tags: ["AI", "Tech", "Careers", "workplace", "openai", "hiring", "ai-hiring", "vibe-coding", "chat-gpt", "codex", "limited-synd", "ai-career"]
+orgs: ["OpenAI", "Anthropic"]
+topics: ["agents & coding", "business & funding", "jobs & society", "health & science"]
+content_source: "summary"
+word_count: 848
+paywalled: true
+image: "https://i.insider.com/6b0614770b69407d788a65d4?format=jpeg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# 4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding
+
+Business Insider · Stephen Council, Stephen Council (scouncil@businessinsider.com) · 2026-11-29
+
+Thibault Sottiaux, head of core product and platform at OpenAI. Mustafa Yalcin/Anadolu via Getty Images OpenAI engineers and product leaders gave their advice for getting hired at the AI company. Applicants should show ownership, human effort, and a drive to do good, for starters. Domain expertise can also get you hired — even if it's not in software. It's too late to get into Anthropic before its initial public offering. But OpenAI still has more than 800 job listings if you're looking to join a fast-growing AI startup. The company behind ChatGPT went on an acquisition and hiring spree this year — particularly for technical talent. It's trying to catch Anthropic's business sales lead, improve its products, and maintain growth ahead of an expected 2027 IPO. To staff the fight, OpenAI has poached leaders from competitors while gobbling up startups and other veteran engineers. OpenAI's hiring blitz comes as the very core of a technical job changes shape. Many software engineers at the company no longer write their own code at all, since AI tools like Codex have improved so much. Plus, the lean team is in vogue; many companies are opting to hire fewer engineers to run faster and more efficiently. This month, Business Insider spoke about how to get hired with five product and engineering employees at the company, including the head of core product and platform, Thibault Sottiaux. Here's their advice. OpenAI wants 'owners' who show real 'human effort' Even if "coding is solved," as some AI-pilled people say, engineering isn't. Charlie Marsh joined OpenAI after it announced in March that it was buying his startup, Astral. He told Business Insider that these days, it can be harder to hire based on people's open-source code contributions — once a common way to find talent — because of the use of AI agents. It still stands out when contributions "clearly have human effort put into them," Marsh said, and when someone is passionate about fixing an issue themselves. "You still have to be responsible for your work and show ownership of your work," he said. "Don't be afraid to do things that require human input and human judgment; like, don't let everything go to the agent yet." Akshay Nathan, who leads engineering for ChatGPT, also said he seeks people who have shown a willingness to tackle major challenges on their own, rather than just delegate work or stick to coding. "We try to hire and screen for and then develop internally people who truly act as owners on the product as a whole, not just engineers," he said. Jimmy Lai, who leads infrastructure for ChatGPT and Codex on the web and desktop, said people should focus on showing off "taste," even if it has become a meme in Silicon Valley. He says that anyone who has built a lot of products and understands software well enough to discern what's good and bad has an advantage in the AI code era. "It's not because everyone has an iPhone that everyone's a photographer," he said. They seek domain experts, inside and outside software Sottiaux said he looks for someone with "incredible, irreplaceable experience in certain domains." He added that he can tell "that if we were to give them access to the resources that OpenAI can provide, they would do absolutely incredible things." Certain OpenAI hires this year suggest the hunt for extensive software expertise. Marsh, at Astral, helped create a widely used Python tool called Ruff. The AI company is also buying Pierre, which includes the co-creators of the popular toolkit Bootstrap. OpenAI is also looking outside the developer community, says product leader Matt Silverlock, who works on AI agents. "Maybe you aren't like, an AI-pilled software engineer that lives in the Bay Area," Silverlock said. That's OK." He said that people can help OpenAI if they have deep expertise in biology, another life science, or another field where AI is beginning to show progress. "We interview a lot of people like that," Silverlock said. "We hire a lot of people like that, across all teams." Tibo wants convictions, not preconceptions Sottiaux, whose first name Thibault is shortened to "Tibo" on his popular X account, said he also looks for a person with "very high slope and an incredible ability to soak up things." He seeks creative people who have "almost no preconceived conception of what is possible." What's possible changes every day, he says. Still, there has to be a culture fit . Sottiaux said he screens for people's underlying motivations when he's hiring, or for what they're trying to do in the world. "This is very important for me, that we have a shared conviction of doing good, and this technology is extremely powerful, and we've got to be careful about what we do with it," he said. Have a tip? Contact this reporter via email at scouncil@businessinsider.com , or over text, Signal, Telegram, or WhatsApp at 415-757-8198. Use a personal email address, a non-work WiFi network, and a non-work device;   here's our guide  to sharing information securely. Read the original article on Business Insider
