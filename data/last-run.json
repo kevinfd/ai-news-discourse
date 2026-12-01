@@ -1,122 +1,120 @@
 {
-  "run_at": "2026-11-30T13:04:49Z",
-  "since": "2026-11-29T01:04:49Z",
+  "run_at": "2026-12-01T13:06:57Z",
+  "since": "2026-11-30T01:06:57Z",
   "stats": {
-    "candidates": 559,
-    "already_known": 32,
-    "not_ai": 314,
-    "merged_duplicates": 9,
-    "title_duplicate": 1,
-    "new_unique": 203,
-    "written": 203,
-    "seconds": 350
+    "candidates": 811,
+    "already_known": 65,
+    "not_ai": 352,
+    "merged_duplicates": 12,
+    "new_unique": 382,
+    "written": 382,
+    "seconds": 418
   },
   "by_content_source": {
-    "fulltext": 101,
-    "summary": 101,
-    "post": 1
+    "fulltext": 205,
+    "summary": 177
   },
   "top_sources": [
     [
-      "Forbes",
-      16
+      "Bloomberg",
+      14
     ],
     [
-      "Bloomberg",
+      "TechCrunch",
       13
     ],
     [
-      "Techmeme",
-      10
+      "Financial Times",
+      13
+    ],
+    [
+      "Forbes",
+      13
     ],
     [
       "Mashable",
+      13
+    ],
+    [
+      "The Guardian",
+      12
+    ],
+    [
+      "The Information",
+      12
+    ],
+    [
+      "Techmeme",
+      11
+    ],
+    [
+      "Business Insider",
+      11
+    ],
+    [
+      "The New Stack",
+      10
+    ],
+    [
+      "CNBC",
+      10
+    ],
+    [
+      "NVIDIA Blog",
       9
+    ],
+    [
+      "The Verge",
+      8
+    ],
+    [
+      "The Hill",
+      8
     ],
     [
       "Quartz",
       8
     ],
     [
-      "Channel NewsAsia",
+      "Scientific American",
       7
     ],
     [
-      "The Guardian",
+      "Engadget",
+      7
+    ],
+    [
+      "MIT Technology Review",
       6
-    ],
-    [
-      "Business Insider",
-      6
-    ],
-    [
-      "The Hill",
-      6
-    ],
-    [
-      "Financial Times",
-      5
-    ],
-    [
-      "CNBC",
-      5
-    ],
-    [
-      "Twitter",
-      5
-    ],
-    [
-      "note",
-      5
-    ],
-    [
-      "The Information",
-      4
     ],
     [
       "Fast Company",
-      4
-    ],
-    [
-      "South China Morning Post",
-      4
-    ],
-    [
-      "TechCrunch",
-      3
-    ],
-    [
-      "The Verge",
-      2
-    ],
-    [
-      "ZDNet",
-      2
-    ],
-    [
-      "WIRED",
-      2
-    ],
-    [
-      "Engadget",
-      2
+      6
     ],
     [
       "Axios",
-      2
+      6
     ],
     [
-      "Euronews",
-      2
+      "South China Morning Post",
+      6
     ],
     [
-      "The New Stack",
-      2
+      "Ars Technica",
+      5
     ],
     [
-      "NPR",
-      2
+      "PCMag",
+      5
+    ],
+    [
+      "ABC News",
+      5
+    ],
+    [
+      "Politico",
+      5
     ]
   ],
-  "total_articles": 17345
+  "total_articles": 17727
 }

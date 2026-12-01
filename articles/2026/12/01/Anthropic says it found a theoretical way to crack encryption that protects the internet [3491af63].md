@@ -1,0 +1,50 @@
+---
+id: "3491af637adf8a0e"
+title: "Anthropic says it found a theoretical way to crack encryption that protects the internet"
+url: "https://abcnews.com/Technology/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548628"
+link: "https://abcnews.com/Technology/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548628"
+source: "ABC News"
+domain: "abcnews.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-01T00:41:31Z"
+published_date: "2026-12-01"
+collected_at: "2026-12-01T13:06:57Z"
+authors: ["ABC News", "KAITLYN HUAMANI AP technology writer"]
+language: "en"
+summary: "Anthropic has announced that its AI models have identified a new theoretical method to crack complex math problems used in encryption"
+tags: ["6", "Technology"]
+orgs: ["Anthropic"]
+topics: ["models & research"]
+content_source: "fulltext"
+word_count: 516
+paywalled: false
+image: "https://s.abcnews.com/images/US/wirestory_88c9148acb39fb23fc344f0f53cd1596_4x3_384.jpg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Anthropic says it found a theoretical way to crack encryption that protects the internet
+
+ABC News · ABC News, KAITLYN HUAMANI AP technology writer · 2026-12-01
+
+Anthropic says it found a theoretical way to crack encryption that protects the internet
+Anthropic has announced that its AI models have identified a new theoretical method to crack complex math problems used in encryption
+Anthropic said Monday that its artificial intelligence models have identified a new theoretical method to crack complex math problems used for encryption, a crucial component of the cybersecurity infrastructure that protects much of the internet.
+The findings cannot currently be exploited to carry out practical attacks, but researchers are looking to strengthen defenses in anticipation of the development of more advanced quantum computing.
+“The results do not have practical, real-world consequences for today’s security systems,” the company said in a post on X.
+The announcement raises questions about the long-term viability of current practices for protecting private information, adding urgency to discussions about the role AI will play in cybersecurity defenses and attacks.
+Many modern encryption methods rely on mathematical problems that have proven significantly difficult for humans to solve. But increasingly advanced AI models are helping researchers discover previously unknown vulnerabilities and ways to exploit them.
+Anthropic released four papers Monday on lattice cryptography, which it called “a method of protecting data with extremely complex encryption.” The research is part of Anthropic's work to evaluate its models and contribute to making cryptographic security harder to attack, the company said.
+Researchers have spent years working toward encryption methods designed to hold up against attacks from quantum computers, which process information differently from traditional computers and are able to crack exceedingly complex math problems. They could eventually break most of the existing encryption protections in use, but today’s quantum computers are not capable of doing so.
+The AI giant’s announcement followed intense online speculation that it had found such a vulnerability.
+Leading computer scientist Scott Aaronson said in a blog post Friday, ahead of Anthropic's announcement, that the breakthrough “will not lead to imminent danger for any currently deployed cryptosystems.”
+Nadim Kobeissi, a computer science researcher who specializes in applied cryptography, said in a post on X on Monday that he was able to review Anthropic's findings before they were published. He called it a “deeply remarkable cryptographic result” that “seems to have been entirely discovered by prompting Claude.”
+In its announcement, Anthropic said it found the results using “unreleased Claude models.”
+The Cryptography Incident Review Group, a recently formed body of leading cryptographers from MIT, Stanford and other universities and research institutions, reviewed Anthropic's findings and said Monday they showed the importance of continued collaboration with AI labs.
+“This collaboration should be part of a broader investment in cryptanalysis and in the design of more resilient cryptographic systems,” the group said.
+The group had recently posted a placeholder link on its website for a “forthcoming statement,” which helped to fuel online speculation about Anthropic's announcement.
+Anthropic has previously published research about cryptographic weaknesses it said researchers used Claude to discover.
+In July, the company wrote in a blog post that Claude was able to find mathematical flaws in cryptographic algorithms, which it described as a “fundamental building block of digital security.”

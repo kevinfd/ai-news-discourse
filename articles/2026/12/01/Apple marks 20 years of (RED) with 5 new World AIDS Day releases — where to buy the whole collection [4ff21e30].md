@@ -1,0 +1,129 @@
+---
+id: "4ff21e30dda2cc64"
+title: "Apple marks 20 years of (RED) with 5 new World AIDS Day releases — where to buy the whole collection"
+url: "https://mashable.com/tech/apple-red-collection-where-to-buy"
+link: "https://mashable.com/tech/apple-red-collection-where-to-buy"
+source: "Mashable"
+domain: "mashable.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-01T09:31:14Z"
+published_date: "2026-12-01"
+collected_at: "2026-12-01T13:06:57Z"
+authors: ["Soumya Kumar"]
+language: "en"
+summary: "Where to buy Apple's new (Red) collection:\n\n Apple AirTag (Red)\n\n $59 at Apple \n\n Shop Now\n\n HomePod mini 2 (Red)\n\n $149 \n\n Shop Now\n\n Apple AirPods Pro 3 (Red)\n\n $269 \n\n Shop Now\n\n Apple AirPods Max 2 (Red)\n\n $549 \n\n Shop Now\n\n Apple Watch Series 12 (Red)\n\n $699 \n\n Shop Now\n\n Turns out the leaks were spot on. Following last week's reports that Apple was preparing its first new Product(Red)…"
+tags: []
+orgs: ["Apple", "Amazon", "Meta", "Samsung"]
+topics: ["products & launches", "chips & infrastructure"]
+content_source: "fulltext"
+word_count: 773
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Apple marks 20 years of (RED) with 5 new World AIDS Day releases — where to buy the whole collection
+
+Mashable · Soumya Kumar · 2026-12-01
+
+Apple marks 20 years of (RED) with 5 new World AIDS Day releases — where to buy the whole collection
+Turns out the leaks were spot on. Following last week's reports that Apple was preparing its first new Product(Red) gadgets since 2023, the company officially dropped five new (Red) releases for World AIDS Day — and every single one is available to order starting today.
+As Mashable's Stan Schroeder noted, the hardware and prices remain identical to the regular models, with the upgrades coming down to custom (Red) colorways, straps, and laser engravings. No matter which piece of the collection you pick up, a portion of every sale goes directly to the Global Fund's work in sub-Saharan Africa.
+Since you won't find these special editions on Amazon, here's a breakdown of where to buy all five new Apple (Red) products right now:
+Apple AirTag (Red)
+The Apple AirTag with AirTag FineWoven Key Ring (Red) pairs Apple's updated tracker with a red key ring made from soft recycled fabric. The AirTag has a louder built-in speaker, longer Precision Finding range in the Find My app on your iPhone or Apple Watch, and a custom (Red) etching on the stainless steel back. The snug key ring wraps tightly around the tracker, keeping it in place on your keys or backpack.
+        
+            Our Best Editor-Vetted Black Friday Deals
+                             
+                    
+    Samsung Galaxy Tab A11+ 128GB Wi-Fi 11" Tablet (Gray)
+                                             —
+                    $199.99
+                    
+                    
+                                            (List Price $299.99)
+                                     
+                    
+    Ring 2K Battery Doorbell (2026 Release, Speckled Gray)
+                                             —
+                    $99.99
+                    
+                    
+                                     
+                    
+    Blink Outdoor 4 1080p 3-Camera Kit With Sync Module Core + Doorbell
+                                             —
+                    $65.99
+                    
+                    
+                                            (List Price $259.98)
+                                     
+                    
+    Amazon Fire TV Stick 4K Plus Streaming Player With Remote (2025 Model)
+                                             —
+                    $69.99
+                    
+                    
+                                     
+                    
+    Logitech G Pro X2 Superstrike Haptics Wireless Gaming Mouse (Black/White)
+                                             —
+                    $149.99
+                    
+                    
+                                            (List Price $179.99)
+                                     
+                    
+    Amazon Alexa Tablet 12 Pro 128GB Nanomatte Tablet (2026 Release, Graphite)
+                                             —
+                    $399.99
+                    
+                    
+                                            (List Price $549.99)
+                                     
+                    
+    Bambu Lab A1 Mini 3D Printer With LED Lamp Kit
+                                             —
+                    $249.00
+                    
+                    
+                                     
+                    
+    Apple MacBook Air M5 Chip 512GB SSD 16GB RAM 13.6" Laptop (Silver)
+                                             —
+                    $999.00
+                    
+                    
+                                            (List Price $1299.00)
+                                     
+                    
+    Roborock Q10 S5+ Self-Emptying Robot Vacuum and Mop
+                                             —
+                    $229.99
+                    
+                    
+                                            (List Price $549.99)
+                                     
+                    
+    Meta Quest 3S 128GB With 3-Month Trial of Meta Horizon+
+                                             —
+                    $297.00
+                    
+                    
+                                            (List Price $349.99)
+                                    
+HomePod mini 2 (Red)
+Wrapped in bright red mesh fabric with a color-matched power cord, the Apple HomePod mini 2 (Red) packs 360-degree audio and smart home controls into a tiny speaker. You can group several together for multiroom playback, pair four with an Apple TV 4K for surround sound, and tap into Apple's upgraded Siri AI once it rolls out in a future software update.
+Apple AirPods Pro 3 (Red)
+With the Apple AirPods Pro 3 with Wrist Strap (Red), you get a custom (Red) etching on the back of the USB-C charging case and a red wrist strap that loops onto the case's lanyard spot. The earbuds come with five silicone ear tip sizes, IP57 sweat and water resistance, active noise cancellation, and up to eight hours of battery life per charge. Beyond music and calls, they track your heart rate during workouts, offer Live Translation powered by Apple Intelligence, and include an at-home hearing test and Hearing Aid mode.
+Apple AirPods Max 2 (Red)
+The Apple AirPods Max 2 (Red) pair a silver aluminum finish with red details on the Digital Crown and inside the earcups. They block out up to 1.5 times more background noise than the first-generation pair and include Adaptive Audio, Conversation Awareness, and Live Translation. You also get wired lossless audio over USB-C, up to 20 hours of listening per charge with noise cancellation on, and a Smart Case in the box.
+Apple Watch Series 12 (Red)
+Available in 42mm and 46mm sizes, the Apple Watch Series 12 with Sport Band (Red) comes with a natural titanium case and a custom red sport band, both engraved with (Red) details on the back. Inside, it features Apple's S11 chip and an upgraded Health Sensing System for sharper heart rate tracking, frequent HRV readings, a new readiness score, and built-in Audio Intelligence features.
+You can shop the full Apple (Red) collection at Apple — and paying with Apple Pay through Dec. 4 adds an extra $5 to the Global Fund.
+Topics AirPods Apple Smartwatches Social Good
+Soumya is a deals writer who covers consumer tech, shopping deals, and the products people use every day. With experience writing about everything from AI tools and software to smartphones and home gadgets, she enjoys breaking down product research into clear, useful recommendations. When she's not tracking deals, she's usually comparing products, digging through reviews, and figuring out what actually makes a purchase worth it.
