@@ -1,0 +1,33 @@
+---
+id: "f32feae621f95b62"
+title: "Congress reacts with bipartisan fury over Jensen Huang's closed-door testimony on the Hill"
+url: "https://businessinsider.com/congress-reacts-jensen-huang-closed-door-testimony-2026-12"
+link: "https://businessinsider.com/congress-reacts-jensen-huang-closed-door-testimony-2026-12"
+source: "Business Insider"
+domain: "businessinsider.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-02T07:10:10Z"
+published_date: "2026-12-02"
+collected_at: "2026-12-02T13:06:29Z"
+authors: ["Shubhangi Goel", "Shubhangi Goel (sgoel@businessinsider.com)"]
+language: "en"
+summary: "Huang told members of Congress on Tuesday he doesn't believe his relationship with a Chinese business executive compromised US national security. Aaron Schwartz/Bloomberg via Getty Images Jensen Huang's closed-door testimony sparked bipartisan fury over Nvidia, chips, and ties to China. Lawmakers questioned his return to Nvidia's board. Key House committee leaders said Huang downplayed espionage…"
+tags: ["Tech", "Politics", "jensen-huang", "congress", "nvidia-ceo", "technology"]
+orgs: ["Nvidia", "China", "US government"]
+topics: ["chips & infrastructure", "policy & regulation"]
+content_source: "summary"
+word_count: 805
+paywalled: true
+image: "https://i.insider.com/6b0fb8ac0b69407d788a8890?format=jpeg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Congress reacts with bipartisan fury over Jensen Huang's closed-door testimony on the Hill
+
+Business Insider · Shubhangi Goel, Shubhangi Goel (sgoel@businessinsider.com) · 2026-12-02
+
+Huang told members of Congress on Tuesday he doesn't believe his relationship with a Chinese business executive compromised US national security. Aaron Schwartz/Bloomberg via Getty Images Jensen Huang's closed-door testimony sparked bipartisan fury over Nvidia, chips, and ties to China. Lawmakers questioned his return to Nvidia's board. Key House committee leaders said Huang downplayed espionage risks and Nvidia export control gaps. Jensen Huang's marathon closed-door testimony before Congress has fueled a wave of outrage over his return to the company and questions about the White House's role in getting him there. On Tuesday, Huang told lawmakers that he did not believe Alice Huang was a Chinese intelligence asset. He added that he did not believe he had shared any confidential information with her and said that, to the best of his knowledge, Megaspeed had not diverted Nvidia chips to China. His answers left prominent lawmakers from both parties questioning Nvidia's compliance practices and the decision to bring him back. Last week, the company's board said it received input from senior levels of the US government before unanimously reinstating Huang. Huang faces further congressional questioning on Thursday. Here's what policymakers are saying after the 12-hour interview: Rep. John Moolenaar, Republican chairman of the House Select Committee on China Rep. John Moolenaar Daniel Heuer/Bloomberg via Getty Images Moolenaar said in a statement posted by the Select Committee on China after Huang's testimony that the Nvidia CEO had shown a troubling lack of understanding about Chinese espionage. "Today's testimony reveals to the American people that, unfortunately for national security, Jensen Huang has been very naive about the challenge we face from China," he said. The Michigan Republican said he had "a hard time believing" Huang's assertions that he had no knowledge of China's state-security ministry, laws compelling Chinese nationals to comply with government demands, or Chinese espionage and malign-influence efforts in Taiwan. Moolenaar also said Huang claimed not to know about the Chinese government's treatment of Uyghurs in Xinjiang. "These answers show one of America's most important companies is led by a CEO with no understanding of how the products his company makes are a target of Chinese espionage," Moolenaar said. "It is very clear from his testimony that Nvidia does not take national security considerations seriously." In a statement last week, Moolenaar, House Foreign Affairs Committee Chair Brian Mast and House Intelligence Committee Chair Rick Crawford said that Huang's return as CEO did not erase questions about alleged chip smuggling and potential diversion for Chinese military use. Rep. Ro Khanna, the top Democrat on the China Select Committee Ro Khanna Eric Lee/Getty Images Khanna told CNN's Anderson Cooper that the most notable revelation from Huang's lengthy transcribed interview was that Vance had called Nvidia's board "to assure them and convince them to reinstate Jensen." "That is something I didn't know earlier," Khanna said. "The vice president has a lot to answer for." Khanna had also criticized Huang's reinstatement on X last month, writing that "rules should apply to everyone" and arguing that powerful executives should not be able to evade export controls or accountability because their companies help prop up the stock market. Rep. Brian Mast, Republican chair of the House Foreign Affairs Committee Brian Mast said that Huang did not have answers to several questions. Finn Gomez/Getty Images Mast told reporters after the hearing that Huang repeatedly responded to lawmakers' questions with variations of "I do not recall" or "I don't know." He said Huang's answers on Megaspeed, Alice Huang, and Nvidia's security practices revealed a "willful blindness" to the national-security stakes. "He answered that he knew essentially nothing about his security clearance," Mast said. Asked whether Huang was the right person to lead Nvidia, Mast said: "No." Mast had been publicly raising alarms even before Huang's return. In an X video posted after Nvidia reinstated its CEO, he said export controls on advanced AI chips had been a top priority and called the allegations around Huang "extremely concerning." He said Americans deserve answers about Nvidia's role in what lawmakers have characterized as a potential breach of national security. Rep. Gregory Meeks of New York, the ranking member on the House Foreign Affairs Committee Meeks said that there are loopholes in US export controls. Eric Lee/Getty Images "The American people deserve the facts. We need to know if our national security is for sale or was for sale," said Rep. Gregory Meeks of New York, in a statement after the questioning. "We need to know if there are loopholes in our export controls, which I believe there are, which is obvious." He added, "It is important that we get all of that information. And I don't have all of that information, but I'm going to be very thorough in getting that information because the American people deserve the facts." Read the original article on Business Insider
