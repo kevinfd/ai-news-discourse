@@ -1,72 +1,60 @@
 {
-  "run_at": "2026-12-02T13:06:29Z",
-  "since": "2026-12-01T01:06:29Z",
+  "run_at": "2026-12-03T13:06:55Z",
+  "since": "2026-12-02T01:06:55Z",
   "stats": {
-    "candidates": 860,
-    "title_duplicate": 5,
-    "already_known": 95,
-    "not_ai": 371,
+    "candidates": 834,
+    "already_known": 92,
+    "not_ai": 386,
+    "title_duplicate": 1,
     "merged_duplicates": 8,
-    "new_unique": 381,
-    "written": 381,
-    "seconds": 350
+    "new_unique": 347,
+    "written": 347,
+    "seconds": 367
   },
   "by_content_source": {
-    "summary": 185,
-    "fulltext": 193,
-    "post": 3
+    "fulltext": 168,
+    "summary": 178,
+    "post": 1
   },
   "top_sources": [
     [
+      "The Guardian",
+      19
+    ],
+    [
       "Mashable",
-      20
-    ],
-    [
-      "TechCrunch",
-      16
-    ],
-    [
-      "Bloomberg",
-      16
-    ],
-    [
-      "The Information",
       15
     ],
     [
-      "The New Stack",
-      13
-    ],
-    [
-      "Axios",
-      12
-    ],
-    [
-      "Forbes",
-      12
-    ],
-    [
-      "South China Morning Post",
-      12
+      "The Information",
+      14
     ],
     [
       "The Hill",
+      13
+    ],
+    [
+      "Bloomberg",
+      13
+    ],
+    [
+      "CNBC",
+      12
+    ],
+    [
+      "Financial Times",
       11
     ],
     [
       "Techmeme",
-      11
-    ],
-    [
-      "CNBC",
-      10
-    ],
-    [
-      "The Guardian",
       9
     ],
     [
-      "The Verge",
+      "Forbes",
+      9
+    ],
+    [
+      "TechCrunch",
       8
     ],
     [
@@ -74,49 +62,61 @@
       8
     ],
     [
-      "Politico",
+      "Gizmodo",
       8
     ],
     [
-      "The Hindu",
+      "The New York Times",
       8
     ],
     [
-      "ZDNet",
-      7
-    ],
-    [
-      "Scientific American",
-      7
-    ],
-    [
-      "Financial Times",
+      "Engadget",
       7
     ],
     [
       "Quartz",
-      6
+      7
     ],
     [
-      "The New York Times",
-      6
-    ],
-    [
-      "WIRED",
-      5
+      "The New Stack",
+      7
     ],
     [
       "MarkTechPost",
+      6
+    ],
+    [
+      "Axios",
+      6
+    ],
+    [
+      "Euronews",
+      6
+    ],
+    [
+      "South China Morning Post",
+      6
+    ],
+    [
+      "Fast Company",
       5
     ],
     [
-      "Engadget",
+      "note",
       5
     ],
     [
-      "Channel NewsAsia",
-      5
+      "The Verge",
+      4
+    ],
+    [
+      "WIRED",
+      4
+    ],
+    [
+      "ZDNet",
+      4
     ]
   ],
-  "total_articles": 18108
+  "total_articles": 18455
 }

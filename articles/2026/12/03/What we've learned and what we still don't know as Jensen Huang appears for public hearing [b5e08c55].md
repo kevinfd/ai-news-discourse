@@ -1,0 +1,90 @@
+---
+id: "b5e08c55603f8d72"
+title: "What we've learned and what we still don't know as Jensen Huang appears for public hearing"
+url: "https://bbc.co.uk/news/articles/cw1l0r63np6qo?at_campaign=rss&at_medium=RSS"
+link: "https://bbc.co.uk/news/articles/cw1l0r63np6qo?at_campaign=rss&at_medium=RSS"
+source: "BBC News"
+domain: "bbc.co.uk"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-03T09:48:56Z"
+published_date: "2026-12-03"
+collected_at: "2026-12-03T13:06:55Z"
+authors: ["Kali Hays", "Lily Jamali"]
+language: "en"
+summary: "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing."
+tags: []
+orgs: ["Nvidia", "China", "US government"]
+topics: ["chips & infrastructure", "policy & regulation"]
+content_source: "fulltext"
+word_count: 1238
+paywalled: false
+image: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# What we've learned and what we still don't know as Jensen Huang appears for public hearing
+
+BBC News · Kali Hays, Lily Jamali · 2026-12-03
+
+What we've learned and what we still don't know as Jensen Huang appears for public hearing
+- Published
+Nvidia boss Jensen Huang is set to appear on Thursday in a public and televised hearing before members of the Senate, an event that will be closely watched and heavily scrutinised.
+He is expected to be questioned about his two alleged extramarital affairs, whether and how Nvidias advanced computer chips ended up in China, and the role of the Trump administration in his reinstatement as CEO.
+While the full contents of Huang's private testimony earlier this week have not been released, lawmakers who questioned him have outlined some of what he said - and didn't say.
+Here's what we've learnt so far and the questions that remain unanswered.
+US lawmakers say top Nvidia lawyer contradicted Huang
+Nvidia's top lawyer contradicted Huang during closed-door Congressional questioning on Wednesday, lawmakers have said.
+Speaking after questioning both company General Counsel Tim Teter and Huang, the head of the House Foreign Affairs Committee said there were "absolutely" contradictions in their testimonies.
+"It's very clear the answer of 'I don't know' or 'I don't recall' should not have been the answer for the CEO of the company," Republican Brian Mast said.
+Mast said Teter "knew all of the answers in a very forthright way".
+Lawmakers have said they remain concerned that Huang avoided questions about his alleged affair with Alice Huang (no relation), who is suspected of being a spy for China in his private testimony. China has denied any espionage claims.
+Huang was aware of chips being diverted to China
+On Tuesday, Huang did not deny in his private testimony that some powerful chips manufactured by US companies had been diverted to China, according to Republican and Democratic lawmakers.
+"Mr Huang stated that he was aware that chips were diverted to China," said Gregory Meeks, the top Democrat on the Foreign Affairs Committee.
+"He had consistently previously said there were no diversions."
+In a statement from the Foreign Affairs Committee, Huang was described as having "finally" admitted "chip diversion exists".
+Since 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities. More recently, the chips have become crucial to AI.
+The Department of Justice has subpoenaed Nvidia regarding potential chip smuggling, although the criminal probe is treating the company only as a witness, not a suspect.
+What Huang will tell lawmakers on Thursday
+On Wednesday evening, the Senate Banking Committee released an opening statement that Huang planned to offer before the panel.
+In it, Huang states that Nvidia invests significantly in trade compliance and has a team focused on export controls to prevent its technology falling into the wrong hands.
+He is also expected to note the company's new roles of Chief Compliance Officer and Vice-President of Global Intelligence, as well as the establishment of a new National Security and Export Control Oversight Committee.
+In his remarks, Huang is also expected to say he did not believe the Singapore-based data centre company MegaSpeed was diverting chips to China.
+Alice Huang had been an executive at MegaSpeed at the time of their alleged affair.
+Huang will also say that Nvidia had not sold restricted chips to any customer it believed was diverting or would divert chips to China.
+Was Nvidia aware that Megaspeed was possibly diverting chips to China?
+While Huang on Tuesday denied knowing much, if anything, about Nvidia's business with Megaspeed, he seemed to open the door for more questioning on when and how Nvidia's chips allegedly made their way into the hands of Chinese companies.
+At issue are Nvidia's powerful Blackwell computer chips which, despite being banned from sale to China, have reportedly been found in use by Chinese companies.
+US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2014 over suspicions it had helped to ship Nvidia's advanced chips to China.
+Huang has insisted that Teter was responsible for Nvidia's relationship with Megaspeed. Huang also denied any knowledge of Nvidia chips being diverted through Megaspeed.
+Lawmakers described Teter as being forthright in his responses during his closed-door hearing on Wednesday.
+Congressman Meeks told reporters that Teter had recounted a conversation with Jensen Huang about Alice Huang asking for a government relations job at Nvidia in China.
+Meeks added that Teter had told the committee he urged Jensen Huang not to do it.
+Huang received help and advice from the White House
+Huang admitted on Tuesday that Vice-President JD Vance personally called members of Nvidia's board of directors to support his reinstatement as chief executive, according to Democrat Ro Khanna.
+Khanna said such a move was "unprecedented" and that Vance now had "a lot to answer for".
+President Donald Trump had previously taken credit for pushing Nvidia's directors to reinstate Huang.
+The involvement of Vance, who has deep ties to Silicon Valley as a former investor in tech startups, was not known.
+The White House also advised Huang on his Tuesday testimony, the executive said, according to Meeks.
+Huang added during his testimony that he had "regularly" deleted text messages between himself and the president, Meeks said.
+Another thing Huang admitted was that an unnamed member of Trump's White House asked him for what became a $25m (£19m) donation to Trump's construction of a new White House ballroom.
+That donation occurred around the same time that the Trump administration was reviewing export controls on computer chips.
+Within months of the donation, a ban was lifted on the sale of Nvidia's H200 computer chips to China.
+The BBC has contacted the White House for comment.
+Alleged spy for China had 'unmonitored access' to Huang's devices
+In addition to Huang admitting he had a romantic and sexual relationship with Alice Huang, he also said that his personal computer devices had at least once been left "unmonitored" in her presence.
+Those devices included his computer and a smartphone, the executive said, which "held sensitive non-public Nvidia business information", according to lawmakers.
+Huang admitted to being in communication with Alice Huang from late 2023 until a few months ago, but denied knowing certain things about her, including that she was married or who her husband was.
+When did Huang know he had been involved with a suspected asset for China?
+It remains unclear when exactly Huang was informed or otherwise became aware that Alice Huang was a suspected intelligence asset for China.
+Lawmakers said Huang claimed many times he "could not recall" things he was asked, including details of his government security clearance that would have required him to disclose any extramarital affairs.
+The chief executive did say that his affair with Alice Huang was kept a secret from Nvidia's board.
+How much did Nvidia's business benefit from China?
+Another likely focus of future questioning is how much money Nvidia may have made from any of its computer chips that ended up being used by Chinese firms.
+Huang said he did not know how many chips his company had sold to Megaspeed or how much revenue such sales may have generated.
+On Wednesday, Senators Ron Wyden and Elizabeth Warren wrote to him demanding that Nvidia explain why it changed to how it reports revenue last year. The change is suspected of obfuscating where Nvidia chips ended up.
+The letter, confirmed to the BBC by a Senate source, gives Huang until 14 December to respond.

@@ -1,0 +1,33 @@
+---
+id: "d2ee5951ebecfdc8"
+title: "Lutnick reschedules Senate testimony, which now will be behind closed doors"
+url: "https://axios.com/2026/12/02/lutnick-senate-testimony-nvidia"
+link: "https://axios.com/2026/12/02/lutnick-senate-testimony-nvidia"
+source: "Axios"
+domain: "axios.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-02T17:46:28Z"
+published_date: "2026-12-02"
+collected_at: "2026-12-03T13:06:55Z"
+authors: ["Avery Lotz", "Maria Curi"]
+language: "en"
+summary: "Commerce Secretary Howard Lutnick will appear before a Senate panel regarding the Nvidia scandal a week later than initially scheduled, the Senate Banking Committee confirmed Wednesday. The big picture: Doubt on whether Lutnick would appear at all prompted Sen. Tim Scott (R-S.C.) to threaten Tuesday that he'd force the Cabinet member to testify. The Trump secretary has been ensnared in the…"
+tags: ["top"]
+orgs: ["Nvidia", "US government", "China"]
+topics: ["policy & regulation", "chips & infrastructure"]
+content_source: "summary"
+word_count: 472
+paywalled: false
+image: "https://images.axios.com/qu-Kr72W5gANEUy81xCW3JqwyrY=/0x0:4731x2661/1366x768/2026/12/02/1796230657027.jpeg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Lutnick reschedules Senate testimony, which now will be behind closed doors
+
+Axios · Avery Lotz, Maria Curi · 2026-12-02
+
+Commerce Secretary Howard Lutnick will appear before a Senate panel regarding the Nvidia scandal a week later than initially scheduled, the Senate Banking Committee confirmed Wednesday. The big picture: Doubt on whether Lutnick would appear at all prompted Sen. Tim Scott (R-S.C.) to threaten Tuesday that he'd force the Cabinet member to testify. The Trump secretary has been ensnared in the suspected chip-smuggling scandal and faced intensifying scrutiny from the MAGA world. A White House official told Axios shortly after Scott warned the secretary that Lutnick would agree to a rescheduled interview. Driving the news: Lutnick will appear under oath before the Senate Banking Committee on December 17, a Banking Committee spokesperson told Axios in a statement. "The American people will get the answers they deserve," the spokesperson added. Yes, but: The rescheduled appearance will now be a sworn-in, transcribed interview, rather than the initially planned public hearing that Scott requested . What they're saying: Asked whether Lutnick should appear publicly before the committee, Senate Majority Leader John Thune (R-S.D.) told a reporter Wednesday, "I think that's part of the job, and there are questions out there." He added, "I think it's to his benefit, frankly to everybody's benefit, honestly, to get the questions out there and get them answered." Thune punted a question on whether the committee should subpoena Lutnick if he changes his mind, saying, "I haven't crossed that bridge yet." Catch up quick: Scott confirmed in a Tuesday post to X that Lutnick had "reversed" his decision to testify before the committee, which Scott chairs. "His refusal to appear next week is troubling and potentially telling," the GOP congressman wrote. As a result, he demanded that the Commerce Department retain records related to Nvidia and Megaspeed and summoned Jeffrey Kessler, the undersecretary responsible for export controls, to appear Dec. 10. But the White House assured Lutnick would agree to another date. Between the lines: Sources previously told Axios that Lutnick had stalled efforts to hold Megaspeed — the company where Alice Huang, the woman Nvidia's Huang had an affair with, was an executive — accountable over accusations it diverted chips to China. Treasury Secretary Scott Bessent publicly signaled as such, saying in a CNBC interview that while his department and others agreed on placing Megaspeed on a special list of companies that pose national security concerns, the Commerce Department "has the pen." What we're watching: After Huang's marathon grilling Tuesday, congressional committee leaders said he repeatedly told lawmakers he couldn't recall or didn't know details about the relationship and his business. That left many burning questions unanswered, though he is still set to testify in a public hearing Thursday before the banking committee. What we're watching: Whether Lutnick is more forthcoming during the Dec. 17 meeting. Go deeper: GOP senator floats Lutnick subpoena after he backs out of testimony
