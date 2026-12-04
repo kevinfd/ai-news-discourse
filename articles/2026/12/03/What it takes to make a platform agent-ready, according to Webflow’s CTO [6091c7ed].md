@@ -1,0 +1,108 @@
+---
+id: "6091c7edf29e996f"
+title: "What it takes to make a platform agent-ready, according to Webflow’s CTO"
+url: "https://thenewstack.io/webflow-agent-code-review"
+link: "https://thenewstack.io/webflow-agent-code-review"
+source: "The New Stack"
+domain: "thenewstack.io"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-03T16:00:00Z"
+published_date: "2026-12-03"
+collected_at: "2026-12-04T13:04:28Z"
+authors: ["Venus Kohli"]
+language: "en"
+summary: "Imagine: You ask an AI agent to update a web page, and the result looks right. Before you publish it, though, someone still needs to check the code. The update could bypass an authorization check, repeat existing logic, or run a database query that becomes expensive under heavy traffic. \n\n A marketer or designer requesting the change may be able to judge whether the page looks right and says…"
+tags: ["AI Agents", "DevOps", "Platform Engineering", "sponsor-webflow", "Sponsored", "sponsored-post"]
+orgs: []
+topics: ["agents & coding", "products & launches", "safety & ethics", "business & funding"]
+content_source: "summary"
+word_count: 1539
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# What it takes to make a platform agent-ready, according to Webflow’s CTO
+
+The New Stack · Venus Kohli · 2026-12-03
+
+Imagine: You ask an AI agent to update a web page, and the result looks right. Before you publish it, though, someone still needs to check the code. The update could bypass an authorization check, repeat existing logic, or run a database query that becomes expensive under heavy traffic. 
+
+ A marketer or designer requesting the change may be able to judge whether the page looks right and says what they intended. Reviewing how it handles permissions or retrieves customer data, though, might require an engineer. 
+
+ For platform teams, that raises a practical question: How much work can an agent complete on its own, and where does someone need to review it? A routine copy update and a form connected to a sensitive API require different levels of scrutiny, and teams also need evidence that a change works — and a way to undo it if it doesn’t. 
+
+ Webflow CTO Utkarsh Sengar 
+
+ Utkarsh Sengar , CTO at Webflow , an agentic web marketing platform, says generating code is already fast. 
+
+ The engineering question he poses to The New Stack is this: “How do you safely release that code?” 
+
+ Webflow has been approaching that question through its Model Context Protocol (MCP) server, which lets agents work with existing Webflow sites within each user’s permissions. Source by Webflow , now in research preview, takes that idea into a new product that brings visual editing and agents together around source code . Both depend on how much the agent understands about the system it works in. 
+
+ When an agent generates new code or makes a code change, it should find the right patterns, best practices, and architectural choices in a single session. Webflow does this with its own version of a harness — the .agents directory, which holds coding rules, risk and approval policies, skills, and the scripts agents run to validate a change. When an agent needs to test something, it reuses those scripts instead of writing new ones. 
+
+ Once code is validated, it must be safely released to production. Webflow approaches safe code release through what Sengar calls blast radius minimization: limiting the impact area of a bad change. To achieve that, he suggests shadow testing , where a new version can receive copies of live requests without serving its responses to users, and canary releases , where a small share of traffic goes to a new version before a wider rollout. He plans to implement a cell-based architecture, where the production splits into isolated cells, each serving a subset of customers, so a bad change would affect a small user group rather than everyone at once.  
+
+ Negating agentic failure  
+
+ Agents can sometimes misdiagnose a problem and try to solve it by code generation. Extensive code leads to verification and runtime issues. Sengar shares a similar incident where an agent had to pull site information for which Webflow already had a reusable React hook, useSite, within the codebase. The agent couldn’t understand what the hook was for — made an API call to fetch the data and wrote its own implementation. This worked, but bypassed the hook’s authorization and performance checks.  
+
+ “Agents are incentivized heavily to do the task at hand … there are some adjacent problems they have to solve, which they are not aware of, and they miss those.” 
+
+ The issue was caught during code review and fixed before shipping. Sengar tells The New Stack , “Agents are incentivized heavily to do the task at hand, and in that process, there are some adjacent problems they have to solve, which they are not aware of, and they miss those.” Sometimes adjacent problems can be more expensive than the task itself.   
+
+ Not every other problem goes for a human review. Some changes are marked safe for agents to make, leading to auto-approval. All thanks to an internal risk scoring system that categorizes each change based on Slack and incident history, database telemetry, and customer usage patterns. Each change gets a risk score. T4 marks low-risk changes, which agents can approve. T1 marks high-risk changes, which go to a human for review. 
+
+ Code review in Source 
+
+ Bugs trigger alerts in Webflow’s Slack. Developers tag Webflow’s internal agentic development platform, Flower — built on open standards — to fix it. Flower creates its own cloud sandbox, writes the change, opens Source to validate it, and captures screenshots and videos — attaching everything to a pull request (PR) and submitting it for human review.  
+
+ But the PR doesn’t go straight to humans; it goes to another Flower-backed agent, ReviewFlow, which reviews the code through a fresh lens based on Webflow’s historical incident data. 
+
+ “These days 95% of the bugs caught are through ReviewFlow.” 
+
+ Sengar reveals, “These days 95% of the bugs caught are through ReviewFlow.” According to him, agents tend to over-report. This made them tune ReviewFlow to flag only critical issues. He adds, “If things look good to me, I just say, ‘Great, thank you so much,’ and I click on merge approved. That’s it,” pointing to how humans do the final merge.  
+
+ LLMs for visual editing? Source makes the mark   
+
+ When asked how marketing teams will interact with Source, Sengar reveals their routine activities: copy, image, page composition, block props, and CMS content. Source helps them make such changes, but human review becomes critical in regulated industries and use cases like secure forms wired to an API or payment integrations. 
+
+ Visual coding experiences in Source, whether it’s designing a UI layer, adjusting cursor behavior, or deciding on a data structure, have multiple agents working in tandem to ship a large feature.  
+
+ Agents couldn’t understand or write Webflow’s proprietary and internal representation of a site, Webflow Design Language (WFDL) . It was important because all Webflow sites were built on it.  
+
+ Sengar describes WFDL: “It is basically HTML, CSS, and JavaScript, in a visual format. You would click on a web interface and create the DOM element of whatever you want to create, which then renders on a website.”  
+
+ According to Sengar, the agents at Frontier Labs were trained on massive public datasets from the GitHub universe. WFDL was invisible to them in the training data. It made it difficult for agents to read or write WFDL.  
+
+ As a solution, Webflow tried retrieval-augmented generation (RAG) and fine-tuning a model, but it didn’t work. That’s where Webflow made an architectural choice and moved toward code as the source of truth. He shares how agentic AI adoption in Webflow scaled when Anthropic released the Opus family of models.   
+
+ Sengar further described two editing modes in Source, sharing an example where a customer aims to make a button 20 pixels bigger. He says Source has two editing modes. The first editing mode is simple: prompt the LLM.  
+
+ The second is what he calls “pseudo-deterministic editing,” where the customer can edit the page visually and see the change. The agent screenshots the change and records which lines of HTML/CSS changed, then passes that to the model to generate equivalent React code. 
+
+ What we can and cannot do with Webflow MCP server?  
+
+ Sengar shared some Webflow MCP capabilities with The New Stack, where Enterprise Workspace owners and admins can manage members and roles. Teams can connect Claude, ChatGPT, Gemini, and Microsoft Copilot to Webflow’s MCP server to perform tasks such as building and editing pages, components, and elements; reading and writing CMS content; publishing changes; reading answer engine optimization (AEO) , and drafting Webflow’s web application firewall (WAF) rules.   
+
+ Webflow’s MCP server has limits, though its current documentation includes workspace and site member management for Enterprise Workspace owners and admins. Sengar says users still need to sign up themselves.  
+
+ Sengar reveals that Webflow runs MCP internally across its tooling. He adds that MCP remains hidden from admin use cases because of “solid governance and guardrails around the admin UI.”   
+
+ How can platform teams start with agentic AI?   
+
+ Sengar shares some actionable steps with The New Stack: “Stop prompting agents to do your work. You have to spend time helping an agent understand your system better. Start from thinking about how you can make your agent successful without always telling it what to do manually.” He explained a practical MongoDB test case, which stores documents in collections.  
+
+ “Stop prompting agents to do your work. You have to spend time helping an agent understand your system better.” 
+
+ An appropriate index can let the database find matching documents without scanning the entire collection. One wrong query and the database scans billions of documents. Sengar believes that every agent should know the rule to match index without being told each time. He adds, “The rule should live in the agent’s harness, so the agent writes the query correctly the first time.” That institutional knowledge is what prevents an outage. 
+
+ Sengar’s second recommendation is focusing on making tooling agent-ready. He recommends giving agents API or command-line access to deployment and observability tools so they can inspect and act on the information. He concludes, “If you’re debugging a problem, the agent should be able to read that fairly quickly and act on it.” 
+
+ Apply to join the Source by Webflow research preview. 
+ The post What it takes to make a platform agent-ready, according to Webflow’s CTO appeared first on The New Stack .
