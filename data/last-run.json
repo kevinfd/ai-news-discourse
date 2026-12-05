@@ -1,122 +1,122 @@
 {
-  "run_at": "2026-12-04T13:04:28Z",
-  "since": "2026-12-03T01:04:28Z",
+  "run_at": "2026-12-05T13:03:50Z",
+  "since": "2026-12-04T01:03:50Z",
   "stats": {
-    "candidates": 847,
-    "already_known": 98,
-    "not_ai": 362,
+    "candidates": 726,
+    "already_known": 95,
+    "not_ai": 336,
     "title_duplicate": 1,
-    "merged_duplicates": 5,
-    "new_unique": 381,
-    "written": 381,
-    "seconds": 351
+    "merged_duplicates": 8,
+    "new_unique": 286,
+    "written": 286,
+    "seconds": 349
   },
   "by_content_source": {
-    "summary": 176,
-    "fulltext": 202,
-    "post": 3
+    "fulltext": 119,
+    "summary": 165,
+    "post": 2
   },
   "top_sources": [
     [
-      "The Hill",
-      15
+      "Bloomberg",
+      16
     ],
     [
-      "CNBC",
-      14
+      "Business Insider",
+      15
     ],
     [
       "The Guardian",
       13
     ],
     [
-      "Forbes",
+      "The Hill",
       13
     ],
     [
-      "Mashable",
-      13
+      "CNBC",
+      12
     ],
     [
-      "Bloomberg",
-      13
-    ],
-    [
-      "TechCrunch",
+      "Financial Times",
       11
-    ],
-    [
-      "Business Insider",
-      11
-    ],
-    [
-      "The Verge",
-      10
     ],
     [
       "Techmeme",
       10
     ],
     [
-      "Channel NewsAsia",
+      "Forbes",
       10
     ],
     [
-      "The New York Times",
-      10
-    ],
-    [
-      "Scientific American",
-      9
+      "TechCrunch",
+      7
     ],
     [
       "The New Stack",
-      9
+      7
+    ],
+    [
+      "The New York Times",
+      7
     ],
     [
       "The Information",
-      8
+      6
+    ],
+    [
+      "Channel NewsAsia",
+      6
+    ],
+    [
+      "Mashable",
+      6
     ],
     [
       "Gizmodo",
-      8
-    ],
-    [
-      "Financial Times",
-      7
-    ],
-    [
-      "CNET",
-      7
-    ],
-    [
-      "Axios",
-      7
-    ],
-    [
-      "Politico",
-      7
-    ],
-    [
-      "Fast Company",
       6
     ],
     [
-      "Quartz",
+      "South China Morning Post",
       6
-    ],
-    [
-      "Engadget",
-      5
-    ],
-    [
-      "PCMag",
-      5
     ],
     [
       "Tom's Guide",
       5
+    ],
+    [
+      "CBS News",
+      5
+    ],
+    [
+      "The Hindu",
+      5
+    ],
+    [
+      "GitHub",
+      5
+    ],
+    [
+      "BBC News",
+      4
+    ],
+    [
+      "Politico",
+      4
+    ],
+    [
+      "The Verge",
+      3
+    ],
+    [
+      "ZDNet",
+      3
+    ],
+    [
+      "Scientific American",
+      3
     ]
   ],
-  "total_articles": 18836
+  "total_articles": 19122
 }

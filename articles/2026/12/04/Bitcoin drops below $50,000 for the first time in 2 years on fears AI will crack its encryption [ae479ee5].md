@@ -1,0 +1,48 @@
+---
+id: "ae479ee5b670608c"
+title: "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption"
+url: "https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+link: "https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+source: "CNBC"
+domain: "cnbc.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-04T20:52:36Z"
+published_date: "2026-12-04"
+collected_at: "2026-12-05T13:03:50Z"
+authors: ["zzzeek"]
+language: "en"
+summary: "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses."
+tags: []
+orgs: []
+topics: ["business & funding", "policy & regulation"]
+content_source: "fulltext"
+word_count: 436
+paywalled: false
+image: null
+discussion_url: "https://news.ycombinator.com/item?id=50765013"
+score: 52
+comments: 31
+community: "Hacker News"
+---
+
+# Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption
+
+CNBC · zzzeek · 2026-12-04
+
+Bitcoin fell below $50,000 for the first time in two years on Friday on fears artificial intelligence would one day crack its encryption.
+The world's largest cryptocurrency was last trading lower by 7% at $48,256.48, according to CoinMetrics. Earlier, it fell as low as $47,468.29.
+Bitcoin plunged on Thursday after intelligence agencies and tech giants urged an upgrade of security infrastructure to so-called post-quantum cryptography — standards designed to withstand future attacks from quantum computers and other emerging technologies.
+The National Security Agency warned that advances in artificial intelligence have shown the ability to solve complex math problems that could have "real implications" for digital security systems.
+This rattled investors because cryptocurrencies are built on a form of cryptography.
+The NSA and other government bodies said recent AI advances do not pose an "immediate and widespread threat" to cryptography currently in use. But the warning was enough to send crypto markets spiraling.
+Bitcoin saw its "largest capitulation day ever" on Thursday, according to data platform Glassnode. Bitcoin holders realized $4 billion in losses above the $3.2 billion peak of June 2022, Glassnode said in a post on X.
+Bitcoin also saw its largest liquidation in five years, Glassnode said.
+There were more than $2.7 billion worth of liquidations across all cryptocurrencies on Thursday, Coinglass data shows. Liquidations happen when a cryptocurrency hits a certain price, and traders' positions are automatically sold.
+The warning from the NSA and tech companies doesn't change the investment case for bitcoin, said Bill Miller, chief investment officer at Miller Value Partners.
+Bitcoin's plunge on Thursday was not "entirely rational," Miller said.
+"If you think about the psyche of owners coming into this, it was already fragile, given that the price had already been cut in half from its peak," he added.
+Bitcoin hit an all-time high above $126,000 in October 2025 and has since fallen more than 60%. Large drawdowns are typical of previous bitcoin cycles. Higher Federal Reserve interest rates, combined with investor attention gravitating towards AI stocks, have put pressure on bitcoin's price.
+Brian Kelly, founder of trading firm Bracket22, said the current environment is not right for a bitcoin rally.
+"Think about what makes bitcoin go up. You need a ton of liquidity, that means you need to have the Fed pivot… now overhanging it you have this quantum upgrade that you need to do and that uncertainty," Kelly told CNBC's "Power Lunch" on Wednesday.
+"Until you get those two things solved, and those are not small things, I think it's going to be hard for bitcoin to have any type of sustainable rally from here," he said.
