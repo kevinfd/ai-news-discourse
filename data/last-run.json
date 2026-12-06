@@ -1,122 +1,122 @@
 {
-  "run_at": "2026-12-05T13:03:50Z",
-  "since": "2026-12-04T01:03:50Z",
+  "run_at": "2026-12-06T13:03:45Z",
+  "since": "2026-12-05T01:03:45Z",
   "stats": {
-    "candidates": 726,
-    "already_known": 95,
-    "not_ai": 336,
+    "candidates": 460,
+    "already_known": 61,
+    "not_ai": 244,
     "title_duplicate": 1,
-    "merged_duplicates": 8,
-    "new_unique": 286,
-    "written": 286,
-    "seconds": 349
+    "merged_duplicates": 5,
+    "new_unique": 149,
+    "written": 149,
+    "seconds": 409
   },
   "by_content_source": {
-    "fulltext": 119,
-    "summary": 165,
+    "fulltext": 72,
+    "summary": 75,
     "post": 2
   },
   "top_sources": [
     [
-      "Bloomberg",
-      16
-    ],
-    [
-      "Business Insider",
-      15
-    ],
-    [
-      "The Guardian",
-      13
-    ],
-    [
-      "The Hill",
-      13
-    ],
-    [
-      "CNBC",
+      "Techmeme",
       12
     ],
     [
-      "Financial Times",
-      11
+      "Bloomberg",
+      9
     ],
     [
-      "Techmeme",
-      10
+      "The Guardian",
+      6
     ],
     [
-      "Forbes",
-      10
+      "Business Insider",
+      6
     ],
     [
-      "TechCrunch",
-      7
+      "CNBC",
+      6
     ],
     [
       "The New Stack",
-      7
-    ],
-    [
-      "The New York Times",
-      7
-    ],
-    [
-      "The Information",
-      6
-    ],
-    [
-      "Channel NewsAsia",
-      6
-    ],
-    [
-      "Mashable",
-      6
-    ],
-    [
-      "Gizmodo",
-      6
-    ],
-    [
-      "South China Morning Post",
-      6
-    ],
-    [
-      "Tom's Guide",
       5
     ],
     [
       "CBS News",
-      5
-    ],
-    [
-      "The Hindu",
-      5
-    ],
-    [
-      "GitHub",
-      5
-    ],
-    [
-      "BBC News",
       4
     ],
     [
-      "Politico",
-      4
+      "TechCrunch",
+      3
     ],
     [
       "The Verge",
       3
     ],
     [
-      "ZDNet",
+      "Financial Times",
       3
     ],
     [
-      "Scientific American",
+      "The Information",
       3
+    ],
+    [
+      "Fast Company",
+      3
+    ],
+    [
+      "Engadget",
+      3
+    ],
+    [
+      "Gizmodo",
+      3
+    ],
+    [
+      "Simon Willison",
+      3
+    ],
+    [
+      "GitHub",
+      3
+    ],
+    [
+      "MarkTechPost",
+      2
+    ],
+    [
+      "WIRED",
+      2
+    ],
+    [
+      "Forbes",
+      2
+    ],
+    [
+      "Axios",
+      2
+    ],
+    [
+      "The Hill",
+      2
+    ],
+    [
+      "Mashable",
+      2
+    ],
+    [
+      "Towards Data Science",
+      2
+    ],
+    [
+      "ABC News Australia",
+      2
+    ],
+    [
+      "Nature",
+      2
     ]
   ],
-  "total_articles": 19122
+  "total_articles": 19271
 }
