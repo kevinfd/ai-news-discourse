@@ -1,68 +1,83 @@
 {
-  "run_at": "2026-12-06T13:03:45Z",
-  "since": "2026-12-05T01:03:45Z",
+  "run_at": "2026-12-07T13:04:59Z",
+  "since": "2026-12-06T01:04:59Z",
   "stats": {
-    "candidates": 460,
-    "already_known": 61,
-    "not_ai": 244,
-    "title_duplicate": 1,
-    "merged_duplicates": 5,
-    "new_unique": 149,
-    "written": 149,
-    "seconds": 409
+    "candidates": 533,
+    "already_known": 37,
+    "not_ai": 292,
+    "merged_duplicates": 6,
+    "new_unique": 198,
+    "written": 198,
+    "seconds": 395
   },
   "by_content_source": {
-    "fulltext": 72,
-    "summary": 75,
-    "post": 2
+    "fulltext": 86,
+    "summary": 111,
+    "post": 1
   },
   "top_sources": [
+    [
+      "Forbes",
+      13
+    ],
     [
       "Techmeme",
       12
     ],
     [
-      "Bloomberg",
-      9
+      "Financial Times",
+      10
     ],
     [
-      "The Guardian",
-      6
+      "Bloomberg",
+      10
     ],
     [
       "Business Insider",
-      6
+      9
     ],
     [
-      "CNBC",
-      6
+      "Mashable",
+      9
     ],
     [
-      "The New Stack",
-      5
+      "Nature",
+      8
     ],
     [
-      "CBS News",
-      4
-    ],
-    [
-      "TechCrunch",
-      3
-    ],
-    [
-      "The Verge",
-      3
-    ],
-    [
-      "Financial Times",
-      3
+      "Quartz",
+      7
     ],
     [
       "The Information",
-      3
+      5
     ],
     [
-      "Fast Company",
+      "Axios",
+      5
+    ],
+    [
+      "TechCrunch",
+      4
+    ],
+    [
+      "The Guardian",
+      4
+    ],
+    [
+      "Gizmodo",
+      4
+    ],
+    [
+      "South China Morning Post",
+      4
+    ],
+    [
+      "note",
+      4
+    ],
+    [
+      "The Verge",
       3
     ],
     [
@@ -70,31 +85,23 @@
       3
     ],
     [
-      "Gizmodo",
+      "Channel NewsAsia",
       3
     ],
     [
-      "Simon Willison",
+      "The New York Times",
       3
     ],
     [
-      "GitHub",
+      "Twitter",
       3
     ],
     [
-      "MarkTechPost",
+      "Scientific American",
       2
     ],
     [
-      "WIRED",
-      2
-    ],
-    [
-      "Forbes",
-      2
-    ],
-    [
-      "Axios",
+      "Fast Company",
       2
     ],
     [
@@ -102,21 +109,13 @@
       2
     ],
     [
-      "Mashable",
+      "Fox News",
       2
     ],
     [
-      "Towards Data Science",
-      2
-    ],
-    [
-      "ABC News Australia",
-      2
-    ],
-    [
-      "Nature",
+      "The New Stack",
       2
     ]
   ],
-  "total_articles": 19271
+  "total_articles": 19469
 }
