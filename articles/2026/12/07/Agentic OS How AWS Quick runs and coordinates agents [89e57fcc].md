@@ -1,0 +1,62 @@
+---
+id: "89e57fcc67f90251"
+title: "Agentic OS: How AWS Quick runs and coordinates agents"
+url: "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents"
+link: "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents"
+source: "AWS Machine Learning Blog"
+domain: "aws.amazon.com"
+source_type: "company_blog"
+collector: "rss"
+date: "2026-12-07T16:13:29Z"
+published_date: "2026-12-07"
+collected_at: "2026-12-08T13:03:58Z"
+authors: ["Edouard Belval"]
+language: "en"
+summary: "In the first post of this series, Taxonomy of agentic primitives in AWS Quick , we described the primitives that Quick is built from. Those primitives are an agent that does the work, a trigger that starts it, and capabilities that give it what it needs. This post is about the system that runs these agents. \n As we built Quick, we kept asking how agents can work on their own for as long as a job…"
+tags: ["AWS Quick", "Intermediate (200)", "Thought Leadership"]
+orgs: ["Amazon"]
+topics: ["agents & coding", "models & research", "jobs & society", "products & launches"]
+content_source: "fulltext"
+word_count: 1343
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Agentic OS: How AWS Quick runs and coordinates agents
+
+AWS Machine Learning Blog · Edouard Belval · 2026-12-07
+
+Artificial Intelligence
+Agentic OS: How AWS Quick runs and coordinates agents
+In the first post of this series, Taxonomy of agentic primitives in AWS Quick, we described the primitives that Quick is built from. Those primitives are an agent that does the work, a trigger that starts it, and capabilities that give it what it needs. This post is about the system that runs these agents.
+As we built Quick, we kept asking how agents can work on their own for as long as a job takes, keep their work when the user closes the laptop, and coordinate when they share a job. For example, some requests keep an agent busy for 10 minutes, and the user can close the window and still get the result. When an agent needs an answer from a person, which can take an hour, the rest of the work does not wait.
+Operating systems solved this for programs long ago. A program that waits for input is set aside until the input arrives, and a program that crashes does not take the others down. We built the layer that runs Quick agents the same way and call it the agentic OS. We then released it as open source as part of Strands Agents and AI Functions, so you can run your own agents on it. Figure 1 shows the mapping we use throughout this post, with each part of a computer next to its counterpart in the agentic OS.
+In this post, we describe how the agentic OS works. We start with the coordinator, then workers and sessions, then surfaces, and finish with deep research, which we built on top of all of them.
+Coordinating agents
+The coordinator works with threads (AIThreads in the AI Functions repo). A thread is what we call a running agent together with its state: its conversation, workspace, status, and a log of what it did. The chat is a thread that stays alive for the whole conversation and wakes up on every new message. A task is a thread that runs once, for one objective, and then ends.
+We built the coordinator as plain code, with no model in it, so its decisions are deterministic. It decides which worker runs each thread and passes messages between threads. When threads compete for a worker, it goes by priority: a chat reply goes before a background research track, and scheduled routines go last. Agents use the coordination layer as tools, like any other capability: start a task, check on it, stop it, and collect its results.
+When the work calls for it, a thread (the parent) starts a task, which is a child thread with its own objective. The parent decides what the child inherits (the conversation so far, its tools, and the shared workspace) and which model it runs on. As in an operating system, the parent can wait for the child or carry on. When a background child finishes, the coordinator adds its result to the parent’s conversation as a message that starts a fresh turn.
+If the work is split across several tasks, a task group gathers them, and the parent gets one notice when the whole group is done. Following progressive disclosure, the group tools stay hidden until the agent loads the skill for parallel work. The user can also move a running reply to the background, where it carries on as a task.
+Permissions show best how threads stop and start. When a tool needs the user’s approval, such as sending an email, the thread halts at that call and an approval card reaches the chat. The other threads, the chat included, keep running, and when the user answers, the coordinator passes the answer back and the thread carries on from where it stopped. Figure 2 shows this flow.
+Workers and sessions: Where agents run, and how their work survives
+The coordinator runs in a supervising process next to the gateway that the apps connect to. Agents run in worker processes, each holding many threads and doing the expensive work: model calls, tool calls, and streaming. A stuck model call or a crashed tool takes down one worker and nothing else.
+Agents run for a long time and machines do not, so nothing important lives only in a worker’s memory. Every conversation is a session, and so is each task and each routine run. A session is a list of events that is only ever added to, and from it we rebuild both what the user sees and what the model sees. The same record lets a background task outlive a closed app, a reconnecting app catch up, and a thread that lost its worker pick up elsewhere. Background agents also read it to learn memories and suggest skill updates. Figure 3 shows what happens when a worker is lost.
+One runtime, many surfaces
+One runtime serves every app: desktop, web, mobile, the browser extension, the Office add-ins, and Teams. A surface gets no agent of its own, only a configuration of the tools, capabilities, and skills it can show. A new surface means a new configuration and client, not new agent code. A run belongs to the runtime, not to the window it started from, so a user can start work on the desktop and read the result on a phone.
+Case study: Deep research on the agentic OS
+Deep research splits a question into research tracks that search in parallel, and returns a cited report as a document, a slide deck, or a spreadsheet.
+We built our first deep research agent last year as a standalone system in 6 months. When the agentic OS was ready, we rebuilt it as a skill that the chat agent loads on demand. The first version arrived 2 weeks after the coordinator and matched the previous agent’s quality. We evaluated the current version on DRACO, a public deep research benchmark, against four other leading agents, and it scored the highest (82.2).
+When the user asks for deep research, the chat agent first proposes a plan, a list of research tracks, and waits for the user to approve or change it. Each approved track then runs as its own task, and the chat agent ends its turn so the user can keep chatting. When the tracks finish, the chat agent gets a new turn and writes the report from their findings.
+The new design gave deep research three things the previous agent did not have, all from the OS rather than research-specific code:
+- Planning in the conversation: The previous agent also made a plan, but outside any chat. Now the plan is part of the conversation, so it uses what the user shared earlier, and the user changes it by replying.
+- Auditability: Each track keeps its own conversation, and the plan links to it, so the user can see every search it ran and every page it read.
+- Control over tracks: The user can pause, resume, or stop one track while the others continue, and can steer a running track by telling the chat.
+Deep research also needed no planner, search tools, or deck builder of its own, because capabilities on the OS reuse each other. Its plan comes from the planning tools that any chat task can use. Its tracks search with the chat agent’s tools and connectors (the web, attached files, spaces, AWS Quick Sight, Slack, and Outlook). When the user asks for a deck, the Presentations skill builds it with the research citations on the slides.
+Conclusion
+Primitives say what an agent can do. The agentic OS decides how that work runs: on which worker, under which rules, with what record, in front of which user. Keeping control flow in a deterministic coordinator and judgment in the agents is what let us build deep research as a skill rather than a system of its own. Experiment with the agentic OS (part of ai-functions) and Strands yourself using our open-sourced packages.
+Acknowledgements
+Thanks to Deepti Kapoor and the data team for their help with evaluation data.
