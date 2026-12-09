@@ -1,59 +1,76 @@
 {
-  "run_at": "2026-12-08T13:03:58Z",
-  "since": "2026-12-07T01:03:58Z",
+  "run_at": "2026-12-09T13:04:33Z",
+  "since": "2026-12-08T01:04:33Z",
   "stats": {
-    "candidates": 739,
-    "already_known": 62,
-    "not_ai": 360,
-    "merged_duplicates": 13,
-    "new_unique": 304,
-    "written": 304,
-    "seconds": 340
+    "candidates": 861,
+    "already_known": 75,
+    "not_ai": 412,
+    "title_duplicate": 1,
+    "merged_duplicates": 15,
+    "new_unique": 358,
+    "written": 358,
+    "seconds": 377
   },
   "by_content_source": {
-    "summary": 138,
-    "fulltext": 162,
-    "post": 4
+    "fulltext": 196,
+    "summary": 157,
+    "post": 5
   },
   "top_sources": [
     [
-      "AWS Machine Learning Blog",
-      20
-    ],
-    [
-      "Bloomberg",
-      15
-    ],
-    [
-      "Techmeme",
-      12
-    ],
-    [
-      "Forbes",
-      12
-    ],
-    [
-      "Scientific American",
-      10
+      "TechCrunch",
+      16
     ],
     [
       "Business Insider",
-      10
+      14
+    ],
+    [
+      "Bloomberg",
+      14
     ],
     [
       "Mashable",
-      10
+      13
     ],
     [
       "The Guardian",
+      12
+    ],
+    [
+      "CNBC",
+      11
+    ],
+    [
+      "The Information",
+      11
+    ],
+    [
+      "Forbes",
+      11
+    ],
+    [
+      "ZDNet",
       9
     ],
     [
-      "Financial Times",
+      "Techmeme",
       9
     ],
     [
-      "TechCrunch",
+      "The New Stack",
+      9
+    ],
+    [
+      "The Hindu",
+      9
+    ],
+    [
+      "The Verge",
+      8
+    ],
+    [
+      "Scientific American",
       8
     ],
     [
@@ -61,11 +78,11 @@
       8
     ],
     [
-      "CNBC",
+      "Financial Times",
       7
     ],
     [
-      "The Information",
+      "Axios",
       6
     ],
     [
@@ -73,49 +90,33 @@
       6
     ],
     [
-      "Channel NewsAsia",
-      6
-    ],
-    [
-      "Gizmodo",
-      6
-    ],
-    [
-      "The New York Times",
+      "PCMag",
       6
     ],
     [
       "South China Morning Post",
-      5
+      6
     ],
     [
-      "Hacker News",
+      "Ars Technica",
       5
     ],
     [
       "Engadget",
-      4
+      5
     ],
     [
-      "Fast Company",
-      4
+      "CNET",
+      5
     ],
     [
-      "PCMag",
-      4
+      "Euronews",
+      5
     ],
     [
-      "The New Stack",
-      4
-    ],
-    [
-      "Tom's Guide",
-      4
-    ],
-    [
-      "The Hindu",
-      4
+      "Channel NewsAsia",
+      5
     ]
   ],
-  "total_articles": 19773
+  "total_articles": 20131
 }

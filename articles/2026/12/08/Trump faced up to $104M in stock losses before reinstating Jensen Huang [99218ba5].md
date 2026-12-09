@@ -1,0 +1,78 @@
+---
+id: "99218ba5e9f71405"
+title: "Trump faced up to $104M in stock losses before reinstating Jensen Huang"
+url: "https://cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+link: "https://cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+source: "CNBC"
+domain: "cnbc.com"
+source_type: "community"
+collector: "hackernews"
+date: "2026-12-08T15:03:28Z"
+published_date: "2026-12-08"
+collected_at: "2026-12-09T13:04:33Z"
+authors: ["lilerjee"]
+language: "en"
+summary: "President Donald Trump was watching the stock market when he called into CNBC on Nov. 23 to celebrate the return of Nvidia CEO Jensen Huang, an extraordinary corporate comeback Trump himself helped engineer.\n\"I'm looking at your charts, and it's so well received,\" Trump said as the chipmaker's shares soared by more than 30%.\nAmong the beneficiaries of that rally was the president himself.\nBy the…"
+tags: []
+orgs: ["Nvidia", "US government", "China", "Google", "Meta", "Microsoft", "Amazon", "Apple"]
+topics: ["chips & infrastructure", "business & funding", "policy & regulation", "safety & ethics"]
+content_source: "fulltext"
+word_count: 1619
+paywalled: false
+image: null
+discussion_url: "https://news.ycombinator.com/item?id=50809249"
+score: 17
+comments: 0
+community: "Hacker News"
+---
+
+# Trump faced up to $104M in stock losses before reinstating Jensen Huang
+
+CNBC · lilerjee · 2026-12-08
+
+President Donald Trump was watching the stock market when he called into CNBC on Nov. 23 to celebrate the return of Nvidia CEO Jensen Huang, an extraordinary corporate comeback Trump himself helped engineer.
+"I'm looking at your charts, and it's so well received," Trump said as the chipmaker's shares soared by more than 30%.
+Among the beneficiaries of that rally was the president himself.
+By the closing bell Nov. 23, Trump's investments in Nvidia and 24 companies tied to the chipmaker would have gained as much as $38.5 million in paper value from the closing bell on Nov. 20, the previous trading day, according to a CNBC analysis based on his most recent financial disclosures, which cover transactions through September, and FactSet market data.
+The rally would have helped Trump regain some of the up to roughly $104 million his holdings had lost from the eve of reports linking Huang to a suspected Chinese spy through the last trading day before Huang's return, with roughly 60% of the single-day gains coming from companies other than Nvidia.
+CNBC found no evidence that Trump's personal financial interests motivated his intervention at Nvidia. But ethics experts said independent management does not eliminate the potential for conflicts of interest.
+The episode underscores just how much Trump and his family have riding on the artificial intelligence boom he has championed as president. From the tech giants buying Nvidia's chips to the startups it bankrolls, Trump and his two eldest sons have amassed financial stakes across the industry.
+"It's not a great look to have a president leaning on a corporate board to bring back a CEO when his own net worth swings by tens of millions of dollars on the stock's reaction," said Virginia Canter, chief counsel at Democracy Defenders Action, a bipartisan group that tracks corruption and government ethics. "It has the looks of something rotten."
+To estimate Trump's holdings, CNBC analyzed Trump's annual and periodic financial disclosures, using the midpoint of disclosed trade values because investments are reported in dollar ranges, along with FactSet's volume-weighted average prices on transaction dates. The analysis assumes no trades since September, the latest month for which records are available, and reflects paper gains and losses.
+Asked by CNBC's Eamon Javers on Nov. 23 whether the preceding week's tech sell-off had influenced his decision to intervene, Trump said, "Probably so, but the bigger impact was the long term," arguing that retaining Huang's technical expertise was critical to the U.S.' ability to compete with China.
+In the same interview, Trump sought to draw a clear line between his official duties and Huang's business.
+"I run the country. I don't run Nvidia," the president said.
+The White House told CNBC, in response to questions about Trump benefiting from the Nvidia bounce, that the president's investments are independently managed through computer-based portfolios that track market indexes. Neither Trump nor his family has "any ability to direct, influence, or provide input regarding how the portfolio is invested or when investments are bought or sold," White House spokesman Davis Ingle said in a statement.
+"An outside money manager doesn't fix this if the president still knows what he owns," said Richard Painter, the former chief White House ethics lawyer for President George W. Bush and now a corporate law professor at the University of Minnesota.
+Riding the AI boom
+When Trump returned to office in 2025, his investments in Nvidia and the constellation of companies tied to it — including its major customers, suppliers, business partners and companies it has invested in — were relatively modest. Within a year, however, they dominated his stock portfolio.
+Trump's stake in Nvidia alone grew from between $615,000 and $1.3 million at the end of 2024 to between $12.5 million and $58 million a year later.
+Across the same 22 Nvidia-linked companies in which Trump disclosed holdings at the end of both 2024 and 2025, the combined value surged more than tenfold, jumping from at most $6.4 million to at least $66 million.
+By year-end 2025, those Nvidia-linked stakes accounted for as much as a quarter of Trump's total stock portfolio, which was valued at up to $1.2 billion, with Alphabet, Apple, Nvidia, Broadcom, Microsoft, Amazon and Meta ranking as his seven largest individual holdings based on disclosed values.
+"I'm sure that'll be a good investment," Trump quipped at an AI summit in Washington in July 2025, after touting Nvidia's $500 billion investment commitment and the hundreds of billions of dollars Meta, Amazon, Google and Microsoft were pouring into AI infrastructure.
+At the same time, his administration was laying the groundwork for an AI building spree – moving to fast-track data center construction, expand energy production and open overseas markets for U.S. tech, often against public backlash.
+Huang and Trump have also met or appeared together at least 15 times since the president returned to office, CNBC previously reported. During that time, the administration eased restrictions on Nvidia's chip sales to China.
+But in recent months, the AI trade began to crack.
+Investors have questioned whether tech giants could recoup their massive capital spending, whether companies such as Oracle and CoreWeave, both of which Trump is invested in, were taking on too much debt, and whether Nvidia's practice of bankrolling its own customers was artificially inflating demand.
+Huang's resignation seemed to act as an accelerant, fueling a broader tech sell-off and stoking fears that the AI bubble was beginning to burst. By Nov. 20, all three major U.S. stock indexes — the Dow Jones Industrial Average, the S&P 500 and the Nasdaq Composite Index — had fallen into correction territory, down at least 10% from their October record highs.
+"When the bellwether stumbles, everything tied to AI infrastructure can get hit," said Ed Mills, a Washington policy analyst at Raymond James.
+The rout would have erased roughly a fifth of the value of Trump's holdings across the full basket of 25 companies under CNBC's upper-end estimate, with combined losses in Alphabet, Micron and Dell rivaling those in Nvidia alone.
+Against that backdrop, Trump pressed Nvidia's board to reinstate Huang, assuring its directors that his return posed no threat to national security.
+As Trump likened Nvidia's stock to a "rocket ship going in the right direction," his stake in the chipmaker would have recovered nearly $15 million on Nov. 23, while the broader rally lifted his other battered tech holdings.
+Despite the rally that accompanied Huang's return, Trump's holdings across the 25 companies would still have been down as much as $71 million between the Oct. 28 and Nov. 27 closing bells.
+"Getting Mr. Huang back helped temper some worries about where the company would be headed," Mills told CNBC. "But it didn't make the Washington scrutiny or the spending questions go away. That's part of the reason why the sector is still sitting below its highs."
+A family affair
+The president isn't the only Trump with money riding on Nvidia's business decisions.
+When Nvidia struck a $17 billion licensing deal with AI chip startup Groq in December 2025, one of the beneficiaries was a company partly owned by Trump's two eldest sons.
+Donald Trump Jr. and Eric Trump collectively own roughly 11% of Dominari Holdings, a financial services firm based in Trump Tower, according to its November proxy statement. The brothers each received 750,000 shares in connection with their appointments to its advisory board shortly after their father returned to office.
+The Nvidia deal more than doubled Dominari's money on a $25,000 investment in Groq, generating a $58,000 payout in April, according to a November securities filing. A separate Dominari investment vehicle had also raised roughly $1.6 million from 36 investors to back the startup, a 2024 filing shows.
+Another early backer of Groq was 1789 Capital, the venture capital firm where Trump Jr. is a partner. The firm participated in a $750 million funding round in September 2025 that valued Groq at $6.9 billion just three months before the Nvidia deal.
+Groq shareholders received an initial $7.6 billion payout in February as a result of the deal, according to a securities filing by another investor, Powerlaw. Neither Dominari nor 1789 Capital has disclosed its full proceeds, nor is it clear how much the Trump brothers personally gained.
+"When a company can generate financial windfalls for the president's children through its business deals, that raises another set of ethics questions," Canter told CNBC.
+Groq is one of at least 10 companies backed by both Nvidia and 1789 Capital, accounting for roughly a third of the venture capital firm's reported portfolio. The two firms have participated alongside other investors in at least seven funding rounds that collectively raised more than $10 billion, according to a CNBC analysis of corporate announcements and investment records.
+CNBC found no evidence of improper conduct in the business dealings between Nvidia and firms tied to the Trump family.
+"Nvidia is involved in every part of the A.I. industry, thus overlap among these investments is expected and reflects how connected these sectors are," said Alexa Henning, a spokesperson for 1789, in a statement. "To impute anything from this simple economic reality would be inaccurate and irresponsible."
+Dominari Holdings and Nvidia did not respond to CNBC's requests for comment. The Trump Organization did respond to questions about the family's business ties to Nvidia.
+Those financial ties are coming into sharper focus as Nvidia faces mounting pressure in Washington.
+The Justice Department is examining the Groq deal over antitrust concerns, The New York Times reported in September. Lawmakers are investigating allegations that Nvidia's advanced chips were diverted to China, as well as the circumstances surrounding Huang's reinstatement.
+That scrutiny is likely to intensify in January, when Democrats take control of Congress and its investigative committees.

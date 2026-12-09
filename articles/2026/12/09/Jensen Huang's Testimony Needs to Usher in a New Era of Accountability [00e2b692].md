@@ -1,0 +1,65 @@
+---
+id: "00e2b6923b607cea"
+title: "Jensen Huang's Testimony Needs to Usher in a New Era of Accountability"
+url: "https://thenation.com/article/politics/jensen-huang-nvidia-congress-corruption"
+link: "https://thenation.com/article/politics/jensen-huang-nvidia-congress-corruption"
+source: "The Nation"
+domain: "thenation.com"
+source_type: "community"
+collector: "hackernews"
+date: "2026-12-09T04:32:46Z"
+published_date: "2026-12-09"
+collected_at: "2026-12-09T13:04:33Z"
+authors: ["petethomas"]
+language: "en"
+summary: "Jensen Huang’s Testimony Needs to Usher in a New Era of Accountability\nThe Nvidia CEO faced serious public scrutiny for one of the first times in his career—and now all the other corruptionists on high must follow suit.\nLast week, Nvidia CEO Jensen Huang was subjected to a bipartisan shellacking, chiefly at the hands of soon-to-be chair of the Senate Banking Committee Elizabeth Warren. Over the…"
+tags: []
+orgs: ["Nvidia", "China", "US government", "Tesla"]
+topics: ["chips & infrastructure", "policy & regulation"]
+content_source: "fulltext"
+word_count: 1894
+paywalled: false
+image: null
+discussion_url: "https://news.ycombinator.com/item?id=50818430"
+score: 16
+comments: 3
+community: "Hacker News"
+---
+
+# Jensen Huang's Testimony Needs to Usher in a New Era of Accountability
+
+The Nation · petethomas · 2026-12-09
+
+Jensen Huang’s Testimony Needs to Usher in a New Era of Accountability
+The Nvidia CEO faced serious public scrutiny for one of the first times in his career—and now all the other corruptionists on high must follow suit.
+Last week, Nvidia CEO Jensen Huang was subjected to a bipartisan shellacking, chiefly at the hands of soon-to-be chair of the Senate Banking Committee Elizabeth Warren. Over the course of 15 or so hours, Warren and her committee colleagues grilled Huang about his affair with Alice Huang, an alleged Chinese spy, seeking to establish whether the liaison led to the sale of cutting-edge AI chips to China via her firm, Megaspeed. They also questioned Huang to see if he was responsible for passing sensitive information to Chinese intelligence via his romantic partner, unwittingly or otherwise.
+Warren, who is famously unsympathetic to tech billionaires pretending to be unaware of how their companies operate and who their clients are, at one point expressed disbelief at the embattled CEO’s claim that he knew nothing about Nvidia chips coming into China as news of the illegal shipments dominated TV broadcasts and newspaper coverage. An unlikely ally, GOP Senator John Kennedy of Louisiana, took up the same refrain. “We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of Nvidia chips and technology,” he said to Huang.
+“Nvidia is making a 75 percent profit margin on those chips. She’s using that technology to run a data center or data centers, whose main customers were Chinese companies listed as military, as Chinese military companies by the Department of Defense, and on top of that, she wants to have sex with you. That didn’t raise any red flags?”
+Throughout his ordeal, Huang looked like he had walked into the hearing expecting to receive a slap on the wrist only to realize he’d be getting a series of punches in the face. That Huang, like any tech billionaire, had a retinue of PR people, lawyers, and other experts to prep him for the hearing didn’t seem to make a difference. He was still visibly shaken, and taken aback.
+And why shouldn’t he be? Tech billionaires are not accustomed to being yelled at by people with less money. Silicon Valley is a closed ecosystem, where a tech billionaire’s understanding of how the world works is almost entirely shaped by what other tech billionaires believe. To ensure that this loop of self-exaltation develops no hitches, tech moguls also surround themselves with yes-men who affirm their brilliance and vision at every turn.
+Huang is an advanced sufferer of this brand of toxic Silicon Valley megalomania. He’s a notoriously ill-tempered control freak who refused to hire a chief operating officer—the corporate executive who’s typically charged with conveying unpleasant truths to bosses—and has 60 direct reports at Nvidia. His favorite motivational tool for employees is humiliation. According to a New York Times report, he told one employee who’d provoked his ire that he “would rip off the top of their head and ‘pee on your brain.’” Aside from his affair with Huang, he also had an affair with one of those direct reports, who took leave from the company. His grasp of basic fiduciary responsibilities—to say nothing of basic labor-law strictures—is broadly parallel to Henry Ford’s posture toward philo-semitism.
+That’s why Nvidia’s board of directors was poised to fire him, prompting his resignation—a stretch of sanity that lasted less than a fortnight. Huang was reinstated largely thanks to the intervention of President Donald Trump, another ex-CEO with a long history of sexual impropriety, nastiness toward employees, and potentially fraudulent financial behavior—with an assist from the reliable MAGA lackey and former Silicon Valley venture capitalist Vice President JD Vance.
+Even so, the broad repercussions of Huang’s misconduct in the battle for global chip dominance were dire enough that both Republicans and Democrats summoned him to Capitol Hill. That this was a bipartisan effort should not be read as total comity on the issue. Both parties are aware of the electorate’s growing hostility toward data centers and other excesses of the tech industry, but Republicans have been largely accommodating of Silicon Valley CEOs who behave inappropriately, break the law, and intervene on behalf of foreign powers. Elon Musk alone has a laundry list of offenses that make Huang’s transgressions seem like little more than a parking violation, without experiencing anything like the sustained and unfriendly scrutiny Huang has faced. I suspect this is because Huang is an easier villain for Republicans to sell to the MAGA base: a hawkish stance on China has been a core part of their foreign policy messaging around tariffs and AI development. What’s more, Huang is not a white guy—and GOP voters are not likely to be detained by the complications arising from Huang’s Taiwanese heritage.
+None of this is to say that Huang doesn’t deserve the evisceration he got last week—and when Warren and other Democrats start heading congressional committees next month, he will likely get much worse. But it’s telling that a tech edgelord like Musk is allowed to throttle his Starlink satellite system on behalf of a foreign power—and that the follow-on effect of that license is that Iran has employed Starlink technology to stage attacks on the US military. But as a white, well-connected MAGA main character (despite his recent half-hearted protestations to the contrary), he cannot be ousted as CEO no matter how many inappropriate relationships he might have with subordinates or how many times he’s been sued by the SEC. Holding Musk accountable would mean indicting the Trumpified GOP for its role in handing him even more power and influence via government contracts, while unleashing him to conduct his nihilistic wrecking-ball campaign on the federal government as the baron of DOGE, which is producing hundreds of thousands of deaths globally from the dismantling of USAID alone.
+Nevertheless, after two full years of complete MAGA impunity, the specter of accountability before Congress is a welcome development. Democrats should use the momentum coming off the Huang hearings to attack elite malfeasance, corruption, and misconduct across the board.
+I wrote a few weeks ago that Democrats run the risk of losing the confidence of the voters who were responsible for the historic midterm wins if they do not pursue accountability alongside material advances in policymaking. After all, what good is legislation if the rich and powerful can ignore the law at will?
+There are many reasons trust in institutions has declined in the last century. But the trend is largely traceable to the perception that our lead networks of power and influence operate at the behest of corrupt elites. The overriding—and largely accurate—corollary of this view is that these elites are immune from consequences for immoral and illegal behavior, while regular people are rigorously punished for small infractions. This is why corruption and inequality are inextricably linked in the minds of the electorate—a core dynamic that renders calls to focus narrowly on material concerns like affordability at the expense of accountability counterproductive.
+As the results of the midterms drove home in unmistakable terms—with clear majorities of voters citing the issue of corruption as the key driver behind their votes—Americans know all too well that their financial struggles are being caused by people who have never wanted for anything and are currently decorating the White House in gold-leaf at taxpayer expense. They know, in other words, that the call is coming from inside the White House.
+And their patience is waning. Nowhere is that more apparent than in the swift backlash against AI companies, whose chief executives would probably have been universally venerated as innovators even five years ago, but are now the butt of jokes on Saturday Night Live. No one trusts them—especially when they throw up their hands and insist they can do nothing about AI risks that may be existential for humanity, as if a data apocalypse is simply an inevitability they have no power to stop.
+Popular
+“swipe left below to view more authors”Swipe →
+The blast radius from the Huang testimony will extend far beyond whatever reckoning may be in store for Nvidia. If Congress prioritizes holding elites accountable in a meaningful way, Huang won’t be the last CEO trying to convince lawmakers that he really had no idea that his company was supposed to comply with the law. A serious anti-corruption crusade on Capitol Hill would also ensnare the enablers of the norm-defying overclass in government and the rest of American society.
+The Huang scandal is already causing distress in the Trump cabinet. Commerce Secretary Howard Lutnick appears to have killed investigations into chip smuggling and will be hauled in to testify before the Senate Banking Committee on December 17—after initially saying he wouldn’t comply with congressional inquiries. Like Huang, Lutnick cannot not believe that he’s being dragged in to answer for himself, potentially under threat of subpoena; like his boss in the Oval Office, he’s blaming the “vicious nasty media,” which has the temerity to demand that he do his job.
+Huang and Nvidia are just at the beginning of a long and protracted shitstorm. Nvidia missed filing its quarterly earnings report due to “weaknesses in its internal controls,” and says its most recent audit by PriceWaterhouseCoopers is “no longer reliable.” This may sound like a bureaucratic SNAFU, but I’m a former tech equity analyst, and missing a filing, especially for these reasons, is pretty much the accounting equivalent of a ticking bomb. Senior corporate executives are required to sign off on filings under the Sarbanes-Oxley Act, which Congress enacted in the aftermath of the Enron accounting scandal. This doesn’t mean Nvidia is the next Enron, but the company’s latest troubles do point to Huang’s mismanagement.
+Of course, in a just world, Huang and Lutnick would already be out of their jobs, Elon Musk would never have been allowed anywhere near government, and Donald Trump’s rape, fraud, and discrimination lawsuits would have disqualified him from public office. We can’t rewind the tape on these colossal failures of basic public oversight, but as the Huang episode clearly shows, there’s no reason why we can’t, at long last, start holding the members of the MAGA impunity class accountable. Swamp draining can’t just be about getting rid of the scummy bottom feeders; we have to get the big fish, too.
+More from The Nation
+AOC Knows That a Determined Senator Can Remake American Politics AOC Knows That a Determined Senator Can Remake American Politics
+The bold-yet-practical democratic socialist has the potential to be as transformative in the Senate as Zohran Mamdani has been in City Hall.
+Spain Votes for the Right Spain Votes for the Right
+Spain’s recent elections strengthened the right-wing People’s Party (PP) and far-right Vox, reshaping the country’s political landscape.
+Ms. Rachel Has Emerged as a Voice for Compassion and the Most Vulnerable Among Us Ms. Rachel Has Emerged as a Voice for Compassion and the Most Vulnerable Among Us
+Is she the new Mr. Rogers?
+The South Is Blue if Democrats Invest There The South Is Blue if Democrats Invest There
+But the party left multiple midterm congressional and Senate candidates scrambling for resources in some of the South’s most consequential races.
+Is America’s Authoritarian Moment Over? Is America’s Authoritarian Moment Over?
+Democrats may now be in power in Congress. But Steve Miller and Donald Trump can still wield power.
