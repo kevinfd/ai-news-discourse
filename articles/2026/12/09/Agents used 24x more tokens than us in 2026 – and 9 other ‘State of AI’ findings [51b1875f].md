@@ -1,0 +1,80 @@
+---
+id: "51b1875fefabccc4"
+title: "Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings"
+url: "https://zdnet.com/innovation/openrouter-state-of-ai-2026-findings"
+link: "https://zdnet.com/innovation/openrouter-state-of-ai-2026-findings"
+source: "ZDNet"
+domain: "zdnet.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-09T13:00:32Z"
+published_date: "2026-12-09"
+collected_at: "2026-12-10T13:05:02Z"
+authors: ["David Gewirtz"]
+language: "en"
+summary: "OpenRouter’s latest State of AI report changes how I think about deploying agents, budgeting tokens, and choosing models. Here’s why."
+tags: ["Artificial Intelligence"]
+orgs: ["Google", "DeepSeek"]
+topics: ["agents & coding", "models & research", "business & funding", "jobs & society"]
+content_source: "fulltext"
+word_count: 1401
+paywalled: false
+image: "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2308063314.jpg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings
+
+ZDNet · David Gewirtz · 2026-12-09
+
+ZDNET’s business brief
+- OpenRouter’s weekly AI token use jumped 46x in a year.
+- AI agents use 24x as many tokens per request as humans use.
+- Prices for the same AI model varied 17x across providers.
+OpenRouter is a company that aggregates and routes AI models and makes them available via a single API. It tends to appeal to developers, startups, and companies that want the ability to choose models. OpenRouter lets developers specify a model on a per-query basis, allowing developers to channel easier tasks to cheaper models and more challenging tasks to more expensive frontier models.
+Also: 58% of Gen Z frontline workers plan to quit over AI frustrations
+This gives the company an enormous cache of data on how developers use the various models and overall token usage. The headline numbers are “3.1 quadrillion tokens” and “209 billion requests” in the period from November 2025 through November 2026. This week, the company released its 9,000-word “State of AI, 2026” report.
+More from ZDNET
+Rather than making you read the whole thing, in this article, I’m going to showcase the ten most interesting details I took away from the report when I read it.
+1. 46x rise in weekly token use
+In the first week of December last year, OpenRouter processed 5.4 trillion tokens. In the last week of November, 250 trillion tokens were processed. That’s not a 46% increase. That’s a 46-fold increase.
+Also: 4 skills security pros need now that AI rewrote all the job descriptions
+Here’s something to get you thinking. According to the company, “In fact, in every full week since September 28, OpenRouter has processed more tokens than in the entire year from December 2024 through November 2025.”
+2. Nearly half a year’s usage in 8 weeks
+2026’s 3.13 quadrillion tokens is an increase of 25 times over the previous year’s 127 trillion used. Here’s the most interesting factoid: “Nearly half of this year’s tokens arrived in the last eight full weeks.”
+3. Agentic use ballooned
+According to OpenRouter, agents use language models in “starkly different fashion from someone typing into a chat window.” This helps the company fingerprint usage patterns and attribute certain requests to agents and others to human-originated patterns such as chatbot use.
+Last December, less than 20% of the tokens used were attributable to agents. This November, almost 80% of the token usage can be directly tied to agents.
+4. Agents use a lot more tokens than humans
+If you want to keep track of your token budget, pay attention to your agents. According to the OpenRouter report, the average agentic request used 86,200 tokens, while the average request attributable to a human was 3,500. That means agents use 24 times more tokens, per request, than we flesh beings.
+Also: AI just got way better at remote work – but don’t freak out yet
+Agents also seem a lot more chatty, but what that’s really about is the way agents use tools. The report says that agents average 112 turns (back-and-forth interactions) compared to six for humans. But while humans barely ever use a tool in an interaction, agents use them 80% of the time. All those turns most likely reflect responses and replies to tool use results.
+5. Open-weight models gain use, but not cash
+The AI term of art “weights” refers to the factors that drive an AI’s understanding, usually represented as billions of data items. The term “open weight” refers to models where people can get access to that data to study and possibly tweak. Think of it as the open source for AI models. Closed-weight models are those where the only way you can understand the model is through an API call.
+Open-weight model usage has grown from 31% last year to 78% of tokens used at the end of November. But while more tokens have been used with open-weight models, the closed-weight vendors are still taking in more money. A lot more. Nearly 75% of the money spent on token usage went to closed-weight models.
+6. Pricing for the same model can vary a lot
+OpenRouter acts as an intermediary between developers and AI model providers. Think of the model providers as hosting providers. They provide the infrastructure that runs the models and offer infrastructure that varies based on hardware, memory, speed, and all the other hardware fiddly bits that make stuff go faster or slower.
+OpenRouter’s study pointed out that a full 50 different providers offered DeepSeek V4.1 Flash, but prices varied 17-fold. You could buy tokens from the same model ranging from $0.0064 to $0.107 per million tokens.
+7. Average price for tokens fell 84%
+The company says, “In the first full week of January 2026, a million paid tokens on OpenRouter cost users an average of $0.88. By the week of November 23, that same million tokens cost $0.14, a drop of 84%.”
+Also: Google’s new Nano Banana 3 could be a Photoshop killer
+The company says the use of tokens multiplied by 52 times, but the amount spent overall only went up by 8.4%. The company says that moving to open-weight models accounted for some of the overall price drop. More tokens were used for input (sending stuff to the AI) than output, and input tokens are cheaper than output tokens, so that contributed to some savings. Newer and cheaper models didn’t move the needle much, contributing only 3 percentage points to that 84% savings.
+8. Caching saved a lot of cash
+Caching, on the other hand, was a big contributor to the savings. Caching is when the AI reads from a pre-processed cache of instructions, rather than figuring out the entire prompt or process all over again. Input reads from cache jumped from 55% to 91%, meaning that most of the secondary requests came from cache.
+This is big because, “Compared with a cached input token, the average uncached input token costs the end user nearly 8× as much, and the average output token costs a staggering 28× as much.”
+9. New models for the win
+People (and agents) love using new models. This November, 82% of tokens were spent on models less than three months old. New models were favored last year, but last November’s number was 52%.
+The really new models are especially favored. Models less than a month old consumed 43% of all the tokens. Meanwhile, models that are older than six months dropped to just 6% of tokens assigned.
+10. Better benchmarks don’t result in more usage
+Given how OpenRouter works, I kind of think this is a no-brainer. But let’s dig in anyway.
+Ever since I watched a former employer’s sales team fight over what benchmarks to run, favoring those that showcased our computers in the best light, I’ve known that benchmarks can be gamed. Vendors really love benchmarks because they allow them to seemingly compare their products against their competitors. If they can only get the right benchmarks to be used, any given vendor can usually win the benchmark.
+Also: AI is creating a ‘future shock’ for businesses: 5 ways to adapt
+But here’s the thing. Even the frontier flagship models that legitimately outperform other models probably won’t do as well in OpenRouter’s usage metrics. That’s because the better models also cost more, often a lot more.
+For example, DeepSeek V4.1 Flash ranks down in the low 20s of the Artificial Analysis Intelligence Index. Yet it, and its previous version together, handled almost a third of all token traffic. Meanwhile, Claude Opus 5.5 and Claude Sonnet 5.5 barely took more than 1%.
+The bottom line for businesses
+After reading this report, the single biggest “aha” moment was token usage by agents. Adding agents doesn’t just help or increase productivity. It also increases your AI costs by orders of magnitude. So if you’re adding agentic capabilities, keep an eye on your token budget.
+The second piece of advice I’d give based on this report is to shop around. Users are clearly not going with just the top-tier names. They’re looking at bargain offerings and choosing their infrastructure providers with care. I think that’s good advice for both you and me.
+You can follow my day-to-day project updates on social media. Be sure to subscribe to my weekly update newsletter, and follow me on Twitter/X at @DavidGewirtz, on Facebook at Facebook.com/DavidGewirtz, on Instagram at Instagram.com/DavidGewirtz, on Bluesky at @DavidGewirtz.com, and on YouTube at YouTube.com/DavidGewirtzTV.

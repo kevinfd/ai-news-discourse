@@ -1,0 +1,48 @@
+---
+id: "88bb3f2e19670705"
+title: "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
+url: "https://simonwillison.net/2026/Dec/9/running-local-llms"
+link: "https://simonwillison.net/2026/Dec/9/running-local-llms"
+source: "Simon Willison"
+domain: "simonwillison.net"
+source_type: "newsletter"
+collector: "rss"
+date: "2026-12-09T23:56:27Z"
+published_date: "2026-12-09"
+collected_at: "2026-12-10T13:05:02Z"
+authors: ["Simon Willison"]
+language: "en"
+summary: "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) \n datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . \n In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to…"
+tags: ["youtube", "ai", "datasette", "generative-ai", "local-llms", "llms", "qwen", "datasette-agent"]
+orgs: ["Alibaba", "Cohere"]
+topics: ["agents & coding"]
+content_source: "fulltext"
+word_count: 216
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)
+
+Simon Willison · Simon Willison · 2026-12-09
+
+9th December 2026 - Link Blog
+Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9). datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve local models that can then be prompted through Datasette Agent.
+In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps.
+Since these are local models, all of this can run entirely offline once the models themselves have been installed.
+Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of llama-server):
+uvx --with datasette-apps \
+  --with datasette-llama-server-mac \
+  --with datasette-agent \
+  datasette content.db --root --internal internal.db
+You can grab the content.db database I used with:
+wget https://datasette.io/content.db
+Recent articles
+- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026
+- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026
+- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026
+- Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026

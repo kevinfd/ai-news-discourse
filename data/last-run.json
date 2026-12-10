@@ -1,44 +1,36 @@
 {
-  "run_at": "2026-12-09T13:04:33Z",
-  "since": "2026-12-08T01:04:33Z",
+  "run_at": "2026-12-10T13:05:02Z",
+  "since": "2026-12-09T01:05:02Z",
   "stats": {
-    "candidates": 861,
-    "already_known": 75,
-    "not_ai": 412,
-    "title_duplicate": 1,
-    "merged_duplicates": 15,
-    "new_unique": 358,
-    "written": 358,
-    "seconds": 377
+    "candidates": 881,
+    "already_known": 80,
+    "not_ai": 406,
+    "title_duplicate": 2,
+    "merged_duplicates": 14,
+    "new_unique": 379,
+    "written": 379,
+    "seconds": 356
   },
   "by_content_source": {
-    "fulltext": 196,
-    "summary": 157,
-    "post": 5
+    "summary": 175,
+    "fulltext": 202,
+    "post": 2
   },
   "top_sources": [
     [
       "TechCrunch",
-      16
-    ],
-    [
-      "Business Insider",
-      14
-    ],
-    [
-      "Bloomberg",
-      14
+      17
     ],
     [
       "Mashable",
       13
     ],
     [
-      "The Guardian",
+      "Techmeme",
       12
     ],
     [
-      "CNBC",
+      "The Guardian",
       11
     ],
     [
@@ -50,27 +42,23 @@
       11
     ],
     [
+      "CNBC",
+      11
+    ],
+    [
+      "Financial Times",
+      10
+    ],
+    [
+      "Business Insider",
+      10
+    ],
+    [
+      "Bloomberg",
+      10
+    ],
+    [
       "ZDNet",
-      9
-    ],
-    [
-      "Techmeme",
-      9
-    ],
-    [
-      "The New Stack",
-      9
-    ],
-    [
-      "The Hindu",
-      9
-    ],
-    [
-      "The Verge",
-      8
-    ],
-    [
-      "Scientific American",
       8
     ],
     [
@@ -78,45 +66,57 @@
       8
     ],
     [
-      "Financial Times",
-      7
-    ],
-    [
-      "Axios",
-      6
-    ],
-    [
       "Quartz",
-      6
+      8
     ],
     [
-      "PCMag",
-      6
+      "The New Stack",
+      8
     ],
     [
       "South China Morning Post",
-      6
+      8
     ],
     [
-      "Ars Technica",
-      5
+      "Scientific American",
+      7
+    ],
+    [
+      "Fast Company",
+      7
+    ],
+    [
+      "PCMag",
+      7
     ],
     [
       "Engadget",
-      5
-    ],
-    [
-      "CNET",
-      5
+      6
     ],
     [
       "Euronews",
-      5
+      6
     ],
     [
       "Channel NewsAsia",
+      6
+    ],
+    [
+      "The Hindu",
+      6
+    ],
+    [
+      "Crypto Briefing",
       5
+    ],
+    [
+      "The Verge",
+      4
+    ],
+    [
+      "WIRED",
+      4
     ]
   ],
-  "total_articles": 20131
+  "total_articles": 20510
 }
