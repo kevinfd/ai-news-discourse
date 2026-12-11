@@ -1,0 +1,33 @@
+---
+id: "5cc4262206bee9ec"
+title: "Customers Can Switch Models Easily. They’re Choosing Anthropic Anyway"
+url: "https://theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway"
+link: "https://theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway"
+source: "The Information"
+domain: "theinformation.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-10T19:45:37Z"
+published_date: "2026-12-10"
+collected_at: "2026-12-11T13:04:39Z"
+authors: ["Laura Bratton"]
+language: "en"
+summary: "Businesses such as Block and Visa say it’s easier than ever to switch between AI models to power white-collar tasks, thanks to software known as harnesses . Yet that doesn’t appear to have hurt Anthropic, the leading model provider, according to two firms that track such usage across businesses. In fact, its share among customers rose last month. That’s a sign Anthropic’s models are becoming…"
+tags: []
+orgs: ["Anthropic", "OpenAI", "Amazon", "Google", "US government", "China", "Microsoft", "Hugging Face"]
+topics: ["models & research", "business & funding", "agents & coding", "chips & infrastructure"]
+content_source: "summary"
+word_count: 837
+paywalled: true
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Customers Can Switch Models Easily. They’re Choosing Anthropic Anyway
+
+The Information · Laura Bratton · 2026-12-10
+
+Businesses such as Block and Visa say it’s easier than ever to switch between AI models to power white-collar tasks, thanks to software known as harnesses . Yet that doesn’t appear to have hurt Anthropic, the leading model provider, according to two firms that track such usage across businesses. In fact, its share among customers rose last month. That’s a sign Anthropic’s models are becoming more cost-effective, despite generally being priced higher than those of closed-source rivals such as OpenAI (not to mention open-weight models). A harness is software that hands the AI model tools, such as access to GitHub and Slack; feeds it context about the user and their preferences; executes its actions on your computer or in the cloud; and can loop it back around when it fails. OpenRouter, whose software helps customers use harnesses and pay for multiple models from one account, told The Information that its customers in November spent nearly twice as much on Anthropic models as they did on OpenAI models. Spending on OpenAI models had briefly overtaken spending on Anthropic among OpenRouter customers in September, thanks to OpenAI’s aggressive sales tactics and discounting. But Anthropic’s release of its Opus 5.5 model more than reversed that trend. OpenRouter, which Stripe acquired this summer, facilitates several billion dollars in spending annually on models, so it sees a relatively small slice of the market. Anthropic itself will generate at least $50 billion in revenue this year. Alex Salazar, CEO of Arcade.dev, which sells software for businesses to control the AI they use, sees the same trend. He said customers have increasingly developed their own harnesses to give themselves flexibility to switch between model providers as more-capable models become available. But they’re still choosing Claude as their “preferred tool” when they set up Arcade accounts: In November, 57% of Arcade customers designated Claude as their preferred tool, up from 50% in October. That came at the expense of OpenAI, whose share as the preferred tool dropped to 22% from 26% in the same period. In another example, workforce training startup DataCamp, which uses an open-source harness to switch between models for coding, says its spending on Anthropic models rose to about 68% of total model spend for software engineering work in November from 59% in October, as spending on OpenAI models fell to 10% from 17%. The change happened after Anthropic released more-capable and cost-effective models, including Opus 5.5, DataCamp CEO Jonathan Cornelissen said. To be sure, OpenAI is growing nicely and told investors in recent weeks it is expecting to generate $35 billion this year, about 16% higher than it projected earlier this year, Phoebe, Jemima, and Valida reported . The easy switching can cut both ways and means the floor is open for rivals, including Google, to take share if they can catch up in quality and price. OpenRouter customers at one point recently were spending more on models from Google than those from OpenAI or Anthropic, though Anthropic quickly regained the lead , Peter Walker, OpenRouter’s head of insights, told my colleague Ryan.  In other words, Anthropic is proving hard to beat. AI’s Trust Problem The question of how to make reliable AI that doesn’t go rogue has dominated discourse since the summer, when OpenAI’s technology breached Hugging Face and other firms. There have been roughly two camps on the matter, with incumbents like Amazon and Microsoft saying AI safety is an engineering problem that’s solvable with special testing programs and embedding rules the AI can’t break, even if it tries to, in systems customers use. AI developers Anthropic and OpenAI say the danger of rogue agents is rooted in how models are trained and what they learn, and containing it isn’t straightforward.  My colleague Kevin wrote about Amazon’s latest AI-control effort, a product that aims to keep the tech from misbehaving using so-called automated reasoning, a branch of formal logic. It may not be a silver bullet, but the Amazon product has gotten promising feedback from customers. Whatever the philosophy, it’s clear that recent instances of AI going off the rails have caused businesses to hesitate on giving AI too much leeway in their systems.  For example, Arcade found that a typical customer of its AI agent-control software lets AI handle relatively few “write” actions—such as sending emails or making changes to data stored in a business application like Snowflake—compared to “read” actions that only involve reviewing and summarizing information. In fact, the ratio of AI agents doing such “reading” versus “writing” jumped to nearly 20-to-1 from 3-to-1 over the past year. Kevin McLaughlin contributed to this article. New From Our Reporters Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute By Leo Schwartz, Nick Wingfield and Phoebe Liu Exclusive Star Brain Surgeon Takes on Musk’s Neuralink With Andreessen Horowitz Money By Amy Dockser Marcus The Electric Exclusive: In Two Deals, the Pentagon and China Shape the U.S. Battery Industry By Steve LeVine Upcoming Events Tuesday, December 15 — Is the AI Chip Boom Slowing Down? More details

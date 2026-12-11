@@ -1,122 +1,122 @@
 {
-  "run_at": "2026-12-10T13:05:02Z",
-  "since": "2026-12-09T01:05:02Z",
+  "run_at": "2026-12-11T13:04:39Z",
+  "since": "2026-12-10T01:04:39Z",
   "stats": {
-    "candidates": 881,
-    "already_known": 80,
-    "not_ai": 406,
-    "title_duplicate": 2,
-    "merged_duplicates": 14,
-    "new_unique": 379,
-    "written": 379,
-    "seconds": 356
+    "candidates": 849,
+    "already_known": 99,
+    "not_ai": 402,
+    "title_duplicate": 1,
+    "merged_duplicates": 11,
+    "new_unique": 336,
+    "written": 336,
+    "seconds": 360
   },
   "by_content_source": {
-    "summary": 175,
-    "fulltext": 202,
-    "post": 2
+    "fulltext": 179,
+    "summary": 154,
+    "post": 3
   },
   "top_sources": [
     [
-      "TechCrunch",
-      17
+      "Financial Times",
+      16
     ],
     [
-      "Mashable",
-      13
+      "The New Stack",
+      15
     ],
     [
-      "Techmeme",
+      "Forbes",
       12
-    ],
-    [
-      "The Guardian",
-      11
     ],
     [
       "The Information",
       11
     ],
     [
-      "Forbes",
-      11
-    ],
-    [
-      "CNBC",
-      11
-    ],
-    [
-      "Financial Times",
-      10
-    ],
-    [
-      "Business Insider",
-      10
-    ],
-    [
       "Bloomberg",
-      10
+      11
     ],
     [
-      "ZDNet",
-      8
+      "Techmeme",
+      10
     ],
     [
       "The Hill",
-      8
+      10
     ],
     [
-      "Quartz",
-      8
+      "Mashable",
+      10
     ],
     [
-      "The New Stack",
-      8
+      "TechCrunch",
+      9
     ],
     [
-      "South China Morning Post",
-      8
+      "Business Insider",
+      9
     ],
     [
-      "Scientific American",
-      7
+      "The Verge",
+      8
     ],
     [
       "Fast Company",
+      8
+    ],
+    [
+      "Gizmodo",
+      8
+    ],
+    [
+      "AWS Machine Learning Blog",
+      8
+    ],
+    [
+      "Channel NewsAsia",
       7
     ],
     [
-      "PCMag",
+      "CNBC",
       7
+    ],
+    [
+      "The Guardian",
+      6
     ],
     [
       "Engadget",
       6
     ],
     [
-      "Euronews",
+      "CNET",
       6
     ],
     [
-      "Channel NewsAsia",
+      "Quartz",
       6
     ],
     [
-      "The Hindu",
+      "South China Morning Post",
       6
-    ],
-    [
-      "Crypto Briefing",
-      5
-    ],
-    [
-      "The Verge",
-      4
     ],
     [
       "WIRED",
+      5
+    ],
+    [
+      "ZDNet",
+      5
+    ],
+    [
+      "Scientific American",
+      4
+    ],
+    [
+      "Axios",
       4
     ]
   ],
-  "total_articles": 20510
+  "total_articles": 20846
 }
