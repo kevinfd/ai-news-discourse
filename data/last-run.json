@@ -1,108 +1,63 @@
 {
-  "run_at": "2026-12-11T13:04:39Z",
-  "since": "2026-12-10T01:04:39Z",
+  "run_at": "2026-12-12T13:04:23Z",
+  "since": "2026-12-11T01:04:23Z",
   "stats": {
-    "candidates": 849,
-    "already_known": 99,
-    "not_ai": 402,
-    "title_duplicate": 1,
-    "merged_duplicates": 11,
-    "new_unique": 336,
-    "written": 336,
-    "seconds": 360
+    "candidates": 647,
+    "already_known": 84,
+    "not_ai": 343,
+    "merged_duplicates": 6,
+    "new_unique": 214,
+    "written": 214,
+    "seconds": 381
   },
   "by_content_source": {
-    "fulltext": 179,
-    "summary": 154,
-    "post": 3
+    "summary": 106,
+    "fulltext": 103,
+    "post": 5
   },
   "top_sources": [
     [
-      "Financial Times",
-      16
-    ],
-    [
-      "The New Stack",
-      15
-    ],
-    [
-      "Forbes",
-      12
-    ],
-    [
-      "The Information",
-      11
-    ],
-    [
       "Bloomberg",
-      11
-    ],
-    [
-      "Techmeme",
       10
-    ],
-    [
-      "The Hill",
-      10
-    ],
-    [
-      "Mashable",
-      10
-    ],
-    [
-      "TechCrunch",
-      9
     ],
     [
       "Business Insider",
+      10
+    ],
+    [
+      "Forbes",
       9
     ],
     [
-      "The Verge",
-      8
-    ],
-    [
-      "Fast Company",
+      "Techmeme",
       8
     ],
     [
       "Gizmodo",
-      8
-    ],
-    [
-      "AWS Machine Learning Blog",
-      8
-    ],
-    [
-      "Channel NewsAsia",
       7
     ],
     [
-      "CNBC",
+      "The New Stack",
       7
+    ],
+    [
+      "Scientific American",
+      6
     ],
     [
       "The Guardian",
       6
     ],
     [
-      "Engadget",
+      "Mashable",
       6
     ],
     [
-      "CNET",
-      6
+      "TechCrunch",
+      5
     ],
     [
-      "Quartz",
-      6
-    ],
-    [
-      "South China Morning Post",
-      6
-    ],
-    [
-      "WIRED",
+      "The Verge",
       5
     ],
     [
@@ -110,13 +65,57 @@
       5
     ],
     [
-      "Scientific American",
+      "The Hill",
+      5
+    ],
+    [
+      "Channel NewsAsia",
+      5
+    ],
+    [
+      "Hacker News",
+      5
+    ],
+    [
+      "Lobsters",
       4
     ],
     [
       "Axios",
       4
+    ],
+    [
+      "Tom's Guide",
+      4
+    ],
+    [
+      "CNBC",
+      4
+    ],
+    [
+      "South China Morning Post",
+      4
+    ],
+    [
+      "VentureBeat",
+      4
+    ],
+    [
+      "Financial Times",
+      3
+    ],
+    [
+      "Crypto Briefing",
+      3
+    ],
+    [
+      "WIRED",
+      2
+    ],
+    [
+      "The Information",
+      2
     ]
   ],
-  "total_articles": 20846
+  "total_articles": 21060
 }
