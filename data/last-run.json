@@ -1,121 +1,121 @@
 {
-  "run_at": "2026-12-12T13:04:23Z",
-  "since": "2026-12-11T01:04:23Z",
+  "run_at": "2026-12-13T13:04:28Z",
+  "since": "2026-12-12T01:04:28Z",
   "stats": {
-    "candidates": 647,
-    "already_known": 84,
-    "not_ai": 343,
-    "merged_duplicates": 6,
-    "new_unique": 214,
-    "written": 214,
-    "seconds": 381
+    "candidates": 425,
+    "already_known": 47,
+    "not_ai": 263,
+    "merged_duplicates": 1,
+    "new_unique": 114,
+    "written": 114,
+    "seconds": 352
   },
   "by_content_source": {
-    "summary": 106,
-    "fulltext": 103,
-    "post": 5
+    "summary": 62,
+    "fulltext": 50,
+    "post": 2
   },
   "top_sources": [
     [
-      "Bloomberg",
-      10
-    ],
-    [
-      "Business Insider",
-      10
-    ],
-    [
-      "Forbes",
+      "Techmeme",
       9
     ],
     [
-      "Techmeme",
-      8
-    ],
-    [
-      "Gizmodo",
-      7
-    ],
-    [
-      "The New Stack",
-      7
-    ],
-    [
-      "Scientific American",
-      6
-    ],
-    [
-      "The Guardian",
-      6
+      "Business Insider",
+      9
     ],
     [
       "Mashable",
       6
     ],
     [
+      "Forbes",
+      5
+    ],
+    [
+      "MarkTechPost",
+      4
+    ],
+    [
+      "The Guardian",
+      4
+    ],
+    [
+      "Gizmodo",
+      4
+    ],
+    [
       "TechCrunch",
-      5
-    ],
-    [
-      "The Verge",
-      5
-    ],
-    [
-      "ZDNet",
-      5
-    ],
-    [
-      "The Hill",
-      5
-    ],
-    [
-      "Channel NewsAsia",
-      5
-    ],
-    [
-      "Hacker News",
-      5
-    ],
-    [
-      "Lobsters",
-      4
-    ],
-    [
-      "Axios",
-      4
-    ],
-    [
-      "Tom's Guide",
-      4
-    ],
-    [
-      "CNBC",
-      4
-    ],
-    [
-      "South China Morning Post",
-      4
-    ],
-    [
-      "VentureBeat",
-      4
-    ],
-    [
-      "Financial Times",
       3
     ],
     [
-      "Crypto Briefing",
+      "Engadget",
       3
     ],
     [
-      "WIRED",
-      2
+      "The New Stack",
+      3
+    ],
+    [
+      "GitHub",
+      3
     ],
     [
       "The Information",
       2
+    ],
+    [
+      "The Verge",
+      2
+    ],
+    [
+      "Axios",
+      2
+    ],
+    [
+      "The Hill",
+      2
+    ],
+    [
+      "CNET",
+      2
+    ],
+    [
+      "The New York Times",
+      2
+    ],
+    [
+      "Bloomberg",
+      2
+    ],
+    [
+      "South China Morning Post",
+      2
+    ],
+    [
+      "NPR",
+      2
+    ],
+    [
+      "Twitter",
+      2
+    ],
+    [
+      "Hacker News",
+      2
+    ],
+    [
+      "Financial Times",
+      1
+    ],
+    [
+      "IEEE Spectrum",
+      1
+    ],
+    [
+      "Scientific American",
+      1
     ]
   ],
-  "total_articles": 21060
+  "total_articles": 21174
 }
