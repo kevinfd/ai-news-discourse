@@ -1,0 +1,69 @@
+---
+id: "cee3da0de1c2b244"
+title: "People are injecting cadaver fat instead of filler. Is it safe?"
+url: "https://scientificamerican.com/article/people-are-injecting-cadaver-fat-instead-of-filler-is-it-safe"
+link: "https://scientificamerican.com/article/people-are-injecting-cadaver-fat-instead-of-filler-is-it-safe"
+source: "Scientific American"
+domain: "scientificamerican.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-14T11:00:00Z"
+published_date: "2026-12-14"
+collected_at: "2026-12-14T13:04:52Z"
+authors: ["Laura O'Connor"]
+language: "en"
+summary: "Data are shaky on increasingly popular “body contouring” injections such as alloClae and Renuva—here's what to know"
+tags: []
+orgs: []
+topics: ["health & science", "search & media"]
+content_source: "fulltext"
+word_count: 2057
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# People are injecting cadaver fat instead of filler. Is it safe?
+
+Scientific American · Laura O'Connor · 2026-12-14
+
+“I’ve always been insecure about my hip dips,” says Jessica, who asked to be identified by her first name for privacy reasons. “I work out, but hip dips cannot be eliminated in the gym.” So the 35-year-old Floridian decided to turn to surgical interventions to give her the physique she wanted. But Jessica felt like she had limited options: she was too lean for autologous fat grafting—a well-established form of body modification that takes fat from one part of a person’s body and injects it into another. And even if she hadn’t been, she says, she wanted something nonsurgical, with limited downtime.
+Jessica decided to pursue alloClae, a “body contour” injection made from purified donor fat, mostly harvested from cadavers.
+“Even if I had the fat needed for a [Brazilian butt lift], I’m not interested in putting my body through that,” Jessica says. “I wanted a nonsurgical, in-office injection with minimal downtime.” And alloClae’s promise of immediate results also appealed, she says. Her injections cost $9,500 for 50 cubic centimeters of alloClae—25 cubic centimeters on each side.
+On supporting science journalism
+If you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today.
+The maker of alloClae describes it as a “non-surgical body contouring treatment” that sources fat from tissue donors—meaning dead people. Getting fat injections for body contouring is not a new idea. But products such as alloClae and Renuva, both of which use cadaver tissue to make their injectables, have prompted regulatory scrutiny over their legality and raised ethical questions—specifically, whether people who donate their body for medical uses after they die really had plumping a butt or filling hips in mind. There’s also scant data that these injections work the way they’re marketed, although some clinics that provide the procedures tout their success.
+Getting fat injections outside of operating rooms has a clear upside for both patients like Jessica and doctors. It means patients can walk into a clinic and walk out again the same day, with no need for general anesthesia or other invasive procedures that are required when doing fat grafts using a patient’s own tissue, for example.
+“The reason there’s an alternative is that some patients don’t have very much fat and don’t want to go through the process of having fat suctioned out, which typically requires a trip to the operating room,” explains Scott Hollenbeck, chair of the University of Virginia School of Medicine’s department of plastic and maxillofacial surgery.
+Aside from filling hip dips, other uses for products such as alloClae and Renuva include “camouflaging” breast implants or creating curves elsewhere in the body. On online forums, injections such as alloClae and Renuva are often touted as options for transgender patients and others who may want curves but lack enough body fat for autologous fat grafting.
+Despite their widespread use, it’s unclear exactly how these products are formulated. The fat in alloClae and similar products is purified, but the exact purification processes are proprietary. Unlike traditional fat grafting, where the patient’s own live fat cells are kept but purified of things like blood or unwanted fluids, products like alloClae must be processed far more extensively to avoid reactions.
+“Getting tissue placed in your body from another person—or cadaver—would typically cause a strong reaction called an immune rejection,” Hollenbeck explains, speculating that “alloclae, Renuva and other human-based products can avoid these reactions by removing the donors’ cellular elements, called antigens, that signal your body to immediately reject it. The process of removing antigens from tissue alters it substantially from its origin form.”
+“We aren’t talking about simply rinsing it off in a bath,” he adds.
+Beyond the antigens, what remains “is typically the key to the effectiveness of the product,” Hollenbeck says. “In the end it appears that these two products mostly have the supporting structural elements of human fat, like the scaffolding around a construction site.” Alloclae, unlike Renuva, appears to look for immediate results, while Renuva—which is just “scaffolding,” relies completely on the promise of bio-stimulation, or triggering the body to generate its own new fat, giving a timeline of 3-6 months.
+“It’s almost like spackle”
+“In the case of alloClae it would seem that there is also some actual lipid remaining inside the scaffolding, which is probably why it looks like fat in a syringe,” he adds.
+Still the process is very different to traditional fat grafting, Hollenbeck notes: “living fat with intact cells, such as that used in fat grafting when fat is taken from one site on your body and transferred to another site, is significantly different than both products.”
+And there are side effects. Plastic surgery forums online abound with complaints about unwanted lumps and bumps after injections. The injected fat can also be reabsorbed into the body, so that it basically disappears. Whether a person experiences such side effects depends “on everything from the quality of the cadaver tissue to the purification process to the quality of the injection site,” Hollenbeck says.
+Some surgeons say alloClae has had positive results. Darren Smith, a New York City-based plastic surgeon began providing alloClae in early 2025. He has used alloClae to shape patients’ hip dips, although not Jessica’s, as well as in liposuction revision and other “subtle augmentations.”
+“It’s almost like spackle,” Smith says. “You can put it on uneven surface to fill in the nooks and crannies.” But he adds patients need to have clear eyes as to what the injection can achieve going in. “You can’t achieve huge changes in one sitting,” Smith says—it’s best for patients with “subtle or moderate” expectations.
+Because the patient’s own cells are meant to ultimately replace alloClae, Smith says it’s not for smokers or people with poor vascular health. “The hope and expectation of alloClae is that it’s a non-viable scaffolding that your fat cells will populate and replace with your own fat tissue,” he says. Patients also shouldn’t hope for any additional plumpness beyond the immediate results, he adds.
+As for side effects, Smith hasn’t had any patients with lumps or bumps. However, he notes that fat necrosis “is a known possibility with alloClae,” and it’s a risk he has communicated to patients.
+The dearth of independent, peer-reviewed data on alloClae and its outcomes doesn’t bother Smith—if it passed the Food and Drug Administration’s bar, he says, then that’s good enough. He expects there will be more studies on alloClae in the future but argues that cosmetic injections have lower stakes than other medical products or procedures. “So long as you go into it with your eyes wide open and you know that it’s safe and that it will probably work as it’s advertised but it may not work as well as you’re hoping—that’s a lower bar than a heart valve,” he says.
+However, Smith no longer uses alloClae in his practice—the reason is to do with the nature of the product itself: it’s cadaver tissue. That fact has brought regulatory scrutiny down on alloClae’s maker, prompting Smith and all other providers in New York State to stop using the product.
+“These cadaver fat products generally have struggled to demonstrate an effect that is equal to that seen when using the patient’s own living cells”
+Earlier this year, alloClae’s manufacturer, Tiger Aesthetics, had an application for a license to distribute its product in New York State denied over concerns that it was skirting U.S. Food and Drug Administration regulations after hundreds of boxes of the filler were shipped to a nurse’s home in New Jersey and then transported by truck into New York City. The shipments “raised serious safety concerns,” the state said in a court filing, insisting that the product is covered by state tissue laws with stringent rules over who can receive and store human tissues to avoid smuggling and fortify patient safety. Tiger Aesthetics told CBS that the product’s approval is a “federal matter” and “audit reports are completely clean.” In the CBS investigation published earlier this year, the FDA did not confirm how they classified alloClae.
+In general, U.S. donor consent forms do not cover elective and cosmetic uses for donated tissues, so most donors likely have no idea that their tissue could be used in this way. A handful of states, such as Wisconsin, have a blanket opt in for “cosmetic purposes.” But whether donors actually know that they are signing up for these kinds of for-profit uses is completely opaque.
+In a statement to Scientific American, an FDA spokesperson said that “The FDA is committed to protecting public health and takes all product safety concerns seriously. We continuously monitor the safety of products, pre- and post-market within our jurisdiction, using a variety of surveillance tools and scientific methods.”
+“The Purple Book contains information about all FDA-licensed allergenic, cellular and gene therapy, hematologic, and vaccine products regulated by the Center for Biologics Evaluation and Research (CBER), as well as all FDA-licensed biological products regulated by the Center for Drug Evaluation and Research (CDER),” the spokesperson said, adding that in the case of products not listed in the Purple Book database, consumers can contact the manufacturer to ask if the FDA has provided them with any documentation as to how the product is regulated.
+Neither alloClae nor Renuva appear in the Purple Book. Kim Krawiec, a law professor at the University of Virginia, notes that this isn’t all that surprising for products that claim to be qualifying under Section 361 HCT/P regulations, meaning they are human tissue products that are “minimally manipulated” and used for “homologous purposes.” These products do not require premarket approval, Krawiec told Scientific American, noting that “the FDA could disagree with that characterization, of course, but it doesn’t sound like their response gave any indication of that.”
+Neither Tiger Aesthetics nor Renuva’s maker responded to Scientific American’s request for comment.
+In a statement to CNN, Tiger Aesthetics said that its fat comes from donors who have consented to “for-profit” uses of their tissues. Still, regulations around tissue donation and whether these can be used in for-profit, elective and cosmetic cases such as alloClae appear unclear. “It seems that FDA rules are just not going to capture this, at least not by the letter,” says Kimberley Krawiec, a law professor at the University of Virginia.
+For her part, Jessica says she didn’t care where the donor tissue came from. “Cadaveric tissues and organs have been used for decades,” she says. Her primary concern was around the purification process and the prevention of possible infections. “But I was guaranteed all donor tissues undergo rigorous screening and testing,” she says. Smith said that patients react “pretty frequently” with shock toward the sourcing of alloClae, but that it’s rarely a deterrent, once they hear explanations.
+Before and after photographs posted by alloClae providers (like Smith, when he still provided the injection) suggest that for some users, these products do have positive results. This isn’t the case for everyone, though.
+Jessica hasn’t seen any difference in her hip dips since her injections. “I’m disappointed, and I try not to think about it so I don’t get depressed,” she says. “Every time I notice my hip dips, I’m reminded of how much money I wasted on nothing, and I feel stupid.” Her doctor told her to wait several months to assess the results, she says, but this advice hasn’t been comforting. “That is not what he said during my initial consultation,” she says. “I cannot recommend alloClae to anyone.”
+Smith shared that he would be willing to consider using alloClae again, depending on how the New York proceedings conclude. “I’d have to look at all the circumstances and see what’s going on—anything’s possible, but I’d have to evaluate it carefully,” he says. “I’m a physician first, I want to do what’s best for my patients.”
+Hollenbeck, who largely works in reconstructive surgery, says that he doesn’t use injections like alloClae in his practice, and he would only consider them in cases where there were no other options.
+“These cadaver fat products generally have struggled to demonstrate an effect that is equal to that seen when using the patient’s own living cells,” Hollenbeck says. “There are reports of patients spending thousands or hundreds of thousands and [being] left just with little bumps.”

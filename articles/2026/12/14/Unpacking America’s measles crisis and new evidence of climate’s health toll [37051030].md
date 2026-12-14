@@ -1,0 +1,58 @@
+---
+id: "370510308b4f6caa"
+title: "Unpacking America’s measles crisis and new evidence of climate’s health toll"
+url: "https://scientificamerican.com/podcast/episode/unpacking-americas-measles-crisis-and-new-evidence-of-climates-health-toll"
+link: "https://scientificamerican.com/podcast/episode/unpacking-americas-measles-crisis-and-new-evidence-of-climates-health-toll"
+source: "Scientific American"
+domain: "scientificamerican.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-14T11:00:00Z"
+published_date: "2026-12-14"
+collected_at: "2026-12-14T13:04:52Z"
+authors: ["Rachel Feltman", "Sushmita Pathak", "Alex Sugiura"]
+language: "en"
+summary: "Unpacking the worsening measles outbreaks in the U.S., taking stock of new evidence linking climate change to adverse health outcomes and following up with some remarkable fish"
+tags: []
+orgs: ["US government"]
+topics: ["health & science", "safety & ethics", "search & media", "models & research"]
+content_source: "fulltext"
+word_count: 1692
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Unpacking America’s measles crisis and new evidence of climate’s health toll
+
+Scientific American · Rachel Feltman, Sushmita Pathak, Alex Sugiura · 2026-12-14
+
+Rachel Feltman: For Scientific American’s Science Quickly, I’m Rachel Feltman. You’re listening to our weekly science news roundup.
+We’ll start with an update on the measles situation in the US, because a lot has happened in the last few weeks.
+Last month, the Pan American Health Organization announced that the US had officially lost its measles elimination status for the first time in 26 years. You’ve probably already heard that news, but here’s what it actually means.
+On supporting science journalism
+If you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today.
+Losing elimination status isn’t about hitting a certain number of cases. We lost our elimination status because measles has been spreading continuously throughout the country for more than a year. Countries that have officially “eliminated” measles still tend to see some cases every year that come in from abroad, but they have high enough vaccination rates that those cases stay isolated or lead to small outbreaks that burn out quickly. The US has had ongoing outbreaks of measles for more than a year now, which is a major warning sign about the gaps in our herd immunity.
+But even though our loss of measles elimination status is based on a ticking clock, as opposed to case counts, the number of cases is troubling in its own right. As of December 3, the Centers for Disease Control and Prevention had confirmed just under 7,000 cases for the year, which is roughly triple the total seen in 2025 and the highest case count we’ve had since 1991.
+On top of this, experts say the CDC is making fatality counts unnecessarily contentious. The CDC recently moved from accepting state reporting to requiring a review of death certificates, which takes longer. While state health departments had reported 17 measles-related deaths as of last week, the CDC had only recognized 12.
+One piece of good news is that vaccination is highly effective against measles. The CDC states that 97 percent of all confirmed measles cases have been in unvaccinated people or those with unknown vaccination status.
+Of course it’s important to remember that children under the age of one generally do not receive measles vaccines, so adults who choose not to get vaccinated, or choose not to vaccinate their own older babies and kids, are leaving infants vulnerable by making it easier for measles to circulate. Last Wednesday, the American Academy of Pediatrics updated its guidance to add additional circumstances where early doses of the measles, mumps and rubella vaccine, also known as the MMR, could be recommended. Previous guidelines noted that infants aged 6-11 months could receive an early dose before traveling internationally. The new guidelines add eligibility for domestic travel, given the risk of measles exposure within the US. In addition to babies who live in or are traveling to areas with outbreaks, the guidelines now note that infants traveling on any long-distance public transportation such as buses, trains and planes within the US also risk exposure.
+Even fetuses are facing new levels of risk: On December 1, Wisconsin reported the first-ever US death from congenital measles, which is where a baby is born infected. And a second congenital measles death was reported just days later in Indiana. The MMR isn’t recommended during pregnancy, so unfortunately pregnant people are stuck with whatever immunization status they’ve got.
+Now, if you’re skeptical about the MMR vaccine, you might be wondering why newborns and pregnant people aren’t supposed to get it. When it comes to babies, the issue isn’t safety but efficacy: maternal antibodies help provide some protection against viruses, including measles, and research suggests that the presence of these antibodies can dull the effectiveness of the MMR vaccine. Those antibodies diminish with time and all but disappear between 6 and 12 months.
+As I mentioned a moment ago, babies can get an MMR shot as early as six months, but the lower efficacy of these early shots means they still need to get the two usual doses on top of that early dose. You might hear a pediatrician refer to it as dose zero because dose one and two are still forthcoming.
+As for any danger during pregnancy, it’s purely theoretical in nature: we know that actual infections of measles, mumps and rubella during pregnancy can be extremely dangerous, which is why it's really ideal to be vaccinated before you conceive. Because the MMR uses a weakened version of live virus, there’s some concern about what could happen if that virus crossed the placenta. But there’s no actual, documented evidence of an MMR vaccine causing harm to a fetus, including in cases where women were inadvertently vaccinated while newly pregnant, and research shows that the vaccine is highly effective and safe for children and adults.
+Speaking of the vaccine: Earlier this month, Politico reported that the Trump administration was actively pursuing options for splitting the MMR into three individual shots. This came after an August executive order calling for a swap to “three separate single-disease shots once such products are domestically available,” which currently they are not. Experts say that making this change, which would increase the number of pediatrician appointments required to successfully immunize kids against measles, mumps and rubella, could lead to families falling behind on the vaccine schedule, which of course would increase the risk of disease transmission. It also inherently implies that there’s something dangerous about receiving the combination vaccine, which is not at all what the evidence shows.
+Measles cases are expected to tick up after holiday travel. So if you’re not vaccinated yet, now is a really good time to talk to your doctor and secure that jab.
+Let’s move on to some climate news. Back in 2025, the Environmental Protection Agency announced its intentions to rescind the 2009 Endangerment Finding, which was an analysis that concluded greenhouse gas emissions are warming the climate and that this will have a negative impact on human wellbeing. Attempts to challenge the endangerment finding on a scientific basis fell flat, to say the least, but the EPA rescinded it anyway. In a study published last week in GeoHealth, climate scientists took stock of how the research on climate change and human health has actually evolved since 2009—and they found that the evidence has only grown stronger.
+The team pulled together more than 400 studies and compared the evidence for each of the nine health pathways the EPA laid out back in 2009—extreme weather, food- and water-borne disease, airborne allergens and more. The evidence that fossil fuels negatively impact human health got stronger for seven of the nine, and none of them got any weaker. To name one example, after nearly two decades of intensifying heat waves, the link to hospitalizations and heart problems is even more clear. In fact, the authors estimate that heat-related deaths could cost the US $500 billion a year by 2050. The study authors also flagged four new areas where climate and health intersect that weren't in the original finding: nutrition, violence, displacement and mental health. Moving away from fossil fuels, one of the authors said, is among "the largest and most affordable health opportunities of our lifetime.”
+We’ll wrap up this week’s news roundup with a fun animal story because we’ve definitely earned it. Back in early 2025, researchers reported that wild fish could learn to tell human divers apart based on what they were wearing. But when divers dressed in identical gear, the study found, the sea bream in question were easily bamboozled. Now those scientists are back with an exciting update: when given the opportunity to get to know divers a little better, and be a little less shallow I guess, these fish are capable of learning to recognize them without fashion-related clues.
+Now humans definitely aren’t above using lazy short cuts to tell one another apart; you’ve almost certainly scanned for a loved one in a crowded place with the color of their coat in mind. So these researchers didn’t want to assume that just because sea bream sometimes used dive gear to tell humans apart, which is impressive enough on its own, that the fish weren’t capable of homing in on more subtle aspects of a person’s identity.
+So in the new study, published last week in Biology Letters, the same team ran an expanded version of their experiment on wild sea bream off the coast of Corsica. First, two divers swam in opposite directions, and just one of them rewarded fish that followed her, with food, obviously. They did this 40 times with the divers wearing different colored gear, then another 40 times where they were in matching gear.
+At first, the results mirrored the earlier study: the fish seemingly learned to follow the snack-bearing diver based on the color of her gear because their odds of picking the right person dropped back down to random chance once the matching gear came into play. But by the end of the experiment, they’d once again learned to identify the diver who would reward them—this time without the help of a distinct outfit.
+The researchers can’t be totally sure what features the fish used to distinguish the two divers. It’s possible that color was still a factor because apparently they had different hair colors. But it's also possible that the fish picked up on other differences such as face shape, smell or even fin-kicking-style—the same way we might recognize someone with a distinct gait on land.
+That’s all for this week’s news roundup. Join us on Wednesday for the latest installment of Scientific American’s book club. We’ll be discussing The Age of Alchemy, by Kit Chapman.
+Science Quickly is produced by me, Rachel Feltman, along with Fonda Mwangi, Sushmita Pathak, Allison Rodgers and Jeff DelViscio. This episode was edited by Alex Sugiura. Marielle Issa and Aaron Shattuck fact-check our show. Our theme music was composed by Dominic Smith. Subscribe to Scientific American for more up-to-date and in-depth science news.
+For Scientific American, this is Rachel Feltman. Have a great week!

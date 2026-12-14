@@ -1,63 +1,92 @@
 {
-  "run_at": "2026-12-13T13:04:28Z",
-  "since": "2026-12-12T01:04:28Z",
+  "run_at": "2026-12-14T13:04:52Z",
+  "since": "2026-12-13T01:04:52Z",
   "stats": {
-    "candidates": 425,
-    "already_known": 47,
-    "not_ai": 263,
-    "merged_duplicates": 1,
-    "new_unique": 114,
-    "written": 114,
-    "seconds": 352
+    "candidates": 506,
+    "already_known": 28,
+    "not_ai": 287,
+    "title_duplicate": 1,
+    "merged_duplicates": 2,
+    "new_unique": 188,
+    "written": 188,
+    "seconds": 363
   },
   "by_content_source": {
-    "summary": 62,
-    "fulltext": 50,
-    "post": 2
+    "fulltext": 75,
+    "summary": 108,
+    "post": 5
   },
   "top_sources": [
+    [
+      "Bloomberg",
+      12
+    ],
+    [
+      "Forbes",
+      11
+    ],
     [
       "Techmeme",
       9
     ],
     [
+      "The Guardian",
+      8
+    ],
+    [
+      "Financial Times",
+      8
+    ],
+    [
       "Business Insider",
-      9
+      8
+    ],
+    [
+      "Quartz",
+      8
     ],
     [
       "Mashable",
+      7
+    ],
+    [
+      "Axios",
       6
     ],
     [
-      "Forbes",
+      "CNBC",
+      6
+    ],
+    [
+      "Hacker News",
       5
     ],
     [
-      "MarkTechPost",
+      "TechCrunch",
       4
     ],
     [
-      "The Guardian",
+      "Channel NewsAsia",
       4
+    ],
+    [
+      "South China Morning Post",
+      4
+    ],
+    [
+      "Scientific American",
+      3
+    ],
+    [
+      "WIRED",
+      3
     ],
     [
       "Gizmodo",
-      4
-    ],
-    [
-      "TechCrunch",
       3
     ],
     [
-      "Engadget",
-      3
-    ],
-    [
-      "The New Stack",
-      3
-    ],
-    [
-      "GitHub",
+      "The Motley Fool",
       3
     ],
     [
@@ -65,19 +94,19 @@
       2
     ],
     [
-      "The Verge",
-      2
-    ],
-    [
-      "Axios",
-      2
-    ],
-    [
       "The Hill",
       2
     ],
     [
-      "CNET",
+      "Euronews",
+      2
+    ],
+    [
+      "The New Stack",
+      2
+    ],
+    [
+      "Towards Data Science",
       2
     ],
     [
@@ -85,37 +114,9 @@
       2
     ],
     [
-      "Bloomberg",
+      "Tom's Guide",
       2
-    ],
-    [
-      "South China Morning Post",
-      2
-    ],
-    [
-      "NPR",
-      2
-    ],
-    [
-      "Twitter",
-      2
-    ],
-    [
-      "Hacker News",
-      2
-    ],
-    [
-      "Financial Times",
-      1
-    ],
-    [
-      "IEEE Spectrum",
-      1
-    ],
-    [
-      "Scientific American",
-      1
     ]
   ],
-  "total_articles": 21174
+  "total_articles": 21362
 }
