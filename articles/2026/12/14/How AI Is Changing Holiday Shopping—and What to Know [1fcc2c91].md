@@ -1,0 +1,58 @@
+---
+id: "1fcc2c916a670845"
+title: "How AI Is Changing Holiday Shopping—and What to Know"
+url: "https://time.com/article/2026/12/14/ai-shopping-holidays-2026"
+link: "https://time.com/article/2026/12/14/ai-shopping-holidays-2026"
+source: "TIME"
+domain: "time.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-14T17:01:07Z"
+published_date: "2026-12-14"
+collected_at: "2026-12-15T13:04:41Z"
+authors: ["Andrew R. Chow"]
+language: "en"
+summary: "A Christmas display at the South Coast Plaza shopping mall in Costa Mesa, California in 2025."
+tags: ["Business"]
+orgs: ["Google", "OpenAI"]
+topics: ["search & media", "business & funding"]
+content_source: "fulltext"
+word_count: 1272
+paywalled: false
+image: "https://static.time.com/v3/assets/bltea6093859af6183b/blt8275d1d336e8764e/6b1c4bff937f4032c48d01aa/GettyImages-2253982794.jpg?branch=production"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# How AI Is Changing Holiday Shopping—and What to Know
+
+TIME · Andrew R. Chow · 2026-12-14
+
+This holiday season, more people are turning to AI to help them with shopping than ever before. Shoppers want assistance finding the perfect gift for their father-in-law, or the best running shoe for their price point. AI-driven traffic to American retail sites increased 393 percent in 2026, according to a report from Adobe, and Shopify said in early December that orders involving AI were up 560 percent from a year ago.
+This new dynamic raises important questions for both sellers and buyers. What should brands be doing to try to ensure their products are recommended by chatbots? And on the other side of the transaction, can shoppers really trust AI chatbots to point them toward quality products?
+Here’s what experts say in response to both of those questions.
+‘It comes down to legitimately being the best’
+While many people still do not use AI at all to shop, those who do display legitimately different behavior, says Kevin Indig, a strategy advisor who writes the newsletter Growth Memo. In an earlier era of Google’s blue links, people used to click in and out of websites to do their own research. Now, people interacting with Google’s AI Mode—a dedicated chatbot interface—tend to stay inside of it, and trust its answers. “It's crazy, they will get an answer, and they'll barely go out of their way to see if it's correct,” Indig told TIME in September.
+Any brand recommended by AI will likely have a massive edge over its competition. This has resulted in the creation of an entire cottage industry of GEO (generative engine optimization) startups which advise companies on how to win over the AI models.
+Some of these tactics have polluted the information landscape with slop. For instance, The Atlantic found over the summer that Shopify posted dozens of ranked listicles on its blog that always ranked Shopify itself at the top—and then ChatGPT recommended Shopify in its AI answers and cited the company’s own rankings. Similarly, researchers at Cornell Tech ran an experiment which found that brands could influence AI output by writing supportive posts on social media, especially on Reddit.
+But search experts say that AI companies, particularly Google, have gotten wind of these tactics and changed their algorithms to try to stamp them out. In May, for example, Google issued a warning against the efficacy of “AEO/GEO hacks,” including creating low-originality listicle clickbait like “7 Tips for First-Time Homebuyers.”
+So while craven tactics trying to game algorithms worked for brands for a while, they have recently seen increasingly diminishing returns—and can even lead to brands getting penalized. Earlier this year, search consultant Glenn Gabe coined the term “Mt. AI,” describing the phenomenon in which brands mass-produce AI-generated or spammy content, see a sharp spike in search visibility, and then suffer a steep crash.
+Marie Haynes, another search consultant, says that businesses are tempted to engage in spammy AI tactics because of published case studies that seemed to reveal massive rewards for doing so. “But you only see the first couple weeks where the traffic went up,” Haynes says. “I can't remember an example where it helped a site continue to thrive beyond a couple of months.”
+GEO advisors also tend to vastly overstate the importance of new AI models compared to Google. An Ahrefs analysis from February found that Google sends 190 times more traffic to websites compared to ChatGPT.
+Haynes recommends that companies must go back to the basics, creating great products and winning over actual human users. “In the past, you could do SEO stuff, build links, and that might convince the algorithms that other people are saying you're the best,” she says. “Now it comes down to legitimately being the best.”
+Jennifer Shaheen, a marketing strategist and the president of Technology Therapy, says that her recommendations to clients haven’t changed much from before the AI boom. But she does say that brands should provide plenty of specific information about their products on their site, which can aid both shoppers and AI bots looking for information.
+In this new AI era, SEO is shifting from optimizing for keyword strings—i.e., “blue dress $20”—and toward more complex, specific questions. “Shoppers are not just trying to find a dress: They're trying to find one with a particular color or shape, or that maybe washes well, or is environmentally friendly,” Shaheen says.
+This means that brands should be posting answers to a variety of questions that shoppers might ask about their products. “It’s not, ‘more is more.’ But you should be answering your customers' questions on your website, and you should be doing it in your own voice,” Shaheen says.
+AI in Maple Syrup
+One brand that tested the efficacy of different GEO strategies this year was the Vancouver-based company Maple Terroir, which has been selling Canadian maple syrup since 1978. The company hired AI search startup The 66th to help update its website, including adding more detailed product descriptions and photos, and publishing a slew of articles answering commonly-searched maple syrup-related questions.
+Gavin Lytton, Maple Terroir’s product and operations manager, says that those updates have resulted in a 71% increase in Google clicks, and more customers who anecdotally say they found the brand on ChatGPT. In particular, he says that a new article about the shelf life of maple syrup—a common question that people have—brought the company new website traffic.
+“We’re a third-generation family business, and for years we've been competing with these big companies with much bigger payroll and marketing budgets,” Lytton says. “So I think it's been really vital in terms of just having us be a part of the conversation.”
+But one of the company’s GEO strategies also reveals how easily AI models can be influenced. Like Shopify, Maple Terroir published an article ranking the “Best Canadian Maple Syrup Brands in 2026,” and then put itself at the top. When TIME queried Gemini with the same prompt, it sometimes listed Maple Terroir and cited its own website.
+Impact on shoppers
+The Maple Terroir case study shows that brands can strategically post their way into AI answers, especially in product fields with limited depth. This means that shoppers should ask AI to cite its sources, and then do their own research off-chatbot and click through to reviews or actual product pages. In this clouded ecosystem, some shoppers may choose to place even more trust than ever in product review sites like Wirecutter or content creators with a track record of impartiality (i.e. the tech reviewer Marques Brownlee).
+But experts do say that AI models are getting better at not being overrun by spammy GEO techniques. There is also no substantial evidence that the introduction of ads to AI models—like ChatGPT this year—is tipping the scales in favor of companies who paid for product placement.
+And shopping within AI models has definite advantages. People now have the opportunity to ask more specific questions about what exactly they’re looking for. Shaheen recommends that it’s helpful for shoppers to explicitly say what they don’t want in a product, which helps the AI narrow its parameters.
+Furthermore, shoppers should get used to asking more detailed and conversational questions to search engines, because that’s the direction all of the major tech companies are headed. Google plans to turn Search into a "personal knowledge agent,” according to recent reporting by Business Insider.
+“What we're seeing right now in terms of search engine results will probably look archaic a couple of years from now,” says Haynes. “These agentic systems like Meta’s Muse and OpenAI’s Dots: they're kind of a novelty right now, but eventually that will be the way that we interact with the world.”

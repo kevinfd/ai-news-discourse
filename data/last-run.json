@@ -1,122 +1,122 @@
 {
-  "run_at": "2026-12-14T13:04:52Z",
-  "since": "2026-12-13T01:04:52Z",
+  "run_at": "2026-12-15T13:04:41Z",
+  "since": "2026-12-14T01:04:41Z",
   "stats": {
-    "candidates": 506,
-    "already_known": 28,
-    "not_ai": 287,
-    "title_duplicate": 1,
-    "merged_duplicates": 2,
-    "new_unique": 188,
-    "written": 188,
-    "seconds": 363
+    "candidates": 792,
+    "already_known": 71,
+    "not_ai": 369,
+    "title_duplicate": 2,
+    "merged_duplicates": 17,
+    "new_unique": 333,
+    "written": 333,
+    "seconds": 390
   },
   "by_content_source": {
-    "fulltext": 75,
-    "summary": 108,
-    "post": 5
+    "fulltext": 186,
+    "summary": 146,
+    "post": 1
   },
   "top_sources": [
     [
+      "Mashable",
+      14
+    ],
+    [
       "Bloomberg",
+      14
+    ],
+    [
+      "Business Insider",
+      13
+    ],
+    [
+      "The Information",
       12
     ],
     [
-      "Forbes",
+      "The Guardian",
       11
+    ],
+    [
+      "TechCrunch",
+      9
+    ],
+    [
+      "The Verge",
+      9
+    ],
+    [
+      "ZDNet",
+      9
     ],
     [
       "Techmeme",
       9
     ],
     [
-      "The Guardian",
-      8
+      "Forbes",
+      9
+    ],
+    [
+      "The Hindu",
+      9
     ],
     [
       "Financial Times",
       8
     ],
     [
-      "Business Insider",
+      "Engadget",
       8
     ],
     [
-      "Quartz",
+      "The New Stack",
       8
     ],
     [
-      "Mashable",
+      "PCMag",
       7
     ],
     [
-      "Axios",
-      6
-    ],
-    [
       "CNBC",
+      7
+    ],
+    [
+      "The Hill",
       6
     ],
     [
-      "Hacker News",
+      "Quartz",
+      6
+    ],
+    [
+      "South China Morning Post",
+      6
+    ],
+    [
+      "OpenAI",
       5
     ],
     [
-      "TechCrunch",
+      "CNET",
+      5
+    ],
+    [
+      "Fast Company",
+      5
+    ],
+    [
+      "MarkTechPost",
+      4
+    ],
+    [
+      "Axios",
       4
     ],
     [
       "Channel NewsAsia",
       4
-    ],
-    [
-      "South China Morning Post",
-      4
-    ],
-    [
-      "Scientific American",
-      3
-    ],
-    [
-      "WIRED",
-      3
-    ],
-    [
-      "Gizmodo",
-      3
-    ],
-    [
-      "The Motley Fool",
-      3
-    ],
-    [
-      "The Information",
-      2
-    ],
-    [
-      "The Hill",
-      2
-    ],
-    [
-      "Euronews",
-      2
-    ],
-    [
-      "The New Stack",
-      2
-    ],
-    [
-      "Towards Data Science",
-      2
-    ],
-    [
-      "The New York Times",
-      2
-    ],
-    [
-      "Tom's Guide",
-      2
     ]
   ],
-  "total_articles": 21362
+  "total_articles": 21695
 }
