@@ -1,92 +1,100 @@
 {
-  "run_at": "2026-12-15T13:04:41Z",
-  "since": "2026-12-14T01:04:41Z",
+  "run_at": "2026-12-16T13:03:53Z",
+  "since": "2026-12-15T01:03:53Z",
   "stats": {
-    "candidates": 792,
-    "already_known": 71,
-    "not_ai": 369,
+    "candidates": 836,
+    "already_known": 79,
+    "not_ai": 367,
     "title_duplicate": 2,
-    "merged_duplicates": 17,
-    "new_unique": 333,
-    "written": 333,
-    "seconds": 390
+    "merged_duplicates": 14,
+    "new_unique": 374,
+    "written": 374,
+    "seconds": 433
   },
   "by_content_source": {
-    "fulltext": 186,
-    "summary": 146,
-    "post": 1
+    "fulltext": 194,
+    "summary": 174,
+    "post": 6
   },
   "top_sources": [
     [
-      "Mashable",
-      14
+      "The New Stack",
+      15
     ],
     [
       "Bloomberg",
+      15
+    ],
+    [
+      "The Guardian",
       14
     ],
     [
-      "Business Insider",
-      13
+      "Mashable",
+      14
     ],
     [
       "The Information",
       12
     ],
     [
-      "The Guardian",
-      11
+      "Techmeme",
+      12
+    ],
+    [
+      "Forbes",
+      12
+    ],
+    [
+      "The Verge",
+      10
     ],
     [
       "TechCrunch",
       9
     ],
     [
-      "The Verge",
-      9
-    ],
-    [
-      "ZDNet",
-      9
-    ],
-    [
-      "Techmeme",
-      9
-    ],
-    [
-      "Forbes",
-      9
-    ],
-    [
-      "The Hindu",
-      9
-    ],
-    [
       "Financial Times",
+      9
+    ],
+    [
+      "Business Insider",
       8
     ],
     [
-      "Engadget",
+      "The Hill",
       8
     ],
     [
-      "The New Stack",
+      "Gizmodo",
       8
     ],
     [
       "PCMag",
-      7
+      8
+    ],
+    [
+      "The Hindu",
+      8
     ],
     [
       "CNBC",
       7
     ],
     [
-      "The Hill",
+      "Scientific American",
       6
     ],
     [
-      "Quartz",
+      "Axios",
+      6
+    ],
+    [
+      "BBC News",
+      6
+    ],
+    [
+      "Al Jazeera",
       6
     ],
     [
@@ -95,28 +103,20 @@
     ],
     [
       "OpenAI",
-      5
+      6
+    ],
+    [
+      "AWS Machine Learning Blog",
+      6
+    ],
+    [
+      "Hacker News",
+      6
     ],
     [
       "CNET",
       5
-    ],
-    [
-      "Fast Company",
-      5
-    ],
-    [
-      "MarkTechPost",
-      4
-    ],
-    [
-      "Axios",
-      4
-    ],
-    [
-      "Channel NewsAsia",
-      4
     ]
   ],
-  "total_articles": 21695
+  "total_articles": 22069
 }

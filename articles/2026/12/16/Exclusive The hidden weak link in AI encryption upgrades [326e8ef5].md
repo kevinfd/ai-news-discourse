@@ -1,0 +1,33 @@
+---
+id: "326e8ef589c6a0b7"
+title: "Exclusive: The hidden weak link in AI encryption upgrades"
+url: "https://axios.com/2026/12/16/ai-encryption-weak-link-software-vendors"
+link: "https://axios.com/2026/12/16/ai-encryption-weak-link-software-vendors"
+source: "Axios"
+domain: "axios.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-16T10:20:19Z"
+published_date: "2026-12-16"
+collected_at: "2026-12-16T13:03:53Z"
+authors: ["Sam Sabin"]
+language: "en"
+summary: "Some of the world's most widely used business software providers are emerging as a weak link in the scramble to protect sensitive data from AI attacks, according to new research shared exclusively with Axios. Roughly 94% of 1,669 companies relied on at least one vendor whose server didn't support new, AI-resistant encryption standards , according to an analysis from security startup Gimble. Why…"
+tags: ["top"]
+orgs: ["Salesforce"]
+topics: ["models & research", "business & funding", "policy & regulation"]
+content_source: "summary"
+word_count: 677
+paywalled: false
+image: "https://images.axios.com/1aCugCeTMn2nwFYjAsHXJ-h-G14=/1366x768/smart/2023/06/02/000242-1685664162350.jpg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Exclusive: The hidden weak link in AI encryption upgrades
+
+Axios · Sam Sabin · 2026-12-16
+
+Some of the world's most widely used business software providers are emerging as a weak link in the scramble to protect sensitive data from AI attacks, according to new research shared exclusively with Axios. Roughly 94% of 1,669 companies relied on at least one vendor whose server didn't support new, AI-resistant encryption standards , according to an analysis from security startup Gimble. Why it matters: Most major institutions have moved quickly to protect themselves after the National Security Agency and top AI companies revealed discoveries of potential weaknesses to encryption standards. Nine in 10 Fortune 500 companies already support key encryption upgrades that have been mandated due to the threats, an Axios analysis found using a new open-source tool . Yet those upgrades aren't enough to keep them safe. Businesses, and many of the world's websites, are largely at the mercy of how quickly their third-party technology suppliers upgrade their systems. The big picture: Many web hosting providers have automatically enabled new encryption standards, but those protections don't necessarily extend to the systems that businesses use to exchange sensitive information. DocuSign's public-facing website supports the newer encryption standard, for example, according to Gimble's tests, but the server customers connect to when accessing their accounts doesn't. Even connections to the same web address can offer different levels of protection. Gimble found that Slack's website, web app and API sometimes support the newer encryption standard and sometimes don't, depending on which server handles the connection. "In security, perception isn't reality," Eric Anderson, CEO of Gimble, told Axios. "A strong brand, an audit badge, or a passing homepage scan doesn't change what's actually happening on the wire." How it works: Gimble researchers initiated secure internet connections with publicly accessible servers across thousands of software companies to see whether they supported new encryption standards. They identified the technology suppliers of the companies using publicly available disclosures and avoided accessing customer data or logging into company systems. The findings show how companies protect data moving across the internet, not data on their own systems. Initial tests were conducted from a single U.S. location on Dec. 7 and they may not capture differences in encryption support across company servers. Roughly 82% of early-stage startups' tested servers support the new encryption standard, compared with 71% of mid-sized software companies — largely because startups rely on newer technology to host their services, according to Gimble. Axios replicated several of Gimble's findings Monday, using two widely used encryption software tools to test connections to 28 publicly accessible servers. Zoom in: The following major software providers are lagging behind their rivals in adopting a key new encryption standard promoted by the U.S. government: Stripe hasn't yet upgraded its API. Rivals PayPal and Checkout.com have done so. GitHub hasn't enabled the newer standard on its API, unlike rivals Bitbucket and CircleCI. A key server that DocuSign customers use to access their accounts hasn't been upgraded. Meanwhile, tested servers at rivals PandaDoc and Conga already support the standard. The intrigue: Some software providers are already accelerating their encryption upgrades in response to recent warnings . Gimble's tests found that Salesforce's login server hadn't supported the newer encryption standard last Monday but was supporting it by Saturday. Ramon Peypoch, Salesforce's senior director of product management, said in a blog post that the company had accelerated its efforts to support the standard in response to recent government and industry warnings. What they're saying: Stripe pointed Axios to a blog post from earlier this month in which the company said it plans to fully support key encryption upgrades by the end of the month. A GitHub spokesperson told Axios that the company was moving to hybrid encryption approaches before the recent warnings and that it will "continue to refine our security posture as the threat landscape evolves." A DocuSign spokesperson told Axios that the company began rolling out recommended encryption upgrades in 2025 and is adopting them in phases to ensure they're compatible with the browsers, software integrations and networks its customers use. Go deeper : The fight over AI's encryption secrets

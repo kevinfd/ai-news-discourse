@@ -1,0 +1,33 @@
+---
+id: "b04c1ffde274bf03"
+title: "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI"
+url: "https://axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries"
+link: "https://axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries"
+source: "Axios"
+domain: "axios.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-16T00:54:01Z"
+published_date: "2026-12-16"
+collected_at: "2026-12-16T13:03:53Z"
+authors: ["Andrew Solender"]
+language: "en"
+summary: "Democrats are engulfed in a power struggle over what one lawmaker described as \"the gazillion dollar question\" on AI : Who gets to write the rules for a technology that could pose an existential threat to humanity? Why it matters: Nearly every House committee wants a piece of the action, leading to an unusually public fight as Speaker-designate Hakeem Jeffries (D-N.Y.) deliberates how to divvy…"
+tags: ["top"]
+orgs: ["US government"]
+topics: ["policy & regulation", "chips & infrastructure", "safety & ethics", "jobs & society"]
+content_source: "summary"
+word_count: 852
+paywalled: false
+image: "https://images.axios.com/S0ZThrn4CWepFiZQKptmxtsXhE8=/0x0:1920x1080/1366x768/2026/12/15/1797375335314.jpeg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# "Gazillion dollar question": Inside Dems' messy fight over who will write the rules on AI
+
+Axios · Andrew Solender · 2026-12-16
+
+Democrats are engulfed in a power struggle over what one lawmaker described as "the gazillion dollar question" on AI : Who gets to write the rules for a technology that could pose an existential threat to humanity? Why it matters: Nearly every House committee wants a piece of the action, leading to an unusually public fight as Speaker-designate Hakeem Jeffries (D-N.Y.) deliberates how to divvy up jurisdiction. Jeffries, who has the ultimate decision-making power and has said he is still discussing the issue with colleagues, is "really into this" issue, a House Democrat close to him told Axios. "Every day it's something new, and it affects national security," the lawmaker said, adding that there are "huge stakes" and "we can't get this wrong." State of play: A group of House Democrats released a letter, first reported by Axios , pushing Jeffries to support the joint House-Senate select committee proposed by Sen. Elissa Slotkin (D-Mich.). The letter, signed by 21 House members and 45 members-elect , argues the bicameral panel would show that Congress is taking "real and immediate action to deal with Al safety." But Slotkin's fingerprints on the idea have "made it toxic" with some of her former House colleagues, a second House Democrat told Axios. "It's not a bad idea," a third House Democrat said of the proposed committee, "It's just that it's her idea." What they're saying: "Senator Slotkin will work with anyone to get this done," spokesperson Josh Stewart said in a statement to Axios. Stewart added that "any Member who's spending their time taking personal potshots at the Senator instead of focusing on the issue of AI itself has totally lost the plot." Between the lines: Any attempt to create a select committee "is going to be a battle" with incoming Energy & Commerce Chair Frank Pallone (D-N.J.), said the third House Democrat. Pallone released a rare joint statement on Monday with outgoing Chair Brett Guthrie (R-Ky.), arguing that "standing up a new committee from scratch would cost us valuable time." Rep. Raul Ruiz (D-Calif.), a senior member of the panel, told Axios: "We need to meet the moment urgently, and Energy & Commerce is teed up to do just that." Yes, but: "People think ... Frank [is] a problem," said the first House Democrat who spoke to Axios on the condition of anonymity. Pallone, 75, told Axios in September he doesn't think he has "ever" used AI personally. He has pushed back on questions about his capability, saying: "You don't need to do drugs like heroin to know they should be regulated." Zoom out: Longstanding resentment about Energy & Commerce's broad jurisdiction is also playing a role, with a fourth House Democrat noting the panel also has to "deal with health care, child sports, every different thing." The lawmaker pointed to an oft-repeated joke from former Chair John Dingell that "if it moves, it's energy. If it doesn't, it's commerce." "We're lucky to have members from all over the country that have some significant regulatory experience, not all of whom will serve on E&C," said a fifth House Democrat. Zoom in: There are also questions about what role the Committee on Science, Space and Technology, a low-key panel that oversees the federal government's non-defense scientific research, will play. The committee "can probably handle a piece " of the AI jurisdiction, said the first House Democrat who spoke to Axios anonymously. "I don't think they're staffed enough," said the third House Democrat. Incoming chair Zoe Lofgren (D-Calif.) acknowledged to Axios that her panel's jurisdiction will be "shared with a number of other committees." The incoming chairs of virtually every House committee told Axios they see at least some role for their panel on AI: Education & Labor: AI's impact on education and the workforce "will be a priority for this committee," said Rep. Jahana Hayes (D-Conn.). Veterans Affairs: AI is "very, very relevant to VA oversight," said Rep. Mark Takano (D-Calif.). Intelligence Committee: There is a "clear role ... in the cryptographic realm," said Rep. Jim Himes (D-Conn.). Ways & Means: There "could be tax consequences," said Rep. Richard Neal (D-Mass.). Foreign Affairs: "We fully intend to make sure ... Commerce does its job on export controls, and that Congress passes legislation to keep Americans safe from the risks of AI," said Rep. Greg Meeks (D-N.Y.). Oversight: Rep. Robert Garcia (D-Calif.) said he thinks "there is enough there" for Oversight to have a role on AI. Small Business is working to "strike the balance between business growth and safety," a spokesperson for Sharice Davids (D-Kan.) told Axios. Judiciary oversees AI-related issues such as antitrust and intellectual property, noted Rep. Jamie Raskin (D-Md.) Transportation & Infrastructure may form a "special panel" to research AI use in transportation, said Rick Larsen (D-Wash.). House Administration will oversee AI use in elections and on Capitol Hill, said Rep. Joe Morelle (D-N.Y.). Natural Resources: The data centers that power AI will be a focus on the committee, said Rep. Jared Huffman (D-Calif.). Armed Services: How the Department of Defense uses AI will fall under the panel's purview, said Rep. Adam Smith (D-Wash.).
