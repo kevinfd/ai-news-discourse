@@ -1,0 +1,49 @@
+---
+id: "c463f6f6c95d54f8"
+title: "Metas Muse can now generate videos"
+url: "https://mashable.com/tech/meta-muse-image-videos"
+link: "https://mashable.com/tech/meta-muse-image-videos"
+source: "Mashable"
+domain: "mashable.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-17T09:34:17Z"
+published_date: "2026-12-17"
+collected_at: "2026-12-17T13:03:29Z"
+authors: ["Stan Schroeder"]
+language: "en"
+summary: "While you were vibecoding a gardening app in Claude , your kids have been using Muse AI for homewo...err, general knowledge inquiries. But now, Meta's AI assistant can also create videos and better images, and we sense WhatsApp will be under heavy load this holiday season. The new features were announced on Wednesday by Meta CEO Mark Zuckerberg. They're called simply Muse Video 2 and Muse Image…"
+tags: []
+orgs: ["Meta", "Anthropic"]
+topics: ["products & launches"]
+content_source: "fulltext"
+word_count: 575
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Metas Muse can now generate videos
+
+Mashable · Stan Schroeder · 2026-12-17
+
+Meta's Muse can now generate videos
+While you were vibecoding a gardening app in Claude, your kids have been using Muse AI for homewo...err, general knowledge inquiries. But now, Meta's AI assistant can also create videos and better images, and we sense WhatsApp will be under heavy load this holiday season.
+The new features were announced on Wednesday by Meta CEO Mark Zuckerberg. They're called simply Muse Video 2 and Muse Image 2, and they allow users to generate images and 30-second long videos using simple text prompts. A video shared by Zuckerberg shows some of the new models' capabilities.
+    
+        This Tweet is currently unavailable. It might be loading or has been removed.
+    
+Image and video generation aren't entirely new for Muse, but the first generations of Muse Video and Muse Image had a rocky start, with Muse Image actually getting temporarily pulled as Instagram users realized it could use their likeness without their permission. But while some form of image generation was present in Muse, the video-generating capabilities weren't widely available until now.
+You May Also Like
+The allure of Muse is, mainly, the fact that it's integrated with Meta's vastly popular properties, including Facebook, WhatsApp, and Instagram. Video generation hasn't found its way to these services directly yet, though. You need the standalone Muse app, which will gladly obey your video demands, and if you use some smart prompting, you can circumvent the 30-second limit and get several shorter clips that you can stitch into a longer video. Once created, the videos can be shared through other Meta properties.
+Some of the new features did enhance some parts of Meta's other apps, though. For example, WhatsApp, Messenger, and Instagram now have enhanced image creation and editing, and Instagram in particular lets you turn a photo into a short video.
+The other allure of Muse is that all of this is available on the free tier, though with a (fairly unclear) usage limit. There's also an 18+ age limit for Muse itself, but Meta AI uses a similar image-generation engine and it's available in WhatsApp, which has a 13+ image limit.
+I've tried both the image generation and video generation features, both in Muse itself and in WhatsApp, and have immediately gotten great results. For the image above, the prompt was "Generate an image of a chunky robot that just ate a mountain of panettones."
+Meta itself says that image generation has been improved, offering "improved realism," and can be used to create portraits, product photos, posters, place photos, and illustrations. In videos, you can revise your choices as you go along, and alter such details as lighting, frame width, and more.
+Meta says more video and image generation capabilities will show up in "more places" across its apps "soon."
+As for privacy and safety, Meta says that videos generated in Muse or Meta AI have the company's "Content Seal" invisible watermarking tech which means they'll get the "AI-generated" label when shared on Meta's apps.
+Want more tech and digital culture news delivered to your inbox daily or sent straight to your device? Sign up for Mashable's Top Stories newsletter or get Mashable push alerts.
+Stan is a Senior Editor at Mashable, where he has worked since 2007. He's got more battery-powered gadgets and band t-shirts than you. He writes about the next groundbreaking thing. Typically, this is a phone, a coin, or a car. His ultimate goal is to know something about everything.

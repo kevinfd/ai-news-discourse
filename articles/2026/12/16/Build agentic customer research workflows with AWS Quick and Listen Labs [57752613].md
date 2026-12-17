@@ -1,0 +1,137 @@
+---
+id: "57752613ef62bb56"
+title: "Build agentic customer research workflows with AWS Quick and Listen Labs"
+url: "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs"
+link: "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs"
+source: "AWS Machine Learning Blog"
+domain: "aws.amazon.com"
+source_type: "company_blog"
+collector: "rss"
+date: "2026-12-16T20:36:31Z"
+published_date: "2026-12-16"
+collected_at: "2026-12-17T13:03:29Z"
+authors: ["Allie Rawson"]
+language: "en"
+summary: "This post is co-written with Allie Rawson, Jin Baik, and Erica Won from Listen Labs. \n A product team has three early messaging directions for onboarding and one launch date. Before writing the final copy, the team wants to hear what customers care about and why. Teams often A/B test the finished copy after launch. Interviews help earlier, while the messaging is still taking shape. \n Today, that…"
+tags: ["Advanced (300)", "AWS Quick", "Technical How-to"]
+orgs: ["Amazon"]
+topics: ["agents & coding", "models & research", "products & launches"]
+content_source: "fulltext"
+word_count: 2607
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Build agentic customer research workflows with AWS Quick and Listen Labs
+
+AWS Machine Learning Blog · Allie Rawson · 2026-12-16
+
+Artificial Intelligence
+Build agentic customer research workflows with AWS Quick and Listen Labs
+This post is co-written with Allie Rawson, Jin Baik, and Erica Won from Listen Labs.
+A product team has three early messaging directions for onboarding and one launch date. Before writing the final copy, the team wants to hear what customers care about and why. Teams often A/B test the finished copy after launch. Interviews help earlier, while the messaging is still taking shape.
+Today, that question starts a long chain of work. A researcher writes the goal, drafts the study guide and screener questions, recruits respondents, reads the transcripts, and builds the slide deck. Each handoff takes time. The findings end up in slides, far from the business data that the team uses to decide.
+Your research team needs one workspace where an agent runs a study from goal to findings. The agent keeps the context between steps and asks for your approval before launch. You can describe a research question in plain language. The same conversation then produces a study design, a live study, and findings with sourced quotes.
+This post shows how to build that workspace with AWS Quick and the Listen Labs MCP server. AWS Quick is the agent workspace, Listen Labs runs AI-moderated customer interviews, and Model Context Protocol (MCP) connects them. The post walks through two workflows: designing and launching a concept test, and turning finished interviews into a findings brief. Finally, it shows how to save the process as a reusable Skill.
+Understanding the research workflow
+The research workflow has four layers. AWS Quick is the agent workspace, and AWS Quick Skills hold saved workflow instructions. Listen Labs is the research service, and MCP is the shared tool interface that connects them. You can reuse each layer across studies and teams.
+AWS Quick
+AWS Quick is an agentic AI workspace. You can use it for research, business insights, workflow automation, and building apps without code. In this post, Quick reads your research request, plans the steps, calls the Listen Labs tools, and shows you each result to review. Quick also has built-in dashboards and connects to company apps, such as documents, email, and chat messages. As a result, it can place customer feedback next to the numbers that your team already tracks.
+Skills
+A Skill in AWS Quick saves a repeatable process as instructions. For example, a research Skill can tell Quick to confirm the research goal and audience before it drafts questions. It can also tell Quick to wait for your approval before launch and to cite respondent quotes in every finding. Your teammates can then run the same process with the same review points.
+Listen Labs
+Listen Labs is an AI-powered research service. It runs AI-moderated interviews by voice, video, or text, in more than 120 languages. It can screen and recruit respondents from its own panel or from your own panel. It can also test several creatives or messages in one study and check responses for fraud. After interviews finish, Listen Labs generates analysis reports with sourced quotes.
+Model Context Protocol
+MCP is an open standard for connecting AI applications to external tools and data through a consistent interface. Listen Labs offers its service through a remote MCP server. AWS Quick uses its MCP client to find and call those tools. Through the server, an agent can do the following:
+The server acts on your behalf and follows the same permissions as the Listen Labs web app. It sees and changes only the studies that you can already access. To create or edit a study, you need edit access. To launch a study, you need permission to start recruitment.
+Benefits for research teams
+When you connect AWS Quick and Listen Labs through MCP, your research team gets the following benefits. Each row includes a prompt that you can try.
+Solution overview
+This design splits the work between two systems. AWS Quick plans and coordinates the work as the agent workspace and MCP client. Listen Labs hosts the MCP server and does the research. It recruits respondents, runs the interviews, and analyzes the results. Skills in Quick hold the reusable workflow instructions.
+Figure 1 shows how a study moves through this design. You describe the research goal in Quick. Quick calls the Listen Labs tools through the MCP connector to create, edit, or launch a study, or to read results. Listen Labs runs the interviews with respondents and returns transcripts and analysis when they’re ready. You review each result, ask for changes, or move to the next step. The Skill instructions and the tools that the connector offers set the plan and the review points.
+Set up the integration
+To connect Listen Labs to AWS Quick and check the available tools, complete the following steps before you start the example workflows.
+This post uses a personal API key, so each person creates their own connector. Listen Labs also supports OAuth. With OAuth, one person creates a cloud connector in AWS Quick and shares it with the team. Each person then signs in with their own Listen Labs account, and Quick acts with that person’s permissions. For OAuth setup steps, see MCP integration in the AWS Quick User Guide and Connect your MCP client in the Listen Labs documentation.
+Prerequisites
+Before you begin, make sure that you have the following:
+- Access to AWS Quick, with the AWS Quick desktop application installed and signed in.
+- Permission to add and configure an MCP connector in AWS Quick.
+- A Listen Labs account with access to at least one workspace. To launch studies, your Listen Labs role must include permission to start recruitment.
+Step 1: Get a Listen Labs API key
+- Sign in to Listen Labs.
+- In the navigation pane, under Account, choose MCP.
+- Under Personal API keys, choose Create personal key.
+- Copy the key. The key starts with ll_pat_.
+A personal API key acts as you and follows your live workspace permissions. The MCP server sees and changes only the studies that you can access. Listen Labs accepts the key for MCP requests only and rejects it on its public REST API. To revoke the key at any time, choose Expire personal API key on the same page. Store the key securely, and don’t include it in screenshots, source files, or shared documents. If you think that someone else has seen the key, expire it and create a new one.
+Step 2: Connect the Listen Labs MCP server to AWS Quick
+To add the Listen Labs MCP server to AWS Quick as a local connector that uses your API key, complete the following steps:
+- Open the AWS Quick desktop application. Choose Customize, and then choose the Connectors tab. Choose Create, and then choose Local connector.
+- For Connection type, choose Remote.
+- For Name, enter Listen Labs MCP Server.
+- For URL, enter https://listenlabs.ai/mcp. If you sign in to Listen Labs at eu.listenlabs.com, enter https://mcp.eu.listenlabs.com/mcp instead.
+- Under Headers, choose Add header. For the header name, enter Authorization. For the value, enter the word Bearer, one space, and your Listen Labs API key. The value looks like Bearer ll_pat_YOUR_API_KEY. Make sure that the value includes the word Bearer.
+- Select Connect from this desktop. If you leave this option cleared, you must enter your API key again each time that you start Quick. With this option selected, the connection runs on your computer and works only while your computer is online.
+- Choose Test connection. A green message confirms the connection and shows the number of available tools.
+- Choose Add MCP. When Quick asks you to confirm, check the URL, and then choose Add server.
+Step 3: Check the Listen Labs tools
+To confirm that the connection can read your account, start a new conversation in AWS Quick. Ask what you can do with the Listen Labs MCP server, and ask Quick to list your studies. For example, enter “What can I do with the Listen Labs MCP server? List my studies please.” Quick calls the Listen Labs tools and lists the studies in each workspace that you can access. It also summarizes what it can do, such as reading transcripts and reports, analyzing results, and creating new studies.
+Example workflow 1: Design and launch a concept test
+A product team has three early messaging directions for a new mobile banking app and wants to hear how customers react to each one before writing the final onboarding copy. The traditional route takes a research brief, a study guide, a screener, a recruitment vendor, and several rounds of review. In AWS Quick, the team runs the same work as one conversation. Quick plans, drafts, waits for approval, and then launches.
+To start, enter the following prompt:
+“Create a concept test for three onboarding messages for our new mobile banking app. Interview 30 US adults aged 25 to 45 who switched banks in the last year. Use voice interviews.
+Follow this sequence:
+1. Confirm the research goal: Restate the goal, audience, and what decision the results will support.
+2. Draft the study: Write the screener, the interview questions, and the concept-test block for the three messages.
+3. Wait for my approval: Don’t launch until I approve the study design.”
+Step 1: Confirm the research goal and audience
+Quick restates the decision that the study supports, the target audience, and the interview mode. It also searches past Listen Labs studies for related themes, so that your team doesn’t repeat research that it already has. You can change the goal or audience before Quick creates the study.
+Step 2: Draft the study guide and screener
+After you approve the goal, Quick creates a draft study in Listen Labs. The draft includes the following:
+- Screener questions about age and recent bank switching.
+- Open questions about the switching experience.
+- A concept-test block that asks the same questions about each of the three messages.
+Quick shows you the draft and a link to the study in Listen Labs.
+You can ask for changes in plain language. For example, enter “Add a follow-up that asks why respondents picked their top message, and add a Spanish-language version.” Quick edits the draft study and shows you the updated version.
+Step 3: Approve and launch
+When you approve the design, Quick publishes the study and starts recruitment. For example, enter “The design looks good. Launch the study.” The MCP server doesn’t move studies between folders in a workspace, so file the study from the Listen Labs dashboard. On the Studies page, choose Study options (…) on the study card, and then choose Move to.
+Example workflow 2: Turn interviews into a findings brief
+After respondents finish their interviews, your team wants findings that it can act on. To check progress, ask Quick for the study’s status. For example, enter “What’s the status of the onboarding messages study? Is the analysis ready?” Quick reports the response count and whether the Listen Labs analysis is ready.
+Step 1: Read the analysis and transcripts
+When the analysis is ready, ask Quick for the main themes. For example, enter “Summarize the main themes. Pull verbatim quotes for each one, with links to the interviews.” Quick reads the Listen Labs analysis report. Then it pulls specific transcripts to check a theme or find a stronger quote. Each quote links back to the full interview in Listen Labs, so you can check it in context.
+Step 2: Compare the concepts
+To compare the messages, enter a prompt such as “Compare the three messages on what respondents understood, trusted, and would change. Rank them, with quotes.” Quick summarizes how respondents reacted to each message and supports each point with verbatim quotes. Figure 6 uses synthetic data to show the format. It doesn’t contain findings or quotes from real respondents.
+Step 3: Combine findings with business data
+To add business context, ask Quick to bring in other connected sources, such as a dashboard or a support-ticket summary. For example, enter “Add last quarter’s onboarding funnel dashboard and write a one-page brief with a recommendation.” Quick places the interview themes next to that data. You get a one-page brief with a recommendation, the supporting quotes, and the related metrics.
+Save the workflow as a reusable Skill
+After you run the process once, you can reuse it for every concept test. To do this, ask Quick to create a Concept Test Skill from the conversation. The Skill captures the following steps:
+- Confirm the research goal, audience, and decision before drafting.
+- Search past studies for related themes.
+- Draft the screener, questions, and concept-test block.
+- Wait for approval before launch.
+- Report findings with sourced quotes and a clear recommendation.
+Your teammates can run the Skill in a new conversation. Quick asks for any missing details and stops at the same review points. Listen Labs also publishes a research skill on GitHub that you can use as a starting point.
+Prepare for production use
+Before you use the workflow in production, consider the following:
+- Keep a review step before launch – When you launch a study, Listen Labs starts real recruitment, which can add panel and incentive costs.
+- Grant each person the least access that they need – The MCP server follows each person’s Listen Labs permissions. For example, someone who can edit but not launch can still draft studies through Quick.
+- Publish edits to live studies – When you edit a live study, the edits stay in draft until you publish them. When the changes are ready for respondents, ask Quick to publish them.
+- Wait for the analysis to finish – Analysis tools return results only after Listen Labs finishes an analysis run. New or running studies might not have results yet.
+- Treat interview transcripts as customer data – Follow your organization’s data-handling rules. Review findings before you share them outside your team.
+Clean up
+When you finish testing, remove the connector, the API key, and the test studies that you created in this post.
+To remove access to your Listen Labs account, complete the following steps:
+- In AWS Quick, choose Customize, and then choose Connectors.
+- For the Listen Labs MCP Server connector, choose More actions, and then choose Delete.
+- In Listen Labs, in the navigation pane, under Account, choose MCP.
+- Under Personal API keys, choose the Expire personal API key icon in the row for your key. Expiring the key revokes MCP access right away. Deleting the connector alone leaves the key valid.
+If you connected with OAuth instead, deleting the connector stops new requests. Its Listen Labs tokens expire within 30 days. To revoke them sooner, contact Listen Labs support.
+To stop and remove the test studies, complete the following steps:
+- If a study is still recruiting, pause or close it from its Recruit tab. You keep the responses that the study already collected.
+- On the Studies page, choose Study options (…) on the study card, and then choose Delete.
+Conclusion
+The AWS Quick and Listen Labs integration gives your research team one place to run a study from question to findings. Quick plans the work, keeps context, and saves the process as a Skill. MCP provides the shared tool interface, and Listen Labs runs the interviews and analysis.
+The value comes from the full loop. You set the research goal, draft the study, and pause for review. Then you launch the study and turn interviews into findings next to your business data. The concept-test workflow adds a review step between question and launch. The findings workflow turns transcripts into a decision.
