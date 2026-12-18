@@ -1,0 +1,33 @@
+---
+id: "2a20b4b804632b7e"
+title: "Anthropic reveals trove of biological targets identified by AI"
+url: "https://axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
+link: "https://axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
+source: "Axios"
+domain: "axios.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-17T17:19:21Z"
+published_date: "2026-12-17"
+collected_at: "2026-12-18T13:03:16Z"
+authors: ["Adriel Bettelheim"]
+language: "en"
+summary: "Anthropic released an index of hundreds of AI-identified biological sequences on Thursday, saying they could unlock new advances in medicine and science and offering $100 million in funding for researchers who follow up on them. Why it matters: The frontier lab is using Claude agents to show how generative AI can sift through millions of molecular targets and identify research candidates that…"
+tags: ["top"]
+orgs: ["Anthropic"]
+topics: ["health & science", "models & research", "agents & coding", "business & funding"]
+content_source: "summary"
+word_count: 515
+paywalled: false
+image: "https://images.axios.com/sgXLBvv3h-S_89f2H6QAj9JFSS0=/1366x768/smart/2024/12/31/165321-1735664001734.jpg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Anthropic reveals trove of biological targets identified by AI
+
+Axios · Adriel Bettelheim · 2026-12-17
+
+Anthropic released an index of hundreds of AI-identified biological sequences on Thursday, saying they could unlock new advances in medicine and science and offering $100 million in funding for researchers who follow up on them. Why it matters: The frontier lab is using Claude agents to show how generative AI can sift through millions of molecular targets and identify research candidates that could lead to new cures, or even challenge some of biology's basic rules. It's part of a broader push into health care and science that has led to mathematical breakthroughs and could begin to reshape negative public sentiment around AI. Driving the news: Anthropic said its molecular biologists used AI agents over the past two months to analyze publicly available genomics data and shared a catalog of "conjectures" — 270 potential research candidates for scientists to examine and build on. The company said the targets from this "genome gazing" show evidence of breakthroughs in areas like gene editing and immunology, but haven't been confirmed by lab experiments. It posted a technical paper outlining what the company called "preliminary evidence" supporting four of the hypotheses, including a potential new amino acid and new mechanisms of RNA splicing. Anthropic said it's launching a grant program providing up to $100 million for scientists to pursue leads that it uncovered. It also issued a new open-source tool that it said can compare protein shapes both accurately and quickly — which it said is an advance over current tools that are either accurate or fast, but not both. "Here, we show that agents can exercise their judgment and analytical capabilities across diverse data types to uncover new biology," Anthropic researchers wrote in the paper. Reality check: The findings haven't been formally peer-reviewed and could lead to dead ends. It's also not immediately clear how many are actual breakthroughs: Anthropic acknowledged that they build on the work of generations of researchers and could already be known targets. The work, as described, also appears to have used techniques that are well established in the life sciences, like searching for repeat patterns in DNA or predicting how molecules fold and fit together. There's also the familiar question of whether a research target actually drives a disease or condition, or is just associated with it. Between the lines: Biologists have spent decades mining genetic data to study how genes function, predict the effects of mutations and more. AI has dramatically sped up such work, to the point where data is being generated faster than scientists can interpret it. Stanford researchers designed a " virtual biotech " this year that used thousands of agents to analyze and catalogue about 50,000 clinical trials in less than a week. The goal was to find previously hidden biological features that could improve a drug's odds of being approved. What we're watching: The question is whether Anthropic has achieved a breakthrough in science or in automation. The company's work could cut through the bottleneck of data and enable thousands of experiments to be run at the same time, surfacing new or overlooked scientific connections along the way.

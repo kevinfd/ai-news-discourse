@@ -1,0 +1,54 @@
+---
+id: "5bca22319fdbb9ca"
+title: "Micron offers year-end reassurance on AI buildout. But skepticism remains"
+url: "https://cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+link: "https://cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+source: "CNBC"
+domain: "cnbc.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-18T12:10:24Z"
+published_date: "2026-12-18"
+collected_at: "2026-12-18T13:03:16Z"
+authors: ["Katie Tarasov", "Isabel O'Brien"]
+language: "en"
+summary: "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight."
+tags: []
+orgs: ["Nvidia", "Samsung", "Oracle", "US government", "China"]
+topics: ["business & funding", "chips & infrastructure", "models & research"]
+content_source: "fulltext"
+word_count: 714
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Micron offers year-end reassurance on AI buildout. But skepticism remains
+
+CNBC · Katie Tarasov, Isabel O'Brien · 2026-12-18
+
+Despite Wall Street's growing skepticism of the AI buildout, Micron is closing out 2026 with a clear message for investors: There's no slowdown.
+As the last major infrastructure player to report earnings in 2026, Micron topped expectations and narrowly beat estimates for guidance, projecting that year-over-year revenue will almost triple in the current quarter.
+None of that was enough to impress Wall Street, as the stock sank about 7% in extended trading on Thursday. Heading into the report, Micron shares were down roughly 20% for the quarter but still up about 200% for the year, as the AI trade whipsaws.
+Micron's report landed days after software vendor Oracle beat estimates and a week after chipmaker Broadcom topped expectations with 97% year-over-year revenue growth.
+Investors, however, are looking to 2027 and beyond. That's where they see uncertainty, which helps explain the Nasdaq's lackluster performance of late. The benchmark is down slightly in December and has dropped 9% in the fourth quarter as of Thursday's close.
+"Everything on paper looks strong and looks good," said Ben Bajarin, CEO at Creative Strategies, following Micron's report. "I think the market just still has real conservative sentiment."
+Bajarin added, "The concern right now for everybody remains what happens in 2028. What happens in post-peak memory? What does that look like? And I don't think they're going to answer that."
+There are also a lot of wild cards heading into the new year.
+Democrats take over both chambers of Congress in January after sweeping victories in November's midterms. Additionally, dozens of ballot measures passed across the country to restrict AI data center development. Meanwhile, credit markets have tightened making it harder for debt-heavy neoclouds and data center companies to raise money.
+The Nvidia challenge
+And there's Nvidia. The close of the year has been dominated by the Jensen Huang scandal, after the CEO resigned last month before being reinstated by the board 11 days later. With Nvidia facing increased scrutiny surrounding its business in China, the chipmaker's stock has lost most of what it gained upon Huang's return and is down more than 40% from its peak in October.
+Thursday's report from Micron was critical because the memory chipmaker is a bellwether for the AI buildout. It's the only major U.S. developer of high-bandwidth memory, which is a key component in AI systems from Nvidia, Advanced Micro Devices and Broadcom.
+Micron CEO Sanjay Mehrotra indicated his company's HBM is sold out through 2027 and that all pricing has been finalized. HBM is made by stacking layers of dynamic random-access memory (DRAM). During Thursday's earnings call, Mehrotra said he expects DRAM demand to remain "very tight," though the market for NAND flash memory is declining partly due to a weakening consumer market.
+Counterpoint Research sees no letup in U.S. DRAM pricing through 2027, with research director MS Hwang predicting prices of consumer electronics will only go up as a result. Soaring demand has some Micron customers signing unprecedented long-term contracts through 2031.
+Micron also said Thursday that it has its first "large customer" signed on for its next-generation custom HBM5 product currently being developed. Bajarin predicts that Nvidia is likely to be that initial customer.
+"Jensen's going to need to make some very, very bold bets on compute, things that need to pay off, in order to get the luster back," Bajarin said.
+Nvidia didn't immediately respond to a request for comment.
+Micron and its rivals are facing current market conditions by investing more aggressively than ever.
+On Thursday, Micron announced a new $25 billion advanced packaging fab for HBM in Marcy, New York, adding to its existing $100 billion project 60 miles away in Clay, New York, where it's planning four memory chip fabs by 2043.
+A day earlier, two of the only three global companies capable of making the most advanced logic chips for AI also announced new U.S. buildouts. Samsung will build three new chip fabs in Taylor, Texas, adding to its two advanced fabs already underway at the site. Also in Texas, Taiwan Semiconductor Manufacturing Company announced a new $22.6 billion 2-nanometer chip fab.
+Regarding future demand, Bajarin said, "I'm confident in the next two years. After that I think it's hard to predict."
+WATCH: Micron's $50 billion buildout in its hometown of Boise is minting millionaires

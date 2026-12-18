@@ -1,122 +1,121 @@
 {
-  "run_at": "2026-12-17T13:03:29Z",
-  "since": "2026-12-16T01:03:29Z",
+  "run_at": "2026-12-18T13:03:16Z",
+  "since": "2026-12-17T01:03:16Z",
   "stats": {
-    "candidates": 873,
-    "title_duplicate": 1,
-    "already_known": 97,
-    "not_ai": 398,
-    "merged_duplicates": 9,
-    "new_unique": 368,
-    "written": 368,
-    "seconds": 454
+    "candidates": 867,
+    "already_known": 78,
+    "not_ai": 427,
+    "merged_duplicates": 8,
+    "new_unique": 354,
+    "written": 354,
+    "seconds": 368
   },
   "by_content_source": {
-    "fulltext": 186,
-    "summary": 176,
-    "post": 6
+    "summary": 159,
+    "fulltext": 192,
+    "post": 3
   },
   "top_sources": [
     [
-      "Mashable",
+      "TechCrunch",
       16
     ],
     [
       "Financial Times",
-      15
-    ],
-    [
-      "TechCrunch",
       13
-    ],
-    [
-      "The Information",
-      13
-    ],
-    [
-      "Bloomberg",
-      13
-    ],
-    [
-      "The Guardian",
-      12
-    ],
-    [
-      "CNBC",
-      12
-    ],
-    [
-      "The New Stack",
-      11
-    ],
-    [
-      "Techmeme",
-      10
     ],
     [
       "Forbes",
-      10
+      11
     ],
     [
       "Business Insider",
+      11
+    ],
+    [
+      "Bloomberg",
+      11
+    ],
+    [
+      "The Information",
       10
     ],
     [
-      "The Hill",
+      "CNBC",
+      10
+    ],
+    [
+      "The Guardian",
       9
     ],
     [
       "Engadget",
+      9
+    ],
+    [
+      "Mashable",
+      9
+    ],
+    [
+      "Gizmodo",
       8
     ],
     [
-      "South China Morning Post",
+      "Scientific American",
       8
+    ],
+    [
+      "The Hill",
+      8
+    ],
+    [
+      "The Verge",
+      7
+    ],
+    [
+      "WIRED",
+      7
+    ],
+    [
+      "Tom's Guide",
+      7
+    ],
+    [
+      "The New Stack",
+      7
     ],
     [
       "ZDNet",
-      7
+      6
     ],
     [
-      "CNET",
-      7
+      "Fast Company",
+      6
     ],
     [
       "PCMag",
-      7
-    ],
-    [
-      "CBS News",
-      7
+      6
     ],
     [
       "The New York Times",
       6
     ],
     [
-      "Hacker News",
+      "South China Morning Post",
       6
     ],
     [
-      "The Verge",
-      5
-    ],
-    [
-      "MarkTechPost",
-      5
+      "AWS Machine Learning Blog",
+      6
     ],
     [
       "Quartz",
       5
     ],
     [
-      "BBC News",
-      5
-    ],
-    [
-      "VentureBeat",
+      "The Hindu",
       5
     ]
   ],
-  "total_articles": 22437
+  "total_articles": 22791
 }

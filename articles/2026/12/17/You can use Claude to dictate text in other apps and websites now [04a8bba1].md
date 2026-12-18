@@ -1,0 +1,38 @@
+---
+id: "04a8bba1a9783d92"
+title: "You can use Claude to dictate text in other apps and websites now"
+url: "https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+link: "https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+source: "The Verge"
+domain: "theverge.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-17T18:12:25Z"
+published_date: "2026-12-17"
+collected_at: "2026-12-18T13:03:16Z"
+authors: ["Stevie Bonifield"]
+language: "en"
+summary: "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you…"
+tags: ["AI", "Anthropic", "News"]
+orgs: ["Anthropic"]
+topics: ["products & launches"]
+content_source: "fulltext"
+word_count: 341
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# You can use Claude to dictate text in other apps and websites now
+
+The Verge · Stevie Bonifield · 2026-12-17
+
+A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude’s settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in “almost any” other app or website, except for terminals or password fields. It’s available now for Free, Pro, Max, and Ultra users.
+You can use Claude to dictate text in other apps and websites now
+Claude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.
+Anthropic says it won’t store audio from quick write or use what you dictate to train its AI models:
+“Quick write only listens while you hold the shortcut and it doesn’t take screenshots. If Claude needs to read text in your window that you haven’t selected, it asks first, unless you’ve chosen to always allow it for that app or site. Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text. What you dictate or ask isn’t used to train our models unless it’s flagged for safety review.”
+Anthropic is also launching live translation in beta on the Claude iOS and Android apps for Pro, Max, and Ultra users. It translates out loud, with support for the same languages as Claude’s voice mode. Anthropic expanded its language support to include 50 languages in voice mode, up from 15, and 60 languages for dictation with Claude, up from 23. Pro, Max, Ultra, and Team users can also now use voice mode to give Claude tasks, rather than typing them, and continue talking to Claude in voice mode while tasks are in progress.

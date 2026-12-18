@@ -1,0 +1,46 @@
+---
+id: "309c84e12d388005"
+title: "Mercor acknowledges customers paused projects after security incident"
+url: "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
+link: "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
+source: "TechCrunch"
+domain: "techcrunch.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-17T20:58:38Z"
+published_date: "2026-12-17"
+collected_at: "2026-12-18T13:03:16Z"
+authors: ["Jagmeet Singh"]
+language: "en"
+summary: "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+tags: ["AI", "Startups", "Anthropic", "Google", "Mercor", "OpenAI"]
+orgs: ["China", "Anthropic", "OpenAI", "Google", "US government"]
+topics: ["business & funding", "policy & regulation"]
+content_source: "fulltext"
+word_count: 559
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Mercor acknowledges customers paused projects after security incident
+
+TechCrunch · Jagmeet Singh · 2026-12-17
+
+Days after reports suggested that some of Silicon Valley’s leading AI companies had suspended work with Mercor, the AI data-labeling startup has publicly acknowledged that a security incident prompted some customers to temporarily pause projects.
+CEO Brendan Foody took to X on Thursday to address speculation about Mercor’s customer relationships, confirming that the recently reported security incident affected “limited parts” of the startup’s infrastructure.
+“We worked with a few of our customers to temporarily pause a small subset of projects as we complete security reviews related to the incident,” Foody wrote, without identifying the affected customers. He added that the startup expected to resume most of the paused projects as early as this week.
+Foody said the incident was contained within 24 hours and that Mercor contacted all its customers upon discovering the unauthorized activity. However, he did not elaborate on the nature of the incident in his pubilc details.
+When reached for comment, Mercor referred TechCrunch to Foody’s statement and declined to elaborate on what data, if any, was compromised or whether any customers had permanently suspended projects or ended their relationships with the startup.
+Last week, Forbes reported that Google had paused work with Mercor, subsequently linking the decision on Tuesday to a cyberattack that occurred in late November and may have also affected OpenAI, another prominent customer of the startup.
+Forbes separately reported on Wednesday that Anthropic had also paused work with Mercor following the incident. At the time, the outlet cited an Anthropic spokesperson as saying the company had no evidence that its AI models or customer data had been compromised.
+Foody’s latest statement also addressed allegations surrounding Mercor’s business dealings with China. It comes days after an anonymous account on X that had accused the startup of helping Chinese AI labs distill U.S. models publicly retracted its claims.
+The account, operating under the name “Mercor Employee,” publicly apologized for its allegations and acknowledged that it had falsely presented itself as an employee of the startup and claimed instead to work for a competitor. The account said it had no evidence or reason to believe that Mercor distilled model outputs that were sold to China. It also said some of Mercor’s competitors had reposted its allegations and expressed regret that its claims had been taken as facts.
+“Mercor does not distill models for Chinese labs. We never use frontier models to create data for other companies,” Foody wrote.
+Despite the anonymous account withdrawing its claims, Foody said Mercor is proceeding with its previously announced decision to end sales to China this month. He had earlier said sales to China accounted for less than 1% of the startup’s revenue.
+Foody said Mercor’s work was becoming “increasingly critical to national security” and stressed the importance of maintaining an active dialogue with Congress and the Trump administration. “I’m committed to working with lawmakers to set the standard for our entire industry,” he wrote on Thursday.
+Mercor declined to say whether it had identified the competitor employing the person behind the anonymous account or whether concerns raised by customers or U.S. government officials had influenced its decision to exit China.
+Foody said Mercor was prioritizing “hiring across security operations, detection, and response.” The startup, he said, is also working with cybersecurity firms, including Palo Alto Networks and Mandiant, and plans to establish security standards and certifications for the industry.

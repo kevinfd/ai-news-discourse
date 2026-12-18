@@ -1,0 +1,49 @@
+---
+id: "460b149b75d27da1"
+title: "Mistral takes aim at China’s open AI dominance with two new models"
+url: "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+link: "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+source: "TechCrunch"
+domain: "techcrunch.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-17T18:29:37Z"
+published_date: "2026-12-17"
+collected_at: "2026-12-18T13:03:16Z"
+authors: ["Rebecca Bellan"]
+language: "en"
+summary: "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+tags: ["AI", "deepseek", "mistral", "open source", "open weight"]
+orgs: ["Mistral", "China", "Nvidia", "Anthropic", "DeepSeek", "Amazon", "Thinking Machines"]
+topics: ["business & funding", "models & research", "chips & infrastructure", "products & launches"]
+content_source: "fulltext"
+word_count: 610
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Mistral takes aim at China’s open AI dominance with two new models
+
+TechCrunch · Rebecca Bellan · 2026-12-17
+
+French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week.
+“These two models significantly advance the frontier of open-weight models,” Stock told TechCrunch. “The level of intelligence you get is unprecedented for the size of the models.”
+The release comes just four months after the launch of its latest flagship model Mistral Flash 4, and could put Mistral ahead of Chinese competitors with two models that are cheap to run and highly capable.
+Mistral Nano is just a tenth of the size of standard frontier models, yet it outperforms larger models like Thinking Machines’s Inkling 2 Small by “a good margin with six times fewer parameters,” said Stock. He also noted that Mistral Nano is on par, performance-wise, with Anthropic’s Claude Haiku 5.5.
+According to an evaluation from Artificial Analysis, Flash 5 even beats Amazon’s impressive new Ergo model on the intelligence index.
+As for the Chinese competition, Mistral Flash 5 is on par with DeepSeek’s V4.1 Flash, but not yet as capable as Moonshot’s Kimi K3.1. But at 422B parameters, Mistral’s latest model is seven times smaller than Kimi, which might give businesses a reason to switch, said Stock.
+Both models were pre-trained from scratch in collaboration with Nvidia, which Stock says was necessary for the novel architecture. The executive said Mistral put a lot of emphasis on the models’ “attention mechanism” to make them more suited for long and agentic sequences.
+Stock says Nano is best suited for high-frequency work that requires a lot of tokens, like document analysis. Flash 5, on the other hand, is best for finance, agentic engineering, and cyber defense, he said.
+“By using Nano and Flash, you get frontier agents with a fraction of the cost, and also way, way faster,” Stock said. “The smaller the model, the cheaper the cost, the faster the generation.”
+He added that Nano can run on a single Nvidia H100 GPU, making it attractive for small labs and academics to use. Flash 5 would eight H100s, four H200s, or two newer generation B200s or B300s, he said.
+“Most of our customers care about having the model on-prem, so their data and IP stays within their ecosystem,” Stock said.
+Stock said the gains in both efficiency and performance mean there’s no reason for European companies to bother with Chinese open models anymore.
+“I think it’s important to remind everyone that just because a model is open source,doesn’t mean that it is safe,” Stock said. “What we can guarantee is that Mistral’s models are trained with our data, or NVIDIA’s, and post-trained on our own infrastructure in Europe. The lineage and the traceability of the model is important.”
+Stock added that Mistral tests its models extensively to ensure they refuse to comply with malicious requests.
+“We found internally that our model refuses to do malicious actions way more than all the open-source competitors,” Stock said.
+Mistral’s ambitions are broader than just beating Chinese open models. The plucky French company sees its latest releases as evidence that it can compete with the world’s leading AI labs, open or closed.
+“The ambition of Mistral is to dictate the pace of the frontier on our own terms by 2027,” Stock said, noting the company announced earlier this week €229 million (~$250 million) in debt financing to expand data centers in France. “For that, I believe we have everything. We have the talent, we have the proof points with these models, and we have a super aggressive plan to onboard compute in 2027.”
