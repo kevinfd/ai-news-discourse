@@ -1,0 +1,68 @@
+---
+id: "701c46ced6e6e1dc"
+title: "How we moved 80% of our AI workload to a 4B model"
+url: "https://morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices"
+link: "https://morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices"
+source: "Morphik"
+domain: "morphik.ai"
+source_type: "community"
+collector: "hackernews"
+date: "2026-12-18T18:19:38Z"
+published_date: "2026-12-18"
+collected_at: "2026-12-19T13:03:05Z"
+authors: ["ArnavAgrawal03"]
+language: "en"
+summary: "Why we finetuned a 4B model to code invoices\nTL;DR We moved ~80% of our production invoice-coding workload from frontier models to fine-tuned small models, while matching Sonnet-level accuracy on our held-out1 eval and cutting inference cost by ~68%. This post explains when that tradeoff works, how we evaluated it, and how to estimate whether fine-tuning is worth it for your own…"
+tags: []
+orgs: ["Anthropic"]
+topics: ["models & research", "agents & coding", "search & media", "policy & regulation"]
+content_source: "fulltext"
+word_count: 1018
+paywalled: false
+image: null
+discussion_url: "https://news.ycombinator.com/item?id=50955200"
+score: 20
+comments: 1
+community: "Hacker News"
+---
+
+# How we moved 80% of our AI workload to a 4B model
+
+Morphik · ArnavAgrawal03 · 2026-12-18
+
+Why we finetuned a 4B model to code invoices
+TL;DR We moved ~80% of our production invoice-coding workload from frontier models to fine-tuned small models, while matching Sonnet-level accuracy on our held-out1 eval and cutting inference cost by ~68%. This post explains when that tradeoff works, how we evaluated it, and how to estimate whether fine-tuning is worth it for your own workload.
+Morphik uses AI to help businesses automate back office work. This ranges from financial work like AP and AR to compliance work like automated auditing.
+Approximately 80% of our production AI workload now runs on small finetuned models. This is across multiple workflows, but I’ll use one example - invoice processing - to demonstrate how effective finetuning is for reducing model costs.
+For most of our customers, invoice processing looks something like this.
+Invoice upload or email attachment Invoice PDF Model 1 · Invoice parsing Structured invoice data Model 2 · Itemization & GL coding GL-coded line items Ledger / ERP
+Invoices - primarily scanned PDFs - come in via upload or email, a model parses the invoice, and then another model is responsible for itemizing the invoice and assigning GL-codes to each item. This is ultimately entered into a ledger or ERP.
+I’ll specifically discuss how we finetuned model 2. Using our previous model of choice (Anthropic’s Sonnet 4.62) as the baseline, we estimate that finetuning and routing brought our inference cost down from 11.85¢ to 3.77¢ per invoice, a ~68% reduction.
+Harness
+The first thing we ask model 2 to do is look up the vendor in the customer’s ERP and see how they’ve coded bills from this vendor in the past. To do this, we give the model access to a few tools.
+- Search vendors: Fuzzy search active vendors by name.
+- Vendor history: Given a vendor id, lists accounts that were previously used by the vendor along with an example of how the most recent bill for the vendor was coded.
+- Search accounts: Fuzzy and keyword search over the chart of accounts.
+- Calculate: A calculator for the model to check its work.
+- Error-reporting: a give up button.
+The model uses these tools in order to produce structured output that describes exactly how the invoice will be entered into the ledger. A user can then look at the output and make edits if necessary. Once approved, the ledger is updated and we’re done. This setup makes the approval rate - the percentage of outputs accepted without edits - really easy to track. That, in turn, makes it very easy to evaluate how well any model is performing on this task.
+How we evaluated the models
+For the finetuning experiment, we wanted to know how much of a difference changing just the model would make. So we kept the prompt, tools and validation logic the same.
+One caveat here is that we had to “freeze” the tools in time. The vendor history tool returns the most recent bill we’ve processed for a given vendor, along with how it was coded. If I rerun an invoice I’ve just processed, there’s a good chance the first thing the model sees is the answer.
+We could’ve frozen the database as of the day before the oldest invoice in the eval. We’d have lost any useful vendor history since then, though. So for each invoice, we only let the tools see records from before the day it was uploaded.3
+Generating training data
+We had the final GL codes for each invoice. What I wanted the model to learn, though, was how to go about looking up the right accounts for a particular customer. We had no record of how the person who coded the invoice had done this.
+So we got Qwen3.8-Max to do it. It had scored almost exactly the same as Sonnet 4.6 on our 553-invoice validation set.
+We took a separate set of invoices from before October 20 and ran Qwen3.8-Max ~5 times on each one. We compared each answer to what the customer had entered in their ERP and kept the best runs, including the tool calls and what each tool returned.
+We ended up with 2,307 runs from Qwen3.8-Max. We used them for supervised finetuning of Qwen3.5-4B with LoRA. At each step, the 4B model had to predict what Qwen3.8-Max did next given everything it had seen so far. We computed the loss only on the model’s tool calls and final answer.
+Results
+This produced the following results on our development set of 553 invoices.
+Finetuning got us 61 more invoices right. Our error rate went from 25.7% (142 invoices) to 14.6% (81 invoices), or 43% fewer errors.
+The difference was particularly pronounced on the 56 invoices the customer had split across multiple GL accounts. The base model got 18 of those right. After finetuning, it got 38 right. Sonnet got 39.
+Closing the gap
+We were still 16 invoices short of Sonnet. The 4B model struggled with some of the longer invoices, so we wanted to route those to a larger model.
+We took 400 new invoices from our data and ran the finetuned model 5 times on each, similar to how we generated the training data. At least one run got the answer right on 375 invoices - 5 more than a single Sonnet run.
+When at least 3 of the other 4 runs agreed with the first on the vendor and per-account totals, the first answer was right 95% of the time. Otherwise, it was right just 38% of the time. We sent those cases to Sonnet.
+Running the model 4 extra times per invoice was expensive. So we used 513 of these votes to train a gradient-boosted tree classifier. It predicts the vote from the invoice, the vendor’s history and the first answer.4 We now run the 4B model once.
+When does finetuning pay for itself?
+I put together a calculator so you can play around with the numbers for your own workload. If you don’t know them off the top of your head, copy this prompt and give it to your coding agent.

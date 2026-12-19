@@ -1,35 +1,32 @@
 {
-  "run_at": "2026-12-18T13:03:16Z",
-  "since": "2026-12-17T01:03:16Z",
+  "run_at": "2026-12-19T13:03:05Z",
+  "since": "2026-12-18T01:03:05Z",
   "stats": {
-    "candidates": 867,
-    "already_known": 78,
-    "not_ai": 427,
-    "merged_duplicates": 8,
-    "new_unique": 354,
-    "written": 354,
-    "seconds": 368
+    "candidates": 737,
+    "already_known": 89,
+    "title_duplicate": 1,
+    "not_ai": 373,
+    "merged_duplicates": 13,
+    "new_unique": 261,
+    "written": 261,
+    "seconds": 425
   },
   "by_content_source": {
-    "summary": 159,
-    "fulltext": 192,
-    "post": 3
+    "fulltext": 140,
+    "summary": 117,
+    "post": 4
   },
   "top_sources": [
     [
-      "TechCrunch",
-      16
-    ],
-    [
-      "Financial Times",
+      "Techmeme",
       13
     ],
     [
-      "Forbes",
-      11
+      "The New Stack",
+      12
     ],
     [
-      "Business Insider",
+      "Mashable",
       11
     ],
     [
@@ -37,85 +34,89 @@
       11
     ],
     [
-      "The Information",
-      10
-    ],
-    [
-      "CNBC",
-      10
+      "Forbes",
+      9
     ],
     [
       "The Guardian",
-      9
+      8
     ],
     [
-      "Engadget",
-      9
+      "Financial Times",
+      7
     ],
     [
-      "Mashable",
-      9
+      "Business Insider",
+      7
     ],
     [
       "Gizmodo",
-      8
-    ],
-    [
-      "Scientific American",
-      8
-    ],
-    [
-      "The Hill",
-      8
-    ],
-    [
-      "The Verge",
       7
     ],
     [
-      "WIRED",
+      "The Hindu",
       7
-    ],
-    [
-      "Tom's Guide",
-      7
-    ],
-    [
-      "The New Stack",
-      7
-    ],
-    [
-      "ZDNet",
-      6
     ],
     [
       "Fast Company",
       6
     ],
     [
-      "PCMag",
+      "Tom's Guide",
       6
     ],
     [
-      "The New York Times",
+      "CNBC",
       6
     ],
     [
-      "South China Morning Post",
-      6
-    ],
-    [
-      "AWS Machine Learning Blog",
-      6
-    ],
-    [
-      "Quartz",
+      "ZDNet",
       5
     ],
     [
-      "The Hindu",
+      "The Hill",
       5
+    ],
+    [
+      "Channel NewsAsia",
+      5
+    ],
+    [
+      "TechCrunch",
+      4
+    ],
+    [
+      "The Verge",
+      4
+    ],
+    [
+      "Scientific American",
+      4
+    ],
+    [
+      "The Information",
+      4
+    ],
+    [
+      "CNET",
+      4
+    ],
+    [
+      "Hacker News",
+      4
+    ],
+    [
+      "Digital Trends",
+      4
+    ],
+    [
+      "OpenAI",
+      3
+    ],
+    [
+      "Lobsters",
+      3
     ]
   ],
-  "total_articles": 22791
+  "total_articles": 23052
 }

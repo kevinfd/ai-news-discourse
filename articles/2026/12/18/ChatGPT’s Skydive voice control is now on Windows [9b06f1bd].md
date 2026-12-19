@@ -1,0 +1,36 @@
+---
+id: "9b06f1bdb3664ada"
+title: "ChatGPT’s Skydive voice control is now on Windows"
+url: "https://theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+link: "https://theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+source: "The Verge"
+domain: "theverge.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-18T23:04:08Z"
+published_date: "2026-12-18"
+collected_at: "2026-12-19T13:03:05Z"
+authors: ["Jay Peters"]
+language: "en"
+summary: "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until…"
+tags: ["AI", "News", "OpenAI", "Tech"]
+orgs: ["OpenAI"]
+topics: ["products & launches"]
+content_source: "fulltext"
+word_count: 194
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# ChatGPT’s Skydive voice control is now on Windows
+
+The Verge · Jay Peters · 2026-12-18
+
+OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.
+ChatGPT’s Skydive voice control is now on Windows
+OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way.
+Skydive lets you use your voice to control what you’re doing on your computer, and OpenAI has touted its speed. My colleague Allison Johnson tested Skydive this week, saying it’s “quick and almost eerie how good it is.” If you want to try Skydive yourself, you’ll have to give it permission to be able to record audio and what’s on your screen, though OpenAI claims it doesn’t save images or audio of your screen.
