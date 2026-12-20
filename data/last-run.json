@@ -1,108 +1,40 @@
 {
-  "run_at": "2026-12-19T13:03:05Z",
-  "since": "2026-12-18T01:03:05Z",
+  "run_at": "2026-12-20T13:03:02Z",
+  "since": "2026-12-19T01:03:02Z",
   "stats": {
-    "candidates": 737,
-    "already_known": 89,
+    "candidates": 478,
+    "already_known": 71,
+    "not_ai": 273,
     "title_duplicate": 1,
-    "not_ai": 373,
-    "merged_duplicates": 13,
-    "new_unique": 261,
-    "written": 261,
-    "seconds": 425
+    "merged_duplicates": 2,
+    "new_unique": 131,
+    "written": 131,
+    "seconds": 336
   },
   "by_content_source": {
-    "fulltext": 140,
-    "summary": 117,
-    "post": 4
+    "summary": 69,
+    "fulltext": 60,
+    "post": 2
   },
   "top_sources": [
     [
       "Techmeme",
-      13
-    ],
-    [
-      "The New Stack",
       12
     ],
     [
-      "Mashable",
-      11
-    ],
-    [
-      "Bloomberg",
-      11
-    ],
-    [
-      "Forbes",
-      9
-    ],
-    [
       "The Guardian",
-      8
+      7
     ],
     [
       "Financial Times",
-      7
-    ],
-    [
-      "Business Insider",
-      7
-    ],
-    [
-      "Gizmodo",
-      7
-    ],
-    [
-      "The Hindu",
-      7
-    ],
-    [
-      "Fast Company",
-      6
-    ],
-    [
-      "Tom's Guide",
-      6
-    ],
-    [
-      "CNBC",
-      6
-    ],
-    [
-      "ZDNet",
       5
     ],
     [
-      "The Hill",
-      5
-    ],
-    [
-      "Channel NewsAsia",
-      5
-    ],
-    [
-      "TechCrunch",
+      "Bloomberg",
       4
     ],
     [
-      "The Verge",
-      4
-    ],
-    [
-      "Scientific American",
-      4
-    ],
-    [
-      "The Information",
-      4
-    ],
-    [
-      "CNET",
-      4
-    ],
-    [
-      "Hacker News",
+      "Twitter",
       4
     ],
     [
@@ -110,13 +42,81 @@
       4
     ],
     [
-      "OpenAI",
+      "MarkTechPost",
       3
     ],
     [
-      "Lobsters",
+      "The Verge",
       3
+    ],
+    [
+      "Scientific American",
+      3
+    ],
+    [
+      "Forbes",
+      3
+    ],
+    [
+      "Business Insider",
+      3
+    ],
+    [
+      "Axios",
+      3
+    ],
+    [
+      "Mashable",
+      3
+    ],
+    [
+      "Gizmodo",
+      3
+    ],
+    [
+      "GitHub",
+      3
+    ],
+    [
+      "TechCrunch",
+      2
+    ],
+    [
+      "WIRED",
+      2
+    ],
+    [
+      "Engadget",
+      2
+    ],
+    [
+      "Fast Company",
+      2
+    ],
+    [
+      "Channel NewsAsia",
+      2
+    ],
+    [
+      "The New Stack",
+      2
+    ],
+    [
+      "Tom's Guide",
+      2
+    ],
+    [
+      "Simon Willison",
+      2
+    ],
+    [
+      "BBC News",
+      2
+    ],
+    [
+      "Alignment Forum",
+      2
     ]
   ],
-  "total_articles": 23052
+  "total_articles": 23183
 }

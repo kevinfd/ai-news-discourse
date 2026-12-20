@@ -1,0 +1,33 @@
+---
+id: "1fb9c1c3e5936b28"
+title: "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'"
+url: "https://businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12"
+link: "https://businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12"
+source: "Business Insider"
+domain: "businessinsider.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-19T18:36:25Z"
+published_date: "2026-12-19"
+collected_at: "2026-12-20T13:03:02Z"
+authors: ["Truman Dickerson", "Truman Dickerson (tdickerson@businessinsider.com)"]
+language: "en"
+summary: "Anthropic just put more safeguards on Claude. Seth Wenig/AP Anthropic announced further safeguards for Claude on Friday. This time, the restrictions block users from training other models using Claude. The move infuriated proponents of open-weight models. Sam McCandlish said he knew the decision wouldn't be popular. On Friday, though, the Anthropic cofounder did it anyway. In a blog post, he…"
+tags: ["Tech", "AI", "anthropic", "claude", "claude-code", "dario-amodei", "ai-debate"]
+orgs: ["Anthropic", "China", "Hugging Face", "Tesla"]
+topics: ["models & research"]
+content_source: "summary"
+word_count: 463
+paywalled: true
+image: "https://i.insider.com/6b26ab3f55deaf2aeb0a8cf4?format=jpeg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'
+
+Business Insider · Truman Dickerson, Truman Dickerson (tdickerson@businessinsider.com) · 2026-12-19
+
+Anthropic just put more safeguards on Claude. Seth Wenig/AP Anthropic announced further safeguards for Claude on Friday. This time, the restrictions block users from training other models using Claude. The move infuriated proponents of open-weight models. Sam McCandlish said he knew the decision wouldn't be popular. On Friday, though, the Anthropic cofounder did it anyway. In a blog post, he announced new safeguards to prevent users from training their own large language models using Claude. And as usual, Anthropic cited the need to outrun China in the AI race and "the risks of accelerating AI development." For many in the tech world, however, the new safeguards represent the latest in a series of hubristic, monopolistic moves by Anthropic that critics say serve only to silo a generational technological discovery at the company's San Francisco headquarters. "I believe it's a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands," Clem Delangue, the CEO of Hugging Face, said in an X post. Nathan Lambert, cofounder of Trillium Labs, a prominent nonprofit AI lab that builds and supports open-weight models, likened Anthropic's effort to stop the spread of AI know-how to a scene from George Orwell's dystopian novel, "1984." "It is intolerable to us that an erroneous thought should exist anywhere in the world," Lambert quoted from the novel. Proponents of open-weight models — AIs whose code is visible to everyone — have long criticized what they describe as Anthropic's view that only CEO Dario Amodei can be trusted to deliver AI models that won't go rogue or design bioweapons. In a recent "60 Minutes" interview, Ross Douthat asked Amodei if he worried that the AI industry is committing "a kind of treason against the human race." In reply, Amodei said he worries that "others could do that." "We are absolutely committed not to do that," he added. To wit: McCandlish said on Friday that Anthropic's in-house research models won't be subjected to the same new safeguards. Only those released to the public will, because Anthropic can't control what the public does. Beyond any concerns over safety, Anthropic has good business reasons to erect these kinds of safeguards. The company has previously detailed how foreign actors, particularly in China, are able to rapidly train their own advanced models using Claude. Few in the United States would argue that giving China a leg-up in the AI race is a good thing. But many do argue that Anthropic sometimes goes too far in its safeguards. "In the past, the blast radius of these 'safeguards' has been way too large," Elon Musk said on X, "creating issues even for AI or other work that is not directly competitive with Anthropic." Read the original article on Business Insider
