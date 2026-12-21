@@ -1,0 +1,33 @@
+---
+id: "1bb65499eef7d35b"
+title: "Anthropic's critics say it's trying to keep the next AI breakthrough for itself"
+url: "https://axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+link: "https://axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+source: "Axios"
+domain: "axios.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-20T15:39:05Z"
+published_date: "2026-12-20"
+collected_at: "2026-12-21T13:04:54Z"
+authors: ["Ben Berkowitz"]
+language: "en"
+summary: "For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's behavior — tacitly criticizing Anthropic for restricting Claude's use for research. He joins an increasingly large and angry chorus. Why it matters: A Friday night post from an Anthropic co-founder has angered the AI Twitterati, who see the industry's dominant player trying to pull…"
+tags: ["top"]
+orgs: ["Anthropic", "Nvidia", "Hugging Face", "Tesla"]
+topics: ["models & research", "chips & infrastructure", "jobs & society", "agents & coding"]
+content_source: "summary"
+word_count: 627
+paywalled: false
+image: "https://images.axios.com/QDUVJ322vCyonHL8PNpSXMbZ5EU=/1366x768/smart/2020/11/10/174611-1605030371153.jpg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Anthropic's critics say it's trying to keep the next AI breakthrough for itself
+
+Axios · Ben Berkowitz · 2026-12-20
+
+For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's behavior — tacitly criticizing Anthropic for restricting Claude's use for research. He joins an increasingly large and angry chorus. Why it matters: A Friday night post from an Anthropic co-founder has angered the AI Twitterati, who see the industry's dominant player trying to pull up the stairs behind them and keep others from building. Tech heavyweights don't use the word "monopoly" lightly, but they've been quick to accuse the leading lab of using its dominance to squeeze out everyone else. Catch up quick: Anthropic co-founder Sam McCandlish announced Friday night that the company would block the external use of some future Claude models for research into pretraining large language models. McCandlish and Anthropic framed it as a necessary measure in an increasingly difficult security environment: "I don't take this decision lightly, and I know it won't be popular. Some legitimate research will be blocked, and sometimes unrelated work, too," he wrote. "We're working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act." Yes, but: The decision sparked public outrage — enough to bring Huang into the debate. What they're saying: "Trying to restrict research confuses us," Nvidia wrote on X Saturday night in a jab that had more than 1.3 million views in just eight hours. The post included a clip of Huang's March interview with podcaster Lex Fridman, talking about the development of AI and one of his long-running themes, the value of open-source models. "We also want AI to diffuse into every industry and every country, every researcher, every student — and if everything is proprietary, it's hard to do research and it's hard to innovate on top of, around, with. And so, open source is fundamentally necessary for many industries to join the AI revolution," Huang said. The top reply to Huang's post? Elon Musk saying "Good point." (Musk, who counts Anthropic as one of his largest customers at SpaceX, criticized the decision elsewhere, too.) Others in the industry were similarly enraged, taking to X over the day Saturday to speak out. "Sorry to be blunt Sam but I believe it's a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands. You're hurting legitimate research and businesses while bad guys are bypassing your safeguards easily. I hope you'll see that at some point," Hugging Face CEO Clement Delangue wrote . "You have built a multibillion-dollar company on the back of decades of openly published AI research, and now that you're at the frontier, you have the audacity to deliberately cripple your publicly available models to prevent others from making similar breakthroughs," widely followed tech writer and software engineer Mark Kretschmann wrote . Dan Shipper, the CEO of AI agent company Every, called the decision "morally bankrupt" and added "if you use the sum total of human knowledge to make a thing, you can't keep that thing only for yourself and call it moral." For the record: Anthropic did not respond Sunday morning to a request for comment on Nvidia's post or the industry blowback. What's next: It's not clear how far the backlash will go yet, but some are already taking action, with calls to "declaude" rising on social media. Developers launched a new version of the popular MIT software license on Saturday called "MIT + NO CLAUDE," which grants anyone permission to freely copy and use a given piece of software — except Anthropic. The bottom line: Anthropic says it's committed to safety. Some see it as committed to dominance instead.

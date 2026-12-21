@@ -1,122 +1,122 @@
 {
-  "run_at": "2026-12-20T13:03:02Z",
-  "since": "2026-12-19T01:03:02Z",
+  "run_at": "2026-12-21T13:04:54Z",
+  "since": "2026-12-20T01:04:54Z",
   "stats": {
-    "candidates": 478,
-    "already_known": 71,
-    "not_ai": 273,
-    "title_duplicate": 1,
-    "merged_duplicates": 2,
-    "new_unique": 131,
-    "written": 131,
-    "seconds": 336
+    "candidates": 580,
+    "already_known": 41,
+    "not_ai": 281,
+    "title_duplicate": 4,
+    "merged_duplicates": 11,
+    "new_unique": 243,
+    "written": 243,
+    "seconds": 360
   },
   "by_content_source": {
-    "summary": 69,
-    "fulltext": 60,
+    "summary": 125,
+    "fulltext": 116,
     "post": 2
   },
   "top_sources": [
+    [
+      "Business Insider",
+      15
+    ],
+    [
+      "Bloomberg",
+      14
+    ],
+    [
+      "Forbes",
+      14
+    ],
+    [
+      "Mashable",
+      13
+    ],
     [
       "Techmeme",
       12
     ],
     [
-      "The Guardian",
-      7
+      "Axios",
+      6
     ],
     [
-      "Financial Times",
-      5
+      "Quartz",
+      6
     ],
     [
-      "Bloomberg",
-      4
+      "South China Morning Post",
+      6
     ],
     [
       "Twitter",
-      4
-    ],
-    [
-      "Digital Trends",
-      4
-    ],
-    [
-      "MarkTechPost",
-      3
-    ],
-    [
-      "The Verge",
-      3
-    ],
-    [
-      "Scientific American",
-      3
-    ],
-    [
-      "Forbes",
-      3
-    ],
-    [
-      "Business Insider",
-      3
-    ],
-    [
-      "Axios",
-      3
-    ],
-    [
-      "Mashable",
-      3
-    ],
-    [
-      "Gizmodo",
-      3
-    ],
-    [
-      "GitHub",
-      3
+      6
     ],
     [
       "TechCrunch",
-      2
+      5
     ],
     [
-      "WIRED",
-      2
+      "CNBC",
+      5
     ],
     [
-      "Engadget",
-      2
+      "Scientific American",
+      5
     ],
     [
-      "Fast Company",
-      2
+      "The Guardian",
+      5
     ],
     [
       "Channel NewsAsia",
-      2
+      5
     ],
     [
-      "The New Stack",
-      2
+      "Nature",
+      5
+    ],
+    [
+      "WIRED",
+      4
+    ],
+    [
+      "Financial Times",
+      4
+    ],
+    [
+      "The Information",
+      4
+    ],
+    [
+      "Engadget",
+      4
     ],
     [
       "Tom's Guide",
-      2
+      4
     ],
     [
-      "Simon Willison",
-      2
+      "The Hindu",
+      4
     ],
     [
-      "BBC News",
-      2
+      "The New Stack",
+      3
     ],
     [
-      "Alignment Forum",
-      2
+      "The Hill",
+      3
+    ],
+    [
+      "PCMag",
+      3
+    ],
+    [
+      "ABC News",
+      3
     ]
   ],
-  "total_articles": 23183
+  "total_articles": 23426
 }

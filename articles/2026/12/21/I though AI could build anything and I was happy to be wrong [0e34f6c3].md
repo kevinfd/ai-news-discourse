@@ -1,0 +1,39 @@
+---
+id: "0e34f6c3c44710c9"
+title: "I though AI could build anything and I was happy to be wrong"
+url: "https://news.ycombinator.com/item?id=50984099"
+link: "https://news.ycombinator.com/item?id=50984099"
+source: "Hacker News"
+domain: "news.ycombinator.com"
+source_type: "community"
+collector: "hackernews"
+date: "2026-12-21T01:39:26Z"
+published_date: "2026-12-21"
+collected_at: "2026-12-21T13:04:54Z"
+authors: ["vivalareda"]
+language: "en"
+summary: "I work at an tech entreprise and we are about to start piloting a new product. The idea is pretty simple, knowledge is spread out around docs, slack, support tickets, etc. and we build a product to centralize all the information and keep your documentation up to date. While I can't really go into the in depth details of how it works, we have a entity system with a pretty deep retrieval…"
+tags: []
+orgs: []
+topics: ["models & research"]
+content_source: "post"
+word_count: 473
+paywalled: false
+image: null
+discussion_url: "https://news.ycombinator.com/item?id=50984099"
+score: 12
+comments: 10
+community: "Hacker News"
+---
+
+# I though AI could build anything and I was happy to be wrong
+
+Hacker News · vivalareda · 2026-12-21
+
+I work at an tech entreprise and we are about to start piloting a new product. The idea is pretty simple, knowledge is spread out around docs, slack, support tickets, etc. and we build a product to centralize all the information and keep your documentation up to date. While I can't really go into the in depth details of how it works, we have a entity system with a pretty deep retrieval algorithm. I was having a conversation with one of the team lead about weather or not it was something anyone could just prompt into existence we both thought the answer was not but when I came by home I decided to test it out. I told astra 6.3 to look at the project and be brutally honest on weather or not AI could recreate it and from it's analysis it pretty much came to the same conclusion as us that it probably wouldn't be able to but I still had doubt so I actually tested it out. I told astra to spin up a new thread, explain the problem and tell it how it would built it. What it created was very very similar to what we had I was kind of shocked while everything wasn't 100% the same it was very close. In the morning I talked about it to my CTO (he worked on the project a bit) and he pretty much told me what it did wasn't very in depth and while the architecture it build was good there was a lot of hard problems that it glanced over and didn't really explain, for example how do you link entities or decide what entities are similar enough to be grouped together, I said fuck it since we pretty much have unlimited token and decided to build it. I started Astra 6.3 on persistent mode telling it to swarm as much as it wanted I didn't care and it worked for like 20h and the product it build was absolute shit. It's no where near production grade stuff, I even asked my previous thread to analyze the project and here's exactly what it said: I think we're observing something fairly fundamental about AI-driven development.
+When asked to design a system, the model can describe sophisticated abstractions
+remarkably well. When asked to implement it, the model has to make hundreds of decisions about what
+constitutes a satisfactory solution. And without sufficiently strong acceptance
+criteria, it can simplify away the very problems that made the architecture
+interesting. In this case, it described automatic knowledge reconciliation and ended up building a
+system that requires largely pre-reconciled knowledge. That's a meaningful difference. So yeah just wanted to share this experience with people, AI really give the impression that it can do pretty much anything but there are still limitations and place for engineering!
