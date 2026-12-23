@@ -1,0 +1,40 @@
+---
+id: "a69e19d160c2a3d8"
+title: "Cognition brings its AI coding agent Devin to iPhone and iPad"
+url: "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
+link: "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
+source: "TechCrunch"
+domain: "techcrunch.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-22T16:41:50Z"
+published_date: "2026-12-22"
+collected_at: "2026-12-23T13:03:53Z"
+authors: ["Sarah Perez"]
+language: "en"
+summary: "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+tags: ["AI", "Apps", "Exclusive", "Devin", "cognition"]
+orgs: ["Google", "Apple"]
+topics: ["agents & coding", "products & launches", "business & funding"]
+content_source: "fulltext"
+word_count: 369
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Cognition brings its AI coding agent Devin to iPhone and iPad
+
+TechCrunch · Sarah Perez · 2026-12-22
+
+Cognition, the applied AI lab now valued at $78 billion, is bringing its AI coding assistant Devin to the iPhone and iPad. Now developers can start a coding session from their phone, get pinged when Devin needs their attention, then review and merge the pull request (PR) without having to ever get on their computer.
+The launch is another example of how AI coding agents are changing the nature of software development, with much of the coding itself being automated with human oversight. Cognition noted that one of Devin’s bots built the company’s Android app, which is currently in open testing on Google Play alongside the iOS release.
+The iOS counterpart had been in a waitlisted beta since September 28 but has now been given the green light to launch on the App Store.
+Though Apple earlier this year was taking a tougher stance on vibe-coding apps, that was primarily to ensure that these apps weren’t being used as a runtime platform, which is a violation of the App Store’s rules. Devin, meanwhile, runs in the cloud and continues working even when developers close the app. And when a coding session requires the developer’s input, Devin’s app sends a push notification to the iPhone or iPad.
+Devin’s Bots, which function as an always-on team, will also display anything that needs a decision under the “Needs” section in the app with the PR attached. Devin can analyze a PR, review its changes, and then merge the code when finished.
+Plus, the app supports live voice sessions, allowing developers to talk to the AI coding assistant while on the go, whether they’re walking, commuting to work, or in other situations where they’d prefer to go hands-free.
+The app itself is free to download, with in-app purchases for the Devin Pro and Max plans, at $25.99 per month and $259.99 per month, respectively — slightly higher than when purchased directly from Devin’s website, likely to account for App Store fees.
+Cognition is backed by investors including Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir, Andreessen Horowitz, and Accel. The company said earlier this month that its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion.
