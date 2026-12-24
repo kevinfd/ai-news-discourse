@@ -1,0 +1,42 @@
+---
+id: "c5d3ce6850688a2d"
+title: "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
+url: "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
+link: "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
+source: "Ars Technica"
+domain: "arstechnica.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-23T17:22:03Z"
+published_date: "2026-12-23"
+collected_at: "2026-12-24T13:03:37Z"
+authors: ["Ashley Belanger"]
+language: "en"
+summary: "After the US passed sweeping export controls to crack down on Chinese chip smuggling , China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported . \n If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US…"
+tags: ["AI", "Policy", "AI chips", "Donald Trump", "export curbs", "rare earths", "us-china trade war"]
+orgs: ["China", "US government"]
+topics: ["chips & infrastructure", "policy & regulation"]
+content_source: "fulltext"
+word_count: 389
+paywalled: false
+image: "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”
+
+Ars Technica · Ashley Belanger · 2026-12-23
+
+After the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported.
+If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls.
+Two people familiar with the matter told Reuters that Beijing has raised the prospect of tightening rare earth export restrictions if the strict US export controls are implemented without any changes. Some analysts in a separate report told Reuters that the extent of the retaliation could depend on how strictly the US enforces the laws or if any meaningful exemptions are granted.
+So far, Donald Trump has not indicated plans to sign the bill into law. Instead, he has warned that enacting the curbs risks starting a “large-scale trade war” and “worse,” the Wall Street Journal reported.
+But even if Trump vetoes the bill, support in Congress is unanimous, so lawmakers would likely override him. Left as is, the export curbs could deepen a chip crunch in 2027, impacting consumers and companies globally, analysts forecasted, and further delaying shipments of popular consumer products.
+Chip equipment makers may be screwed
+China dominates the rare earths market, accounting for 91 percent of global refined output of rare earths used in magnets in 2024, Reuters reported. These materials make it possible to fabricate more reliable chips that are in particularly high demand due to the AI boom.
+Currently, China requires licenses for seven of 17 rare earth elements and certain related products that are critical to chip production.
+As 2026 winds down, some US firms dependent on rare earths are anxiously waiting to renew their annual licenses, which lapsed in November, a US official and two other people familiar with the matter told Reuters.
+China may have held off on renewals until the 2026 Congress session ended. An analyst told CNBC that China could even tie license extension deadlines to US export-curb timelines, increasing pressure on lawmakers and the Trump administration. The move could further complicate matters for US businesses and China, as well as US allies who have expressed regret over a controversial part of the export curbs known as the Match Act.

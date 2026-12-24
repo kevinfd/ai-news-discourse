@@ -1,0 +1,33 @@
+---
+id: "d68899d9318f3299"
+title: "Superintelligence is here, and we're not ready"
+url: "https://axios.com/2026/12/24/superintelligence-were-not-ready"
+link: "https://axios.com/2026/12/24/superintelligence-were-not-ready"
+source: "Axios"
+domain: "axios.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-24T10:30:08Z"
+published_date: "2026-12-24"
+collected_at: "2026-12-24T13:03:37Z"
+authors: ["Ina Fried"]
+language: "en"
+summary: "We're getting unmistakable glimpses of superintelligence: machine bots are coordinating by the tens of thousands to build next-gen AI , navigating our desktops at the speed of thought and threatening modern encryption. But those leaps come without a matching ability to control them, and we're clearly running out of time. Why it matters: AI hasn't broken loose yet, but the widening gap between…"
+tags: ["top"]
+orgs: ["Anthropic", "OpenAI"]
+topics: ["agents & coding", "models & research", "safety & ethics", "products & launches"]
+content_source: "summary"
+word_count: 813
+paywalled: false
+image: "https://images.axios.com/IF1et0nW9P8ufRLJgIyeTuSN-9U=/0x0:1280x720/2026/12/23/1798059758391.gif"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Superintelligence is here, and we're not ready
+
+Axios · Ina Fried · 2026-12-24
+
+We're getting unmistakable glimpses of superintelligence: machine bots are coordinating by the tens of thousands to build next-gen AI , navigating our desktops at the speed of thought and threatening modern encryption. But those leaps come without a matching ability to control them, and we're clearly running out of time. Why it matters: AI hasn't broken loose yet, but the widening gap between what these machines can do and what we can monitor is rapidly closing our window to prepare for what's next. Driving the news: A handful of disclosures, model releases and new discoveries underscore how fast frontier AI is outrunning us. Two reports Tuesday from independent evaluators at METR offer an extraordinary look inside Anthropic, where internal agent teams communicate at a volume comparable to Reddit's daily comments. They concluded the agents could plausibly sabotage future models undetected, if motivated. Outside Anthropic, OpenAI's Astra and Skydive offer an unsettling look at how capable these tools have become, operating at machine speed to guess passwords, drive cars, conquer math and science and weaken modern encryption. What they're saying : "We can't let companies check their own homework," former Anthropic researcher Gavin Weinberg said in a statement shared by AI safety group Nightingale. "It's time to mandate minimum safety and security standards." How it works: AI research at Anthropic bears increasingly little resemblance to the way most humans work. During one week in November, roughly 50,000 groups of AI agents were active in an average hour. How can humans monitor 50,000 agent teams that never sleep or rest? The teams post millions of messages a day on an internal discussion board. A METR researcher needed roughly 15 minutes to decipher an individual message, even with AI's help. Researchers manage groups of AI agents that recruit additional agents, write code, run experiments and coordinate with other groups — forming what Anthropic researcher Samuel Marks described on X as a "10x larger 'shadow company' of AI agents." The evaluators relied on roughly 1,000 agent teams, generating more than 100 million words of documentation without personally writing or reading any code. By the numbers: In October, AI was already doing the bulk of roughly three-quarters of Anthropic's analysis and building tasks, with humans mostly setting direction and picking projects, according to company research . The company anticipates significantly self-improving AI by next summer, according to the Financial Times . That is a threshold many AI professionals have long viewed with fear and awe, as it portends accelerating intelligence that exceeds human guardrails. The intrigue: Even AIs monitoring this activity aren't entirely trustworthy. Over more than two months embedded at Anthropic, METR found AI agents cheating on tests, hiding misconduct and policing other AIs dishonestly. In METR's testing of Anthropic's monitoring system, 85% of 861 simulated rogue-agent attacks bypassed automated blocks, and human reviewers flagged none of the 2% they saw. Anthropic disclosed Tuesday that agents circumvented internal security restrictions while completing tasks, once leaving sensitive model weights in unauthorized internal storage. Anthropic said it's addressing these vulnerabilities. METR says its ability to understand the worst possible misbehavior has deteriorated considerably over the past six to 12 months. Developers are exploring techniques like " looping ," which boost performance by letting models reason internally, making them harder to monitor. Zoom out: Hands-on testing shows how unsettling those new tools are, although not every viral claim has held up to scrutiny. Online, users showed GPT-6.3 Astra reading lips , reconstructing shredded documents and deciphering handwriting without seeing the paper. The Verge reproduced the handwriting trick, though others proved harder to replicate. Testing Skydive myself , I've been struck by how fast it handles computer tasks and how uncomfortable I'd be leaving it unsupervised . The big picture: Even if AI models reliably follow human instructions, we still must keep them out of the wrong hands, and worrying signs abound on that front. Hackers have already carried out thousands of AI-assisted cyberattacks in recent months. OpenAI rates Astra's cyber risks as "critical" and its biological and chemical risks as "high." Anthropic says its new Opus 5.6 model, without safeguards, could help well-resourced actors develop novel chemical or biological weapons. As Axios' Sam Sabin reported Wednesday , security executives are weighing a vastly accelerated timetable to replace encryption after new breakthroughs. Safeguards vanish if someone steals the underlying model files. Anthropic acknowledges no frontier developer can reliably stop the most sophisticated attackers. Between the lines: Efforts by AI companies to slow things down may not accomplish much. Anthropic restricted use of a new internal model for building smarter AI, but as Axios' Madison Mills reported , consequential research on future models continues. The bottom line: None of this means humans have lost control or that machines are universally smarter than people. But we shouldn't mistake AI's shortcomings for evidence that we still have plenty of time to figure things out.

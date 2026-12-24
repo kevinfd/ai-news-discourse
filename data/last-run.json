@@ -1,122 +1,122 @@
 {
-  "run_at": "2026-12-23T13:03:53Z",
-  "since": "2026-12-22T01:03:53Z",
+  "run_at": "2026-12-24T13:03:37Z",
+  "since": "2026-12-23T01:03:37Z",
   "stats": {
-    "candidates": 780,
-    "already_known": 97,
-    "not_ai": 363,
+    "candidates": 697,
+    "already_known": 100,
+    "not_ai": 346,
     "title_duplicate": 4,
-    "merged_duplicates": 10,
-    "new_unique": 306,
-    "written": 306,
-    "seconds": 370
+    "merged_duplicates": 3,
+    "new_unique": 244,
+    "written": 244,
+    "seconds": 429
   },
   "by_content_source": {
-    "summary": 143,
-    "fulltext": 151,
-    "post": 12
+    "summary": 117,
+    "fulltext": 122,
+    "post": 5
   },
   "top_sources": [
     [
-      "Scientific American",
-      14
-    ],
-    [
-      "Hacker News",
+      "Techmeme",
       12
     ],
     [
-      "Bloomberg",
-      11
-    ],
-    [
-      "The Guardian",
-      10
-    ],
-    [
-      "Techmeme",
-      10
-    ],
-    [
-      "The Information",
-      9
-    ],
-    [
       "Business Insider",
-      9
+      12
     ],
     [
       "Mashable",
       9
     ],
     [
-      "Gizmodo",
-      9
-    ],
-    [
-      "Financial Times",
+      "The Guardian",
       8
     ],
     [
-      "CNBC",
-      8
-    ],
-    [
-      "Nature",
-      8
-    ],
-    [
-      "AWS Machine Learning Blog",
+      "Scientific American",
       7
     ],
     [
-      "The New York Times",
+      "Tom's Guide",
+      7
+    ],
+    [
+      "Bloomberg",
+      7
+    ],
+    [
+      "CNBC",
+      7
+    ],
+    [
+      "Financial Times",
       6
     ],
     [
-      "TechCrunch",
+      "The Information",
+      6
+    ],
+    [
+      "Gizmodo",
       6
     ],
     [
       "The Verge",
-      6
+      5
     ],
     [
       "Forbes",
-      6
+      5
     ],
     [
-      "Tom's Guide",
-      6
+      "Channel NewsAsia",
+      5
     ],
     [
       "The New Stack",
-      6
-    ],
-    [
-      "South China Morning Post",
-      6
-    ],
-    [
-      "CNET",
       5
     ],
     [
-      "Axios",
+      "Hacker News",
       5
+    ],
+    [
+      "Digital Trends",
+      5
+    ],
+    [
+      "The Atlantic",
+      4
+    ],
+    [
+      "TechCrunch",
+      4
+    ],
+    [
+      "The Hindu",
+      4
+    ],
+    [
+      "AWS Machine Learning Blog",
+      4
     ],
     [
       "Twitter",
-      5
-    ],
-    [
-      "Crypto Briefing",
-      5
-    ],
-    [
-      "ZDNet",
       4
+    ],
+    [
+      "Ars Technica",
+      3
+    ],
+    [
+      "MIT Technology Review",
+      3
+    ],
+    [
+      "CNET",
+      3
     ]
   ],
-  "total_articles": 24095
+  "total_articles": 24339
 }
