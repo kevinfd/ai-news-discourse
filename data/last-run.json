@@ -1,122 +1,122 @@
 {
-  "run_at": "2026-12-24T13:03:37Z",
-  "since": "2026-12-23T01:03:37Z",
+  "run_at": "2026-12-25T13:03:27Z",
+  "since": "2026-12-24T01:03:27Z",
   "stats": {
-    "candidates": 697,
-    "already_known": 100,
-    "not_ai": 346,
-    "title_duplicate": 4,
-    "merged_duplicates": 3,
-    "new_unique": 244,
-    "written": 244,
-    "seconds": 429
+    "candidates": 479,
+    "already_known": 56,
+    "not_ai": 271,
+    "title_duplicate": 3,
+    "merged_duplicates": 8,
+    "new_unique": 141,
+    "written": 141,
+    "seconds": 339
   },
   "by_content_source": {
-    "summary": 117,
-    "fulltext": 122,
-    "post": 5
+    "summary": 83,
+    "fulltext": 56,
+    "post": 2
   },
   "top_sources": [
     [
-      "Techmeme",
-      12
-    ],
-    [
       "Business Insider",
-      12
+      13
     ],
     [
-      "Mashable",
-      9
+      "Techmeme",
+      10
     ],
     [
       "The Guardian",
-      8
-    ],
-    [
-      "Scientific American",
       7
-    ],
-    [
-      "Tom's Guide",
-      7
-    ],
-    [
-      "Bloomberg",
-      7
-    ],
-    [
-      "CNBC",
-      7
-    ],
-    [
-      "Financial Times",
-      6
     ],
     [
       "The Information",
       6
     ],
     [
-      "Gizmodo",
+      "Forbes",
       6
     ],
     [
-      "The Verge",
+      "Financial Times",
       5
     ],
     [
-      "Forbes",
+      "South China Morning Post",
       5
     ],
     [
-      "Channel NewsAsia",
-      5
+      "Mashable",
+      4
     ],
     [
-      "The New Stack",
-      5
+      "Bloomberg",
+      4
     ],
     [
-      "Hacker News",
-      5
-    ],
-    [
-      "Digital Trends",
-      5
-    ],
-    [
-      "The Atlantic",
+      "CNBC",
       4
     ],
     [
       "TechCrunch",
-      4
-    ],
-    [
-      "The Hindu",
-      4
-    ],
-    [
-      "AWS Machine Learning Blog",
-      4
-    ],
-    [
-      "Twitter",
-      4
-    ],
-    [
-      "Ars Technica",
       3
     ],
     [
-      "MIT Technology Review",
+      "The Verge",
       3
     ],
     [
-      "CNET",
+      "Scientific American",
       3
+    ],
+    [
+      "Fast Company",
+      3
+    ],
+    [
+      "Gizmodo",
+      3
+    ],
+    [
+      "The New York Times",
+      3
+    ],
+    [
+      "Tom's Guide",
+      3
+    ],
+    [
+      "Crypto Briefing",
+      3
+    ],
+    [
+      "The Hill",
+      2
+    ],
+    [
+      "Towards Data Science",
+      2
+    ],
+    [
+      "NPR",
+      2
+    ],
+    [
+      "Hacker News",
+      2
+    ],
+    [
+      "Al Jazeera",
+      2
+    ],
+    [
+      "Inc.com",
+      2
+    ],
+    [
+      "The Next Web",
+      2
     ]
   ],
-  "total_articles": 24339
+  "total_articles": 24480
 }
