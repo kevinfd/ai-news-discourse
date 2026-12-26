@@ -1,88 +1,64 @@
 {
-  "run_at": "2026-12-25T13:03:27Z",
-  "since": "2026-12-24T01:03:27Z",
+  "run_at": "2026-12-26T13:03:04Z",
+  "since": "2026-12-25T01:03:04Z",
   "stats": {
-    "candidates": 479,
-    "already_known": 56,
-    "not_ai": 271,
-    "title_duplicate": 3,
-    "merged_duplicates": 8,
-    "new_unique": 141,
-    "written": 141,
-    "seconds": 339
+    "candidates": 380,
+    "already_known": 41,
+    "not_ai": 217,
+    "title_duplicate": 2,
+    "merged_duplicates": 3,
+    "new_unique": 117,
+    "written": 117,
+    "seconds": 367
   },
   "by_content_source": {
-    "summary": 83,
-    "fulltext": 56,
-    "post": 2
+    "summary": 58,
+    "fulltext": 52,
+    "post": 7
   },
   "top_sources": [
     [
       "Business Insider",
-      13
-    ],
-    [
-      "Techmeme",
-      10
+      9
     ],
     [
       "The Guardian",
+      8
+    ],
+    [
+      "Hacker News",
+      8
+    ],
+    [
+      "Techmeme",
       7
     ],
     [
-      "The Information",
-      6
-    ],
-    [
       "Forbes",
-      6
-    ],
-    [
-      "Financial Times",
-      5
-    ],
-    [
-      "South China Morning Post",
       5
     ],
     [
       "Mashable",
-      4
+      5
     ],
     [
-      "Bloomberg",
-      4
-    ],
-    [
-      "CNBC",
-      4
-    ],
-    [
-      "TechCrunch",
-      3
-    ],
-    [
-      "The Verge",
-      3
-    ],
-    [
-      "Scientific American",
-      3
-    ],
-    [
-      "Fast Company",
-      3
+      "GitHub",
+      5
     ],
     [
       "Gizmodo",
-      3
-    ],
-    [
-      "The New York Times",
-      3
+      4
     ],
     [
       "Tom's Guide",
+      4
+    ],
+    [
+      "Axios",
+      3
+    ],
+    [
+      "Fox News",
       3
     ],
     [
@@ -90,33 +66,57 @@
       3
     ],
     [
+      "Lobsters",
+      2
+    ],
+    [
+      "Scientific American",
+      2
+    ],
+    [
+      "WIRED",
+      2
+    ],
+    [
+      "404 Media",
+      2
+    ],
+    [
       "The Hill",
       2
     ],
     [
-      "Towards Data Science",
+      "Euronews",
       2
     ],
     [
-      "NPR",
+      "The New Stack",
       2
     ],
     [
-      "Hacker News",
+      "South China Morning Post",
       2
     ],
     [
-      "Al Jazeera",
+      "Simon Willison",
       2
     ],
     [
-      "Inc.com",
-      2
+      "MarkTechPost",
+      1
     ],
     [
-      "The Next Web",
-      2
+      "TechCrunch",
+      1
+    ],
+    [
+      "Financial Times",
+      1
+    ],
+    [
+      "Fast Company",
+      1
     ]
   ],
-  "total_articles": 24480
+  "total_articles": 24597
 }
