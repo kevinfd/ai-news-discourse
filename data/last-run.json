@@ -1,32 +1,27 @@
 {
-  "run_at": "2026-12-26T13:03:04Z",
-  "since": "2026-12-25T01:03:04Z",
+  "run_at": "2026-12-27T13:03:01Z",
+  "since": "2026-12-26T01:03:01Z",
   "stats": {
-    "candidates": 380,
-    "already_known": 41,
-    "not_ai": 217,
-    "title_duplicate": 2,
-    "merged_duplicates": 3,
-    "new_unique": 117,
-    "written": 117,
-    "seconds": 367
+    "candidates": 382,
+    "already_known": 48,
+    "not_ai": 231,
+    "title_duplicate": 1,
+    "new_unique": 102,
+    "written": 102,
+    "seconds": 368
   },
   "by_content_source": {
-    "summary": 58,
-    "fulltext": 52,
-    "post": 7
+    "summary": 39,
+    "fulltext": 54,
+    "post": 9
   },
   "top_sources": [
     [
-      "Business Insider",
+      "Hacker News",
       9
     ],
     [
-      "The Guardian",
-      8
-    ],
-    [
-      "Hacker News",
+      "Business Insider",
       8
     ],
     [
@@ -34,39 +29,31 @@
       7
     ],
     [
-      "Forbes",
-      5
+      "Mashable",
+      6
     ],
     [
-      "Mashable",
-      5
+      "Tom's Guide",
+      6
     ],
     [
       "GitHub",
       5
     ],
     [
-      "Gizmodo",
-      4
-    ],
-    [
-      "Tom's Guide",
-      4
-    ],
-    [
-      "Axios",
+      "MarkTechPost",
       3
     ],
     [
-      "Fox News",
+      "Financial Times",
       3
     ],
     [
-      "Crypto Briefing",
-      3
+      "TechCrunch",
+      2
     ],
     [
-      "Lobsters",
+      "Forbes",
       2
     ],
     [
@@ -74,23 +61,27 @@
       2
     ],
     [
+      "Engadget",
+      2
+    ],
+    [
       "WIRED",
       2
     ],
     [
-      "404 Media",
+      "Los Angeles Times",
       2
     ],
     [
-      "The Hill",
+      "Channel NewsAsia",
       2
     ],
     [
-      "Euronews",
+      "PCMag",
       2
     ],
     [
-      "The New Stack",
+      "Bloomberg",
       2
     ],
     [
@@ -98,25 +89,33 @@
       2
     ],
     [
-      "Simon Willison",
+      "YouTube",
       2
     ],
     [
-      "MarkTechPost",
+      "The Motley Fool",
+      2
+    ],
+    [
+      "The Information",
       1
     ],
     [
-      "TechCrunch",
+      "IEEE Spectrum",
       1
     ],
     [
-      "Financial Times",
+      "The Guardian",
       1
     ],
     [
       "Fast Company",
       1
+    ],
+    [
+      "Euronews",
+      1
     ]
   ],
-  "total_articles": 24597
+  "total_articles": 24699
 }
