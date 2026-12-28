@@ -1,35 +1,51 @@
 {
-  "run_at": "2026-12-27T13:03:01Z",
-  "since": "2026-12-26T01:03:01Z",
+  "run_at": "2026-12-28T13:04:42Z",
+  "since": "2026-12-27T01:04:42Z",
   "stats": {
-    "candidates": 382,
-    "already_known": 48,
-    "not_ai": 231,
-    "title_duplicate": 1,
-    "new_unique": 102,
-    "written": 102,
-    "seconds": 368
+    "candidates": 510,
+    "already_known": 37,
+    "not_ai": 262,
+    "merged_duplicates": 8,
+    "new_unique": 203,
+    "written": 203,
+    "seconds": 403
   },
   "by_content_source": {
-    "summary": 39,
-    "fulltext": 54,
-    "post": 9
+    "fulltext": 96,
+    "summary": 100,
+    "post": 7
   },
   "top_sources": [
     [
-      "Hacker News",
-      9
+      "Techmeme",
+      13
+    ],
+    [
+      "Forbes",
+      11
     ],
     [
       "Business Insider",
-      8
-    ],
-    [
-      "Techmeme",
-      7
+      11
     ],
     [
       "Mashable",
+      9
+    ],
+    [
+      "The Guardian",
+      7
+    ],
+    [
+      "Quartz",
+      7
+    ],
+    [
+      "Hacker News",
+      7
+    ],
+    [
+      "Scientific American",
       6
     ],
     [
@@ -37,85 +53,69 @@
       6
     ],
     [
-      "GitHub",
+      "Bloomberg",
+      6
+    ],
+    [
+      "The Hindu",
+      6
+    ],
+    [
+      "Crypto Briefing",
       5
     ],
     [
-      "MarkTechPost",
-      3
+      "Financial Times",
+      4
     ],
     [
-      "Financial Times",
-      3
+      "Channel NewsAsia",
+      4
+    ],
+    [
+      "South China Morning Post",
+      4
+    ],
+    [
+      "Twitter",
+      4
+    ],
+    [
+      "Analytics Insight",
+      4
     ],
     [
       "TechCrunch",
-      2
+      3
     ],
     [
-      "Forbes",
-      2
+      "The Verge",
+      3
     ],
     [
-      "Scientific American",
-      2
+      "The Information",
+      3
     ],
     [
-      "Engadget",
+      "Axios",
+      3
+    ],
+    [
+      "Gizmodo",
+      3
+    ],
+    [
+      "The New York Times",
+      3
+    ],
+    [
+      "MarkTechPost",
       2
     ],
     [
       "WIRED",
       2
-    ],
-    [
-      "Los Angeles Times",
-      2
-    ],
-    [
-      "Channel NewsAsia",
-      2
-    ],
-    [
-      "PCMag",
-      2
-    ],
-    [
-      "Bloomberg",
-      2
-    ],
-    [
-      "South China Morning Post",
-      2
-    ],
-    [
-      "YouTube",
-      2
-    ],
-    [
-      "The Motley Fool",
-      2
-    ],
-    [
-      "The Information",
-      1
-    ],
-    [
-      "IEEE Spectrum",
-      1
-    ],
-    [
-      "The Guardian",
-      1
-    ],
-    [
-      "Fast Company",
-      1
-    ],
-    [
-      "Euronews",
-      1
     ]
   ],
-  "total_articles": 24699
+  "total_articles": 24902
 }

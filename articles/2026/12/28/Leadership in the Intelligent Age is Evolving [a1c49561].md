@@ -1,0 +1,46 @@
+---
+id: "a1c49561fb29d70b"
+title: "Leadership in the Intelligent Age is Evolving"
+url: "https://time.com/article/2026/12/28/leadership-in-the-intelligent-age-is-evolving"
+link: "https://time.com/article/2026/12/28/leadership-in-the-intelligent-age-is-evolving"
+source: "TIME"
+domain: "time.com"
+source_type: "mainstream_news"
+collector: "rss"
+date: "2026-12-28T12:00:06Z"
+published_date: "2026-12-28"
+collected_at: "2026-12-28T13:04:42Z"
+authors: ["Klaus Schwab"]
+language: "en"
+summary: "—Curly_photo—Getty Images Across industries, we need a different kind of leadership, one that draws more strongly on the qualities that make us human. As we face accelerating change, increasingly intelligent machines, greater interdependence, and unexpected disruptions, the way we lead needs to evolve . This applies not only to individuals and institutions but also to the global community.…"
+tags: ["Ideas"]
+orgs: []
+topics: []
+content_source: "fulltext"
+word_count: 953
+paywalled: false
+image: "https://static.time.com/v3/assets/bltea6093859af6183b/blt5a0bc0812561d71b/6b31a89986f35f2d56c4a651/Leadership-evolving.jpg?branch=production"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Leadership in the Intelligent Age is Evolving
+
+TIME · Klaus Schwab · 2026-12-28
+
+Across industries, we need a different kind of leadership, one that draws more strongly on the qualities that make us human. As we face accelerating change, increasingly intelligent machines, greater interdependence, and unexpected disruptions, the way we lead needs to evolve. This applies not only to individuals and institutions but also to the global community. Leadership can no longer rely mainly on authority, expertise, or control. It needs to be more human-centered, open to different perspectives, and more adaptable.
+Leadership is not so much about predicting what comes next as about being able to respond effectively to what is happening around us. This has become particularly important in what I call the “Intelligent Age.” It is an era shaped by artificial intelligence and by the convergence of technological, economic, geopolitical, and societal shifts. These changes no longer happen one after another. They are continuous, interconnected, and increasingly difficult to separate.
+The traditional approach to leadership—analyzing a situation, developing a strategy, and then putting it into practice—was designed for a more stable world. Today, that is no longer enough. Leaders must be prepared to keep learning, to reconsider their assumptions, and to adjust their course as circumstances change.
+Today, I would argue that effective leadership rests on five human dimensions: the soul, brain, heart, muscles, and nerves. Each represents a quality that leaders will increasingly need.
+The soul provides the compass. In a world where so much is changing, it is difficult to rely on a fixed plan. What matters more is having a clear sense of purpose. For me, that purpose must remain rooted in social responsibility, human progress, and the common good. Plans may need to change, sometimes quite substantially, but a sense of purpose gives leaders a direction to follow. It also helps them recognize what can be adapted and what should not be compromised. Organizations must be willing to learn, unlearn, and change, while remaining true to their identity and their responsibilities to society.
+The brain represents the ability to think beyond one’s own area of expertise. Specialized knowledge will remain important, but leaders increasingly need to understand how different developments influence one another. Artificial intelligence, for example, is not simply a technological issue. It also has economic, geopolitical, educational, and social implications. No leader can be an expert in all these fields. What matters is bringing together different kinds of knowledge, combining human intelligence with artificial intelligence, and understanding the wider consequences of decisions. This is what systems thinking, and real leadership, is about.
+The heart stands for empathy. I would argue that it is becoming one of the most important qualities of leadership, particularly as technology becomes more powerful. Artificial intelligence can process enormous amounts of information, identify patterns, and suggest decisions. But it does not experience the consequences of those decisions; people do. We should not forget that technological progress, for all the opportunities it creates, can also bring uncertainty, insecurity, and fear.
+This is why empathy should not be dismissed as a soft quality. It is an essential part of good leadership. Leaders need to ask not only what technology makes possible but also what is right; not just whether a transformation creates value but who benefits from it. And they must consider whether people are able to move forward with the changes taking place around them. The more powerful technology becomes, the more important it is to keep human dignity, social cohesion, and responsibility at the heart of leadership.
+The muscles represent the ability to act and keep going. We often associate leadership with major decisions or dramatic transformations. However, in my experience, lasting change rarely happens through one big decision. It is built through many small decisions, experiments, adjustments, and improvements along the way. This is especially true in the Intelligent Age, when assumptions can become outdated very quickly. Leaders need to be ready to act, learn from experience, and make changes when necessary. It’s not that leaders should be less ambitious, but they need to understand that even the most ambitious plans require continuous effort and adjustment.
+Finally, the nerves represent resilience. Leaders have always had to deal with crises, but the challenges we face today increasingly overlap. Geopolitical tensions, technological disruption, cyber risks, economic uncertainty, climate pressures, and social polarization can all reinforce one another. My prediction: we are moving away from a world in which disruption happens from time to time towards one in which uncertainty is a constant feature. Resilience, therefore, is about more than getting through a crisis and returning to normal. It is about remaining effective and constructive, and continuing to learn even when circumstances are difficult.
+I would also distinguish between strength and insensitivity. Good nerves require strength without insensitivity. They require the calm to avoid overreacting and the sensitivity to recognize early warning signs before problems become more serious.
+The Intelligent Age will give leaders access to more knowledge and computing power than any generation before us. These are powerful resources, and we should make the most of them. But they cannot decide what our purpose should be, show empathy on our behalf, take moral responsibility, or determine what kind of future we want to create. These responsibilities remain ours.
+Leaders who will do well in this new era are those who have it all: a soul that gives them a sense of purpose, a brain that helps them see the bigger picture, a heart that allows them to understand others, the muscles to turn intentions into sustained action, and the nerves to remain resilient in a world of constant change.
+This is perhaps the most important paradox decision-makers face today: the more intelligent our technologies become, the more human our leadership will need to be.
