@@ -1,79 +1,76 @@
 {
-  "run_at": "2026-12-28T13:04:42Z",
-  "since": "2026-12-27T01:04:42Z",
+  "run_at": "2026-12-29T13:03:43Z",
+  "since": "2026-12-28T01:03:43Z",
   "stats": {
-    "candidates": 510,
-    "already_known": 37,
-    "not_ai": 262,
-    "merged_duplicates": 8,
-    "new_unique": 203,
-    "written": 203,
-    "seconds": 403
+    "candidates": 620,
+    "already_known": 70,
+    "not_ai": 334,
+    "title_duplicate": 1,
+    "merged_duplicates": 5,
+    "new_unique": 210,
+    "written": 210,
+    "seconds": 391
   },
   "by_content_source": {
-    "fulltext": 96,
-    "summary": 100,
-    "post": 7
+    "fulltext": 99,
+    "summary": 105,
+    "post": 6
   },
   "top_sources": [
-    [
-      "Techmeme",
-      13
-    ],
     [
       "Forbes",
       11
     ],
     [
-      "Business Insider",
-      11
+      "Techmeme",
+      10
     ],
     [
       "Mashable",
+      10
+    ],
+    [
+      "Bloomberg",
+      10
+    ],
+    [
+      "Business Insider",
       9
     ],
     [
       "The Guardian",
-      7
+      8
     ],
     [
-      "Quartz",
-      7
-    ],
-    [
-      "Hacker News",
-      7
-    ],
-    [
-      "Scientific American",
+      "The Information",
       6
-    ],
-    [
-      "Tom's Guide",
-      6
-    ],
-    [
-      "Bloomberg",
-      6
-    ],
-    [
-      "The Hindu",
-      6
-    ],
-    [
-      "Crypto Briefing",
-      5
-    ],
-    [
-      "Financial Times",
-      4
-    ],
-    [
-      "Channel NewsAsia",
-      4
     ],
     [
       "South China Morning Post",
+      6
+    ],
+    [
+      "Hacker News",
+      6
+    ],
+    [
+      "The Verge",
+      5
+    ],
+    [
+      "Fast Company",
+      5
+    ],
+    [
+      "Channel NewsAsia",
+      5
+    ],
+    [
+      "Gizmodo",
+      5
+    ],
+    [
+      "The New Stack",
       4
     ],
     [
@@ -81,7 +78,7 @@
       4
     ],
     [
-      "Analytics Insight",
+      "GitHub",
       4
     ],
     [
@@ -89,11 +86,7 @@
       3
     ],
     [
-      "The Verge",
-      3
-    ],
-    [
-      "The Information",
+      "MarkTechPost",
       3
     ],
     [
@@ -101,21 +94,29 @@
       3
     ],
     [
-      "Gizmodo",
+      "AWS Machine Learning Blog",
       3
     ],
     [
-      "The New York Times",
+      "Notebookcheck",
       3
     ],
     [
-      "MarkTechPost",
+      "Scientific American",
       2
     ],
     [
       "WIRED",
       2
+    ],
+    [
+      "CNET",
+      2
+    ],
+    [
+      "Quartz",
+      2
     ]
   ],
-  "total_articles": 24902
+  "total_articles": 25112
 }
