@@ -1,0 +1,33 @@
+---
+id: "4284a76a871d6c48"
+title: "Anthropic’s New Data Policy for Opus Model Sparks Backlash"
+url: "https://theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash"
+link: "https://theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash"
+source: "The Information"
+domain: "theinformation.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-29T22:48:47Z"
+published_date: "2026-12-29"
+collected_at: "2026-12-30T13:03:40Z"
+authors: ["Laura Bratton"]
+language: "en"
+summary: "Anthropic is already under fire from some users over limits it introduced with its newest AI model. Now another aspect of the company's approach with Claude Opus 5.6 is triggering discontent: how the company handles user data. Previously, Anthropic gave a broad set of business customers using its Opus family of Claude models a “zero data retention” guarantee, meaning the model provider wouldn’t…"
+tags: []
+orgs: ["Anthropic", "OpenAI", "Microsoft", "Nvidia", "CoreWeave"]
+topics: ["models & research", "policy & regulation", "agents & coding", "safety & ethics"]
+content_source: "summary"
+word_count: 846
+paywalled: true
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Anthropic’s New Data Policy for Opus Model Sparks Backlash
+
+The Information · Laura Bratton · 2026-12-29
+
+Anthropic is already under fire from some users over limits it introduced with its newest AI model. Now another aspect of the company's approach with Claude Opus 5.6 is triggering discontent: how the company handles user data. Previously, Anthropic gave a broad set of business customers using its Opus family of Claude models a “zero data retention” guarantee, meaning the model provider wouldn’t store information about how they used the models. The Opus models were the most powerful ones for which Anthropic widely offered that option, which is important not just for broad data-privacy reasons, but also because some customers are wary that Anthropic could learn from their data to replicate their business models for itself.  That has changed with Opus 5.6. Now, for customers using that model through Anthropic’s application programming interface, a standard connector that lets software systems talk to each other, the company will retain usage data for 30 days by default. Customers using the Claude apps directly, rather than through an API, won’t be impacted. The change is an issue for software providers that use Anthropic’s models in their apps and that have promised they won’t store their own customers’ data. Christopher O’Donnell, the CEO of AI startup day.ai , which sells AI agents for customer relationship management, said that because his company has zero data retention policies with its hundreds of business customers, it can’t offer a version of its product with the new Opus model universally. Instead, customers will have to individually apply to Anthropic to get an exception to the data retention policy. O’Donnell said startups like his rely on using the best models to run their products, and ever-changing policies around data retention can hurt their competitiveness. Dave Lane, the CEO of Twin Sun, a Nashville-based firm that builds custom software for enterprises, said Anthropic’s decision marked “an erosion of trust” in the model provider. “The fact that they can adjust their ZDR policy without much warning is concerning,” he said, and such concerns are why he advises customers not to be reliant on one model provider.  Anthropic said the new data policy is important for safety and will enable it to identify and interrupt sophisticated cyber attacks spread across multiple sessions that, on their own, could look innocuous. The company also reiterated that it doesn’t train Claude on commercial customers’ data without their explicit permission, and pointed to a program called Enterprise Frontier Safeguards that enables customers to encrypt and store their data on their own servers rather than Anthropic’s. Anthropic is also facing a backlash over its decision to limit the abilities of Opus 5.6 to help with work on training AI models and related tasks—a move that it also attributed to safety concerns—and for quietly monitoring some user activity as part of a test aimed at catching people who violate its usage policies.  The data retention policy is reigniting criticism Anthropic has faced before. The company in June said it would require 30-day data retention for its most capable models, at the time referring to Mythos and Fable. That led firms including Nvidia, Palantir, and Booz Allen to demand new guarantees from Anthropic or to limit their own use of Fable models, we reported in September. Palantir’s software doesn’t offer access to Anthropic models that lack zero data retention guarantees, including Opus 5.6. The issue comes as developers and enterprises become more paranoid about how model providers could learn from customers’ use of their AI. OpenAI has responded to concerns by launching a program in August that lets eligible enterprises store logs about potential safety issues related to their employees’ use of OpenAI models on the enterprises’ own servers, rather than OpenAI’s. Anthropic launched its similar Enterprise Frontier Safeguards program in September. OpenAI has since previewed a new program called Private Inference that’s being tested by a small group of customers that would essentially encrypt customers’ data when it’s processed by the AI models so that OpenAI could never see the data. It's a sign OpenAI is seizing on criticism of Anthropic to lure customers, similar to how it’s offered discounts where Anthropic has been less flexible . “Businesses shouldn’t have to choose between using the most advanced AI and protecting their intellectual property,” OpenAI spokesperson Shane Bauer said, describing Private Inference as “giving businesses verifiable data protection during processing so they can use frontier AI for work they once considered too sensitive.” New From Our Reporters An Abandoned Drug, a Thiel Protege and a Happy Marriage of Tech and Science By Amy Dockser Marcus 12 Charts That Explain 2026 By Shane Burke and The Information Staff True Value Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave By Anita Ramaswamy Upcoming Events Tuesday, January 19 — The Information in Davos: The Real Bottleneck in Scaling Agents Join Jessica Lessin and ElevenLabs' Alex Holt in Davos for a fireside chat and cocktail reception exploring how AI agents communicate, understand people and build trust. Apply to attend. More details Wednesday, January 20 — The Information in Davos: AI Scales Your Business. And Your Exposure. More details

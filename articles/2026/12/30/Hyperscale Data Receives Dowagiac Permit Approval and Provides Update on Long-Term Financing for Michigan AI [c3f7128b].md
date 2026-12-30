@@ -1,0 +1,48 @@
+---
+id: "c3f7128bc729436b"
+title: "Hyperscale Data Receives Dowagiac Permit Approval and Provides Update on Long-Term Financing for Michigan AI Data Center"
+url: "https://prnewswire.com/news-releases/hyperscale-data-receives-dowagiac-permit-approval-and-provides-update-on-long-term-financing-for-michigan-ai-data-center-302976201.html"
+link: "https://prnewswire.com/news-releases/hyperscale-data-receives-dowagiac-permit-approval-and-provides-update-on-long-term-financing-for-michigan-ai-data-center-302976201.html"
+source: "PR Newswire"
+domain: "prnewswire.com"
+source_type: "mainstream_news"
+collector: "bingnews"
+date: "2026-12-30T03:30:00Z"
+published_date: "2026-12-30"
+collected_at: "2026-12-30T13:03:40Z"
+authors: ["Hyperscale Data Inc"]
+language: "en"
+summary: "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company (\"Hyperscale Data\" or the \"Company\"), ..."
+tags: []
+orgs: []
+topics: ["chips & infrastructure", "business & funding", "products & launches"]
+content_source: "fulltext"
+word_count: 1224
+paywalled: false
+image: "http://www.bing.com/th?id=ONUT.Kesf3CV_E_VW_uTUboC6Bw&pid=News"
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# Hyperscale Data Receives Dowagiac Permit Approval and Provides Update on Long-Term Financing for Michigan AI Data Center
+
+PR Newswire · Hyperscale Data Inc · 2026-12-30
+
+Through Newmark, the Company Has Received Preliminary, Non-Binding Indications of Interest from Three Institutions Contemplating between Approximately $80 Million to $100 Million of Non-Dilutive, Project-Level Financing
+LAS VEGAS, Dec. 30, 2026 /PRNewswire/ -- Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence ("AI") data center company ("Hyperscale Data" or the "Company"), today provided an update on its efforts to secure long-term debt financing for its AI data center in Michigan (the "Michigan Data Center"), which is operated by its indirect wholly owned subsidiary, Alliance Cloud Services, LLC ("ACS").
+As previously announced on October 28, 2026, ACS engaged Newmark Group, Inc. ("Newmark") to identify prospective lenders to provide non-dilutive long-term debt financing for the development and expansion of the Michigan Data Center. Since that engagement, the Company has received preliminary, non-binding indications of interest from three different financial institutions. These proposals range between approximately $80 million and $100 million of long-term, project-specific financing for the Michigan Data Center. If provided the opportunity, the Company would seek to pursue a transaction with one of these institutions. In evaluating its options, if any, the Company would consider the terms of any proposal based on a variety of factors, including but not limited to the total amount of any particular prospective loan.
+As previously announced, the Company has also received permit approval from the City of Dowagiac, Michigan, for the Michigan Data Center. With the permit approved, the Company intends to move forward with discussions with the prospective lenders toward closing long-term financing, which it currently expects to occur in the first quarter of 2027, subject to the conditions described below.
+The proposed financings are structured at the project level and are not expected to require the issuance of Hyperscale Data equity or equity-linked securities. The Company is evaluating the proposals with Newmark and intends to pursue definitive documentation with one of the institutions. If completed, the Company expects the financing would provide the capital needed to complete Phase 1A and Phase 1B of the Michigan Data Center. Based on the proposals received, the Company believes it is well positioned to close up to $100 million of long-term, non-dilutive financing.
+"Now that we have our permit, we are moving forward with energization of the initial 10 megawatts ("MW") of critical AI compute power for Phase 1A," said William B. Horne, Co-Executive Chairman and Chief Executive Officer of Hyperscale Data. "Securing this long-term financing would allow us not only to recoup a portion of the capital we have invested in the Michigan Data Center, but also to complete our planned Phase 1B to support the second 10 MW of critical AI compute power for our customer by the end of the second quarter of 2027. We believe this is a great opportunity for the Company, and we look forward to securing long-term capital to support the energization of the Michigan Data Center."
+The proposals are non-binding. Any financing remains subject to, among other things, lender due diligence and credit approval, negotiation and execution of definitive agreements, and the satisfaction of customary closing conditions. There can be no assurance that the Company will enter into definitive agreements with any of these institutions, that any financing will be completed, or as to the amount, timing or terms of any financing that is completed.
+For more information on Hyperscale Data and its subsidiaries, Hyperscale Data recommends that stockholders, investors and any other interested parties read Hyperscale Data's public filings and press releases available under the Investor Relations section at hyperscaledata.com or available at www.sec.gov.
+About Hyperscale Data, Inc.
+Hyperscale Data, Inc. is an AI data center company. Through its wholly owned subsidiary Sentinum, Inc., Hyperscale Data owns and operates a data center at which it offers colocation and hosting services for the emerging AI ecosystems and other industries. Another of Hyperscale Data's wholly owned subsidiaries, Ault Capital Group, Inc. ("ACG"), is a hybrid private equity firm and operating company that acquires, finances, builds and actively manages businesses across financial services, digital assets, industrial services, hospitality, defense technologies and other sectors.
+Hyperscale Data currently expects the divestiture of ACG (the "Divestiture") to occur in 2027. Upon the occurrence of the Divestiture, the Company would be an owner and operator of data centers to support high-performance computing services, as well as a holder of the digital assets and the third wholly owned subsidiary of the Company, Omnipresent Robotics, LLC. Until the Divestiture occurs, the Company will continue to provide, through ACG and its wholly and majority-owned subsidiaries and strategic investments, mission-critical products that support a diverse range of industries, including an AI software platform, equipment rental services, defense/aerospace, industrial, automotive and hotel operations. In addition, ACG is actively engaged in private credit and structured finance through Ault Lending, LLC, a licensed lending subsidiary. Hyperscale Data's headquarters are located at 11411 Southern Highlands Parkway, Suite 190, Las Vegas, NV 89141.
+On December 23, 2024, the Company issued one million (1,000,000) shares of a newly designated Series F Exchangeable Preferred Stock (the "Series F Preferred Stock") to all common stockholders and holders of the Series C Preferred Stock on an as-converted basis. The Divestiture will occur through the voluntary exchange of the Series F Preferred Stock for shares of Class A Common Stock and Class B Common Stock of ACG (collectively, the "ACG Shares"). The Company reminds its stockholders that only those holders of the Series F Preferred Stock who agree to surrender such shares, and do not properly withdraw such surrender, in the exchange offer through which the Divestiture will occur, will be entitled to receive the ACG Shares and consequently be shareholders of ACG upon the occurrence of the Divestiture.
+Forward-Looking Statements
+This press release contains "forward-looking statements" within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. These forward-looking statements generally include statements that are predictive in nature and depend upon or refer to future events or conditions, and include words such as "believes," "plans," "anticipates," "projects," "estimates," "expects," "intends," "strategy," "future," "opportunity," "may," "will," "should," "could," "potential," or similar expressions. Statements that are not historical facts are forward-looking statements, including statements regarding the completion of the buildout of the Michigan Data Center, the timing and extent of energization, the expectation that 20 MW will be operating by second quarter of 2027 and the total amount and timing of the Company's anticipated investment in the Michigan Data Center. Forward-looking statements are based on current beliefs and assumptions that are subject to risks and uncertainties, including the Company's ability to obtain the financing necessary to fund its planned investment, the performance of vendors and suppliers, and the availability of equipment and power.
+Forward-looking statements speak only as of the date they are made, and the Company undertakes no obligation to update any of them publicly in light of new information or future events. Actual results could differ materially from those contained in any forward-looking statement as a result of various factors. More information, including potential risk factors, that could affect the Company's business and financial results are included in the Company's filings with the U.S. Securities and Exchange Commission, including, but not limited to, the Company's Forms 10-K, 10-Q and 8-K. All filings are available at www.sec.gov and on the Company's website at hyperscaledata.com.
+SOURCE Hyperscale Data Inc.

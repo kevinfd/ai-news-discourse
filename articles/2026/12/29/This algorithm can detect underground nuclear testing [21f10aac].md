@@ -1,0 +1,57 @@
+---
+id: "21f10aac842032ff"
+title: "This algorithm can detect underground nuclear testing"
+url: "https://scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing"
+link: "https://scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing"
+source: "Scientific American"
+domain: "scientificamerican.com"
+source_type: "tech_press"
+collector: "rss"
+date: "2026-12-29T19:00:00Z"
+published_date: "2026-12-29"
+collected_at: "2026-12-30T13:03:40Z"
+authors: ["Manon Bischoff"]
+language: "en"
+summary: "The fast Fourier transform, developed to detect nuclear testing in the 1960s, is used today for image and sound compression. You’re using it right now"
+tags: []
+orgs: []
+topics: ["chips & infrastructure", "policy & regulation", "health & science", "search & media"]
+content_source: "fulltext"
+word_count: 1682
+paywalled: false
+image: null
+discussion_url: null
+score: null
+comments: null
+community: null
+---
+
+# This algorithm can detect underground nuclear testing
+
+Scientific American · Manon Bischoff · 2026-12-29
+
+This article is from Proof Positive, our friendly newsletter that explores the joys and peculiarities of math. Sign up today for a weekly math essay and puzzle in your email inbox.
+With the dropping of atomic bombs on Hiroshima and Nagasaki in 1945, the U.S. changed the calculus of warfare. Soon afterward other countries—most notably the Soviet Union—also made their research efforts into the new technology a priority. The first nuclear weapons tests, including the Trinity test of early 1945, mostly took place in remote parts of the U.S. or its overseas territories. Other nations followed suit, with the Soviet Union conducting tests in Central Asia and the U.K. doing so in Australia. The explosions were visible to the entire world—and that was the intention because they were primarily a demonstration of power.
+On supporting science journalism
+In the 1950s the number of tests increased rapidly, with serious consequences: radioactivity in the Earth's atmosphere rose alarmingly quickly.
+Partially in response to this sharp increase, the U.S. and the Soviet Union began negotiating possible restrictions on nuclear weapons testing. Of course, an agreement only makes sense if both parties know that the other will adhere to it. While detonations on the surface, in space or underwater are relatively easy to detect, the situation is different for underground ones. How can one country determine whether another country is detonating nuclear weapons deep underground without access to underground seismometers? Can the explosions be distinguished from ordinary earthquakes?
+In 1963 the U.S., U.K. and Soviet Union agreed to ban nuclear weapons tests in the atmosphere, in space and underwater. Underground tests, however, could continue as long as radioactive debris was contained to the country conducting the test—no one could detect them, so no one could enforce a full ban. Two years later American mathematicians James Cooley and John Tukey published an algorithm that made it possible to distinguish ordinary earthquakes from underground explosions. Had it been developed a few years earlier, the nuclear weapons test ban may have included underground activities—leaving signatories with no way to test their bombs.
+“It would have helped,” said the late Richard Garwin, a physicist and a political adviser to the U.S., who had contributed to the design of the hydrogen bomb, when asked whether an earlier release would have contributed to a world without nuclear weapons. “It might have turned the tide.”
+In the 1960s Garwin was part of a panel of scientists who advised the U.S. president. He had secured his place by laying the theoretical groundwork for the hydrogen bomb in the 1950s. Tukey was also a member of the committee. “I sat next to [Tukey] because he would always have a package of dried prunes,” Garwin recounted in an interview with journalist Dan Ford.
+During one of the committee’s meetings, Garwin caught his colleague Tukey scribbling complex calculations on a notepad. Garwin recognized that these were Fourier transforms, a mathematical construct used in countless fields, from image and sound processing to the calculation of polynomials, the analysis of crystal structures and the processing of seismological signals. As it turned out, Tukey’s scribbles were the key to distinguishing ordinary earthquakes from underground nuclear weapons tests.
+What’s Shaking?
+Every tremor has unique characteristics. Because earthquakes and underground explosions have different causes, their seismic signals are different. Earthquakes often have a specific pattern: first, primary waves propagate, oscillating parallel to the direction of propagation, followed by slower shear waves that oscillate perpendicular to the direction of propagation. Explosions also exhibit these two waveforms, but the primary waves are significantly stronger at different frequencies.
+To analyze a seismic signal, the detector must break it down into its fundamental components: a superposition of waves of different frequencies. This is similar to how a sound is broken down into its fundamental frequency, harmonics and overtones in music.
+Fourier Transform
+In practical terms this means finding sine and cosine functions that, when added together, produce the signal under investigation. For example, if you want to know whether the sine curve sin(fx) of a certain frequency, f, contributes to the signal, you can multiply the signal (or the data points you recorded) by the sine function sin(fx) and then determine the area enclosed by the result and the x axis.
+Because the sine function has an equal number of components above and below the x axis, its product with the input signal contains a nonzero area only if the sine and the input signal are related in some way. If the sine function and the signal are uncorrelated, however, then their product (considered over the entire space) has an equal number of positive and negative components, so the area enclosed by the x axis vanishes. Hence, if the added area is zero, then the sine function in question is not part of the signal. Otherwise, the size of the area indicates how much the sine wave at that frequency contributes to the signal. The same applies, of course, to the cosine function.
+This decomposition into sine and cosine functions allows us to determine whether a seismic event was caused by an earthquake or an explosion. The mathematical foundations for this so-called Fourier analysis have been known since the beginning of the 19th century. The method is not always easy to implement, however.
+The first difficulty lies in the fact that a recorded signal is not a continuous curve but instead a collection of discrete data points. The greater the distance between the data points, the more uncertainty there is in whether high-frequency signals are part of the curve. A second problem is that the recording is not infinitely long—it usually only takes place over a short period, so, in practice, there is a limit to what component frequencies can be detected, and it can be difficult to determine which of two similar frequencies is actually part of the signal.
+To perform Fourier analysis with discrete measurements, each of the N data points is multiplied by N different sine and cosine functions, and the area enclosed by the x axis is calculated. A computer therefore needs to perform on the order of N2calculations. This poses a problem for large datasets: a signal consisting of 10 data points only requires 100 calculations, but a signal consisting of a million data points requires a trillion (1012) calculations! That is several minutes on a typical computer used today. For computers in the 1960s, it was a prohibitive amount of time.
+This is where Tukey’s scribbles come into play. He had formulated an idea for how to implement the Fourier transform more quickly. His method, dubbed the fast Fourier transform, is based on the time-honored principle of divide and conquer. The sine and cosine functions have many symmetries that can be exploited by cleverly subdividing the data points, and Tukey figured out clever ways to perform those subdivisions to reduce the total number of calculations needed. His method reduces the N2 calculation steps to something on the order of N log N. For large numbers of data points, the savings are enormous. Instead of a trillion calculations for a million data points, you need “only” several million calculations—which takes only a few milliseconds on a computer today. It is now considered one of the most important pieces of programming code in the world.
+When Garwin realized what Tukey was calculating in his notes, he immediately recognized the method’s potential and wanted to know when it would be published. Tukey replied that he was working with a computer scientist on the implementation but that it would probably take a few more years. At that time computers had very little memory, which made it tricky to implement the algorithm on such machines. Even so, Garwin thought this was far too long to wait, so he asked if he could find a different computer scientist for Tukey to work with who could solve the problem more quickly.
+Garwin ultimately contacted Jim Cooley, who was working for IBM at the time. “[Garwin] told me that he had an important problem of determining the periodicities of the spin orientations in a 3-D crystal of [helium 3]. I found out later that he was also trying to find ways of improving the ability to do remote seismic monitoring in order to facilitate agreement with Russia on a nuclear test ban,” Cooley wrote in 1987.
+Garwin later admitted that he had already done the experiments on solid helium 3 and that he had managed to get around using the Fourier transform. Initially Cooley didn’t pay too much attention to the new research project and concentrated on his own work. But Garwin was persistent and repeatedly called him and his superiors to inquire about progress, which led Cooley to give the project high priority. Nevertheless, it took several months before Cooley, together with Tukey, published the algorithm in 1965—two years after the Soviet Union and the U.S. had agreed to forgo all nuclear tests except underground ones.
+Although Tukey independently developed the idea behind the fast Fourier transform, he was not the first. Records from German mathematician Carl Friedrich Gauss show that he, too, had already worked out such a method in 1805—even before French mathematician Joseph Fourier first presented his theory in 1807. Gauss apparently did not consider his result significant enough to publish. Furthermore, because he used outdated notation and wrote in Latin, Gauss’s method fell into oblivion and was only rediscovered in the 20th century.
+With the fast Fourier transform, Cooley and Tukey created an algorithm that revolutionized science. Because of this, it’s now possible to determine whether North Korea is testing nuclear weapons, for example. But the algorithm can also handle all other tasks related to signal processing, such as data compression. So the next time you Google a picture of a dog, listen to your favorite song on Spotify or stream a series, you can thank the ingenious fast Fourier transform.
+This article originally appeared in Spektrum der Wissenschaft and was reproduced with permission. It was translated from the original German version with the assistance of artificial intelligence and reviewed by our editors.

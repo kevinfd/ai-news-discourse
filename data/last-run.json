@@ -1,122 +1,122 @@
 {
-  "run_at": "2026-12-29T13:03:43Z",
-  "since": "2026-12-28T01:03:43Z",
+  "run_at": "2026-12-30T13:03:40Z",
+  "since": "2026-12-29T01:03:40Z",
   "stats": {
-    "candidates": 620,
-    "already_known": 70,
-    "not_ai": 334,
-    "title_duplicate": 1,
-    "merged_duplicates": 5,
-    "new_unique": 210,
-    "written": 210,
-    "seconds": 391
+    "candidates": 690,
+    "already_known": 54,
+    "not_ai": 328,
+    "merged_duplicates": 7,
+    "title_duplicate": 2,
+    "new_unique": 299,
+    "written": 299,
+    "seconds": 413
   },
   "by_content_source": {
-    "fulltext": 99,
-    "summary": 105,
-    "post": 6
+    "fulltext": 145,
+    "summary": 149,
+    "post": 5
   },
   "top_sources": [
     [
-      "Forbes",
+      "The Guardian",
+      16
+    ],
+    [
+      "Bloomberg",
       11
+    ],
+    [
+      "The Information",
+      10
     ],
     [
       "Techmeme",
       10
     ],
     [
-      "Mashable",
-      10
-    ],
-    [
-      "Bloomberg",
-      10
-    ],
-    [
       "Business Insider",
+      10
+    ],
+    [
+      "Financial Times",
       9
     ],
     [
-      "The Guardian",
+      "Forbes",
       8
     ],
     [
-      "The Information",
-      6
-    ],
-    [
       "South China Morning Post",
+      8
+    ],
+    [
+      "Scientific American",
+      7
+    ],
+    [
+      "Channel NewsAsia",
+      7
+    ],
+    [
+      "Mashable",
+      7
+    ],
+    [
+      "CNBC",
       6
     ],
     [
-      "Hacker News",
+      "Twitter",
       6
+    ],
+    [
+      "TechCrunch",
+      5
     ],
     [
       "The Verge",
       5
     ],
     [
-      "Fast Company",
-      5
-    ],
-    [
-      "Channel NewsAsia",
-      5
-    ],
-    [
-      "Gizmodo",
-      5
-    ],
-    [
       "The New Stack",
+      5
+    ],
+    [
+      "The Hindu",
+      5
+    ],
+    [
+      "Hacker News",
+      5
+    ],
+    [
+      "Crypto Briefing",
+      5
+    ],
+    [
+      "Engadget",
       4
-    ],
-    [
-      "Twitter",
-      4
-    ],
-    [
-      "GitHub",
-      4
-    ],
-    [
-      "TechCrunch",
-      3
-    ],
-    [
-      "MarkTechPost",
-      3
-    ],
-    [
-      "Axios",
-      3
-    ],
-    [
-      "AWS Machine Learning Blog",
-      3
-    ],
-    [
-      "Notebookcheck",
-      3
-    ],
-    [
-      "Scientific American",
-      2
-    ],
-    [
-      "WIRED",
-      2
     ],
     [
       "CNET",
-      2
+      4
     ],
     [
-      "Quartz",
-      2
+      "Axios",
+      4
+    ],
+    [
+      "Gizmodo",
+      4
+    ],
+    [
+      "The New York Times",
+      4
+    ],
+    [
+      "Simon Willison",
+      4
     ]
   ],
-  "total_articles": 25112
+  "total_articles": 25411
 }
