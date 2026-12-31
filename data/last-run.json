@@ -1,84 +1,68 @@
 {
-  "run_at": "2026-12-30T13:03:40Z",
-  "since": "2026-12-29T01:03:40Z",
+  "run_at": "2026-12-31T13:03:24Z",
+  "since": "2026-12-30T01:03:24Z",
   "stats": {
-    "candidates": 690,
-    "already_known": 54,
-    "not_ai": 328,
+    "candidates": 677,
+    "already_known": 90,
+    "not_ai": 336,
     "merged_duplicates": 7,
     "title_duplicate": 2,
-    "new_unique": 299,
-    "written": 299,
-    "seconds": 413
+    "new_unique": 242,
+    "written": 242,
+    "seconds": 393
   },
   "by_content_source": {
-    "fulltext": 145,
-    "summary": 149,
+    "summary": 128,
+    "fulltext": 109,
     "post": 5
   },
   "top_sources": [
     [
       "The Guardian",
-      16
-    ],
-    [
-      "Bloomberg",
       11
     ],
     [
-      "The Information",
-      10
-    ],
-    [
-      "Techmeme",
-      10
-    ],
-    [
       "Business Insider",
-      10
-    ],
-    [
-      "Financial Times",
-      9
-    ],
-    [
-      "Forbes",
-      8
-    ],
-    [
-      "South China Morning Post",
-      8
-    ],
-    [
-      "Scientific American",
-      7
-    ],
-    [
-      "Channel NewsAsia",
-      7
+      11
     ],
     [
       "Mashable",
+      11
+    ],
+    [
+      "Forbes",
+      9
+    ],
+    [
+      "Techmeme",
+      8
+    ],
+    [
+      "Bloomberg",
       7
     ],
     [
-      "CNBC",
-      6
-    ],
-    [
-      "Twitter",
-      6
-    ],
-    [
-      "TechCrunch",
-      5
-    ],
-    [
-      "The Verge",
-      5
-    ],
-    [
       "The New Stack",
+      7
+    ],
+    [
+      "The Information",
+      7
+    ],
+    [
+      "Fast Company",
+      7
+    ],
+    [
+      "Financial Times",
+      6
+    ],
+    [
+      "Gizmodo",
+      6
+    ],
+    [
+      "South China Morning Post",
       5
     ],
     [
@@ -90,33 +74,49 @@
       5
     ],
     [
-      "Crypto Briefing",
+      "Twitter",
       5
     ],
     [
-      "Engadget",
+      "ZDNet",
       4
     ],
     [
-      "CNET",
+      "MarkTechPost",
       4
     ],
     [
-      "Axios",
+      "Channel NewsAsia",
       4
     ],
     [
-      "Gizmodo",
+      "AWS Machine Learning Blog",
       4
     ],
     [
-      "The New York Times",
-      4
+      "Scientific American",
+      3
     ],
     [
-      "Simon Willison",
-      4
+      "The Hill",
+      3
+    ],
+    [
+      "TIME",
+      3
+    ],
+    [
+      "Los Angeles Times",
+      3
+    ],
+    [
+      "Euronews",
+      3
+    ],
+    [
+      "Reddit",
+      3
     ]
   ],
-  "total_articles": 25411
+  "total_articles": 25653
 }
