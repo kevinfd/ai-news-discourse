@@ -1,88 +1,64 @@
 {
-  "run_at": "2026-12-31T13:03:24Z",
-  "since": "2026-12-30T01:03:24Z",
+  "run_at": "2027-01-01T13:03:21Z",
+  "since": "2026-12-31T01:03:21Z",
   "stats": {
-    "candidates": 677,
-    "already_known": 90,
-    "not_ai": 336,
-    "merged_duplicates": 7,
-    "title_duplicate": 2,
-    "new_unique": 242,
-    "written": 242,
-    "seconds": 393
+    "candidates": 543,
+    "title_duplicate": 4,
+    "already_known": 74,
+    "not_ai": 284,
+    "merged_duplicates": 5,
+    "new_unique": 176,
+    "written": 176,
+    "seconds": 358
   },
   "by_content_source": {
-    "summary": 128,
-    "fulltext": 109,
-    "post": 5
+    "summary": 102,
+    "fulltext": 67,
+    "post": 7
   },
   "top_sources": [
     [
-      "The Guardian",
-      11
-    ],
-    [
       "Business Insider",
+      13
+    ],
+    [
+      "Techmeme",
       11
     ],
     [
-      "Mashable",
-      11
+      "The Guardian",
+      9
+    ],
+    [
+      "Financial Times",
+      9
     ],
     [
       "Forbes",
       9
     ],
     [
-      "Techmeme",
-      8
-    ],
-    [
       "Bloomberg",
-      7
+      9
     ],
     [
-      "The New Stack",
+      "Hacker News",
       7
     ],
     [
       "The Information",
-      7
-    ],
-    [
-      "Fast Company",
-      7
-    ],
-    [
-      "Financial Times",
-      6
-    ],
-    [
-      "Gizmodo",
-      6
-    ],
-    [
-      "South China Morning Post",
       5
     ],
     [
-      "The Hindu",
+      "Mashable",
       5
     ],
     [
-      "Hacker News",
-      5
-    ],
-    [
-      "Twitter",
-      5
-    ],
-    [
-      "ZDNet",
+      "CNET",
       4
     ],
     [
-      "MarkTechPost",
+      "The Hill",
       4
     ],
     [
@@ -90,33 +66,57 @@
       4
     ],
     [
-      "AWS Machine Learning Blog",
+      "South China Morning Post",
       4
     ],
     [
+      "The Hindu",
+      4
+    ],
+    [
+      "PCMag",
+      3
+    ],
+    [
+      "The New York Times",
+      3
+    ],
+    [
+      "Tom's Guide",
+      3
+    ],
+    [
+      "MarkTechPost",
+      2
+    ],
+    [
       "Scientific American",
-      3
-    ],
-    [
-      "The Hill",
-      3
-    ],
-    [
-      "TIME",
-      3
+      2
     ],
     [
       "Los Angeles Times",
-      3
+      2
     ],
     [
-      "Euronews",
-      3
+      "Gizmodo",
+      2
     ],
     [
-      "Reddit",
-      3
+      "The New Stack",
+      2
+    ],
+    [
+      "CNBC",
+      2
+    ],
+    [
+      "Twitter",
+      2
+    ],
+    [
+      "Lobsters",
+      2
     ]
   ],
-  "total_articles": 25653
+  "total_articles": 25829
 }
